@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Select all your friends. Why did he fail?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1357,
     1463
-   ]
+   ],
+   "en": "He just wants to buy a ticket."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1428,
     1524
-   ]
+   ],
+   "en": "First, prove you're not a robot."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1422,
     1529
-   ]
+   ],
+   "en": "Question one: perfect."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1423,
     1529
-   ]
+   ],
+   "en": "Question two: he picks the waffle."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1356,
     1463
-   ]
+   ],
+   "en": "He starts to smoke."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1428,
     1524
-   ]
+   ],
+   "en": "Question three: he clicks his only friend."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1423,
     1529
-   ]
+   ],
+   "en": "\"That one is a robot.\""
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1362,
     1458
-   ]
+   ],
+   "en": "For the first time, he wonders."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1422,
     1529
-   ]
+   ],
+   "en": "This time, he tells the truth."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1422,
     1529
-   ]
+   ],
+   "en": "Verified. Two tickets."
   }
  ],
  "labels": [],
@@ -243,8 +254,12 @@
    42.17
   ]
  ],
- "ig": "他只是想買一張球票。\n\n第一題選網球，全對。\n第二題選球網，他選了鬆餅。\n第三題：請點選你的朋友。\n\n他點了，系統說不行。\n\n你有沒有被這種九宮格懷疑過？錯過最離譜的是哪一題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #機器人 #搞笑",
+ "ig": "他只是想買一張球票。\n\n第一題選網球，全對。\n第二題選球網，他選了鬆餅。\n第三題：請點選你的朋友。\n\n他點了，系統說不行。\n\n你有沒有被這種九宮格懷疑過？錯過最離譜的是哪一題？\n\nHe only wanted one ticket. The test asked him to select his friends. Have you ever failed one of these? 🤖\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #機器人 #搞笑",
  "threads": "機器人想買球票，結果卡在「請證明你不是機器人」。\n\n最後他決定說實話。你被九宮格刁難過嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Select all your friends. Why did he fail?",
+  "ig": "He only wanted one ticket. The test asked him to select his friends. Have you ever failed one of these? 🤖"
+ }
 }
