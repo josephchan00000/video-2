@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Day 3 of the chase. How far did he get?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1395,
     1466
-   ]
+   ],
+   "en": "Our chopper has been circling for 3 days."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "He stole a ball and fled at top speed."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Police are up ahead. Coffee's finished."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "He's signaling for the next exit."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Thermal imaging shows he's sweating."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Our reporter checked: walking is faster."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Day three. The chopper ran out of gas."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "He just passed us."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "The suspect is turning."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "He should finish tomorrow."
   }
  ],
  "labels": [
@@ -396,8 +407,12 @@
    53.0
   ]
  ],
- "ig": "新聞直升機已經盤旋第三天。\n\n嫌犯蛞蝓人，偷走一顆球，正以時速 0.03 公里高速逃逸。\n\n警方在前面喝完咖啡了。\n記者實測：用走的比較快。\n直升機先沒油了。\n\n最新消息：嫌犯打了方向燈，開始轉彎，預計明天轉完。\n\n你覺得他幾點會到匝道？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #現場直擊",
+ "ig": "新聞直升機已經盤旋第三天。\n\n嫌犯蛞蝓人，偷走一顆球，正以時速 0.03 公里高速逃逸。\n\n警方在前面喝完咖啡了。\n記者實測：用走的比較快。\n直升機先沒油了。\n\n最新消息：嫌犯打了方向燈，開始轉彎，預計明天轉完。\n\n你覺得他幾點會到匝道？\n\nLive from day three of a high-speed chase at 0.03 km/h. The helicopter ran out of gas first. 🐌\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #現場直擊",
  "threads": "新聞直升機追捕第三天，嫌犯時速 0.03 公里。\n\n他打了方向燈，開始轉彎。預計明天轉完。\n\n這種速度，你敢不敢跟他比賽？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Day 3 of the chase. How far did he get?",
+  "ig": "Live from day three of a high-speed chase at 0.03 km/h. The helicopter ran out of gas first. 🐌"
+ }
 }

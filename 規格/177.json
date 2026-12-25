@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why do you keep hitting the frame?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1408,
     1488
-   ]
+   ],
+   "en": "This booth shoots the moment of contact."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1415,
     1517
-   ]
+   ],
+   "en": "Hold still. Three, two, one."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1411,
     1513
-   ]
+   ],
+   "en": "Four shots. The head's a blur."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1411,
     1513
-   ]
+   ],
+   "en": "He was peeking."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1411,
     1484
-   ]
+   ],
+   "en": "The ball is on the strings for 0.005 s."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1397,
     1499
-   ]
+   ],
+   "en": "That's one click of the shutter."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     158,
     1484
-   ]
+   ],
+   "en": "Head up, shoulders follow: you frame it."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1098,
     1489
-   ]
+   ],
+   "en": "Keep your head still, eyes on contact."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1415,
     1517
-   ]
+   ],
+   "en": "Ball's gone? Stay half a second longer."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1435,
     1496
-   ]
+   ],
+   "en": "Today: hit, count \"one\", then look up."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1415,
     1517
-   ]
+   ],
+   "en": "Ten in a row."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1411,
     1513
-   ]
+   ],
+   "en": "This time, all four are sharp."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1423,
     1509
-   ]
+   ],
+   "en": "Next, please. And no peeking."
   }
  ],
  "labels": [
@@ -334,7 +348,7 @@
    55.12
   ]
  ],
- "ig": "眼睛明明有看球，還是打到拍框。通常不是眼睛的問題，是頭先跑了。\n\n球貼在拍線上只有 0.005 秒，剛好是一次快門。你抬頭偷看的時候，頭帶著肩膀一起轉，拍面就跑掉了。\n\n① 碰球那一下，眼睛看著碰球的地方\n② 球走了，頭多留半秒\n③ 今天就練：打完，心裡數「一」，再抬頭，連續十球\n\n叫朋友幫你錄一段，暫停在碰球那一格，看看你的頭在看哪裡。\n\n你碰球的時候，頭是留著，還是已經在看結果了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打到拍框 #正拍",
+ "ig": "眼睛明明有看球，還是打到拍框。通常不是眼睛的問題，是頭先跑了。\n\n球貼在拍線上只有 0.005 秒，剛好是一次快門。你抬頭偷看的時候，頭帶著肩膀一起轉，拍面就跑掉了。\n\n① 碰球那一下，眼睛看著碰球的地方\n② 球走了，頭多留半秒\n③ 今天就練：打完，心裡數「一」，再抬頭，連續十球\n\n叫朋友幫你錄一段，暫停在碰球那一格，看看你的頭在看哪裡。\n\n你碰球的時候，頭是留著，還是已經在看結果了？\n\nStill hitting the frame? It's not your eyes, it's your head leaving early. Hit, count \"one\", then look up. 📸\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打到拍框 #正拍",
  "threads": "球貼在拍線上只有 0.005 秒，剛好是一次快門。\n\n拍照一動就糊，打球也是。打完心裡數「一」，再抬頭，連續十球就有感覺。\n\n你打完第一個動作，是不是也在偷看？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -358,5 +372,9 @@
    "練習用的口訣和次數，不是論文數字"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Why do you keep hitting the frame?",
+  "ig": "Still hitting the frame? It's not your eyes, it's your head leaving early. Hit, count \"one\", then look up. 📸"
+ }
 }
