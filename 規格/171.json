@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You take 3 steps. He runs the full court"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1366,
     1497
-   ]
+   ],
+   "en": "Today's trick: the yo-yo."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1370,
     1493
-   ]
+   ],
+   "en": "He's on the other end of the string."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1309,
     1554
-   ]
+   ],
+   "en": "Move one: drop it short. Up he comes."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1370,
     1493
-   ]
+   ],
+   "en": "He has to sprint ten meters."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1309,
     1554
-   ]
+   ],
+   "en": "The drop shot alone wins just over half."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1309,
     1554
-   ]
+   ],
+   "en": "Move two: lob it. Back he goes."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1366,
     1497
-   ]
+   ],
+   "en": "Another ten meters."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1370,
     1493
-   ]
+   ],
+   "en": "Two shots, one set."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1298,
     1565
-   ]
+   ],
+   "en": "He runs the whole court. You take 3 steps."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1370,
     1493
-   ]
+   ],
+   "en": "(Out of string)"
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1370,
     1493
-   ]
+   ],
+   "en": "Good boy. Back you go."
   }
  ],
  "labels": [
@@ -336,7 +348,7 @@
    49.08
   ]
  ],
- "ig": "網球裡的溜溜球，兩球一組。\n\n第一顆放短，他得從底線衝上來，十公尺。\n第二顆挑高，他再跑回去，又是十公尺。\n\n單放小球，職業選手也只贏一半多一點。真正讓他腿軟的，是後面那顆高球。\n\n你放完短球以後，下一球都打哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #放小球 #溜溜球",
+ "ig": "網球裡的溜溜球，兩球一組。\n\n第一顆放短，他得從底線衝上來，十公尺。\n第二顆挑高，他再跑回去，又是十公尺。\n\n單放小球，職業選手也只贏一半多一點。真正讓他腿軟的，是後面那顆高球。\n\n你放完短球以後，下一球都打哪裡？\n\nA tennis yo-yo takes two shots 🪀 Drop one short, and he sprints ten meters in. Then lob it, and he runs ten meters back. Even for pros, a drop shot alone wins only a bit more than half. It's the lob after it that kills the legs. What do you hit after a drop shot?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #放小球 #溜溜球",
  "threads": "放小球先不要急著得分。\n\n短球叫他上來，高球送他回去。他跑二十公尺，你走三步。\n\n你放完短球，下一球都打哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -348,5 +360,10 @@
    "球場尺寸：底線到球網 11.885 公尺，小球落在網前約兩公尺，所以一趟大約十公尺"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "cadd676ceed7086de8eac71b8c55fa609c3d1160",
+ "en": {
+  "title": "You take 3 steps. He runs the full court",
+  "ig": "A tennis yo-yo takes two shots 🪀 Drop one short, and he sprints ten meters in. Then lob it, and he runs ten meters back. Even for pros, a drop shot alone wins only a bit more than half. It's the lob after it that kills the legs. What do you hit after a drop shot?"
+ }
 }

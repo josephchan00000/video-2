@@ -4,12 +4,12 @@
  "ep": 95,
  "cap": 2,
  "color": "#00F0FF",
- "name": "獎盃姿勢_停得出來再發",
- "file": "影片/180_獎盃姿勢_停得出來再發.mp4",
- "cover": "首圖/180_獎盃姿勢_停得出來再發.jpg",
- "music": "音軌/180_獎盃姿勢_停得出來再發_音樂.m4a",
- "sfx": "音軌/180_獎盃姿勢_停得出來再發_音效.m4a",
- "key": "停得出來",
+ "name": "發球好不好_看這一格就知道",
+ "file": "影片/180_發球好不好_看這一格就知道.mp4",
+ "cover": "首圖/180_發球好不好_看這一格就知道.jpg",
+ "music": "音軌/180_發球好不好_看這一格就知道_音樂.m4a",
+ "sfx": "音軌/180_發球好不好_看這一格就知道_音效.m4a",
+ "key": "看這一格",
  "size": [
   1080,
   1920
@@ -62,11 +62,12 @@
    ],
    "need": 4.25,
    "words": 15,
-   "text": "發球最重要的這一格／你停得出來嗎？",
+   "text": "發球好不好／看這一格就知道",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One frame shows if your serve is good"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     291,
     375
-   ]
+   ],
+   "en": "This one frame tells you about your serve."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     280,
     385
-   ]
+   ],
+   "en": "Toss the ball, then freeze right here."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     284,
     377
-   ]
+   ],
+   "en": "Check one: knees bent 65 degrees."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     298,
     363
-   ]
+   ],
+   "en": "Bend enough, and your arm takes less load."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     291,
     375
-   ]
+   ],
+   "en": "Check two: elbow in line with the shoulders."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     291,
     1460
-   ]
+   ],
+   "en": "Check three: tossing arm up to the sky."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     296,
     565
-   ]
+   ],
+   "en": "Today: film it and pause on this frame."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     284,
     380
-   ]
+   ],
+   "en": "Pass all three, then hit the ball."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     275,
     389
-   ]
+   ],
+   "en": "Failed ones get melted down."
   }
  ],
  "labels": [
@@ -465,7 +475,7 @@
    46.25
   ]
  ],
- "ig": "歡迎光臨獎盃工廠🏆\n\n球一拋出去，停在這裡，三關都過才准出廠：\n\n第一關：膝蓋彎，職業選手平均大概 65 度\n第二關：手肘跟肩膀連成一線\n第三關：拋球那隻手指著天空，不要先掉下來\n\n今天就練：手機錄影，停在這一格，三關都過再把球打出去。\n不合格的，熔掉重做🔥\n\n你最常卡在哪一關：膝蓋、手肘，還是左手？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "歡迎光臨獎盃工廠🏆\n\n球一拋出去，停在這裡，三關都過才准出廠：\n\n第一關：膝蓋彎，職業選手平均大概 65 度\n第二關：手肘跟肩膀連成一線\n第三關：拋球那隻手指著天空，不要先掉下來\n\n今天就練：手機錄影，停在這一格，三關都過再把球打出去。\n不合格的，熔掉重做🔥\n\n你最常卡在哪一關：膝蓋、手肘，還是左手？\n\nWelcome to the trophy factory 🏆 Toss the ball and freeze. Knees bent, about 65 degrees for pros. Elbow in line with your shoulders. Tossing arm still pointing at the sky. Film it, pause on that frame, and check all three. Which one do you fail most often?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "發球好不好，暫停在一格就看得出來。\n\n球一拋出去：膝蓋彎、手肘跟肩膀連成一線、拋球的手指著天空。少一個，熔掉重做。\n\n你最常卡在哪一關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -484,5 +494,10 @@
    "獎盃姿勢這個名字的由來：很像獎盃上面的人",
    "tenniscompanion.org「Serve trophy pose」"
   ]
- ]
+ ],
+ "zh": "cadd676ceed7086de8eac71b8c55fa609c3d1160",
+ "en": {
+  "title": "One frame shows if your serve is good",
+  "ig": "Welcome to the trophy factory 🏆 Toss the ball and freeze. Knees bent, about 65 degrees for pros. Elbow in line with your shoulders. Tossing arm still pointing at the sky. Film it, pause on that frame, and check all three. Which one do you fail most often?"
+ }
 }
