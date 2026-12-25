@@ -89,7 +89,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Seven bosses, one last meatball"
   },
   {
    "t": [
@@ -103,7 +104,8 @@
    "y": [
     339,
     421
-   ]
+   ],
+   "en": "New Year's Eve. Seven people, one table."
   },
   {
    "t": [
@@ -117,7 +119,8 @@
    "y": [
     330,
     430
-   ]
+   ],
+   "en": "Kai talks traffic."
   },
   {
    "t": [
@@ -131,7 +134,8 @@
    "y": [
     330,
     430
-   ]
+   ],
+   "en": "Sarah talks weather."
   },
   {
    "t": [
@@ -145,7 +149,8 @@
    "y": [
     330,
     430
-   ]
+   ],
+   "en": "The statue says nothing."
   },
   {
    "t": [
@@ -159,7 +164,8 @@
    "y": [
     330,
     430
-   ]
+   ],
+   "en": "Gale is already full."
   },
   {
    "t": [
@@ -173,7 +179,8 @@
    "y": [
     330,
     430
-   ]
+   ],
+   "en": "Silver Fox counts red envelopes."
   },
   {
    "t": [
@@ -187,7 +194,8 @@
    "y": [
     330,
     430
-   ]
+   ],
+   "en": "Rin just keeps eating."
   },
   {
    "t": [
@@ -201,7 +209,8 @@
    "y": [
     339,
     421
-   ]
+   ],
+   "en": "No one mentions the final's last ball."
   },
   {
    "t": [
@@ -215,7 +224,8 @@
    "y": [
     330,
     430
-   ]
+   ],
+   "en": "And there's one meatball left."
   },
   {
    "t": [
@@ -229,7 +239,8 @@
    "y": [
     327,
     453
-   ]
+   ],
+   "en": "\"That ball was in.\""
   },
   {
    "t": [
@@ -243,7 +254,8 @@
    "y": [
     1222,
     1358
-   ]
+   ],
+   "en": "One more round."
   }
  ],
  "labels": [
@@ -364,8 +376,12 @@
    49.79
   ]
  ],
- "ig": "除夕夜，七個人，一張桌。\n\n聊塞車，聊天氣，數紅包。\n就是沒人敢提，決賽最後一球。\n\n然後，丸子也剩最後一顆。\n館主夾起來，看了大家一眼。\n「這球，界內。」\n\n全桌：「出界！！！」\n\n再一圈。🏮\n\n你們家圍爐，每年都會吵的是哪一件事？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #除夕 #圍爐 #過年",
+ "ig": "除夕夜，七個人，一張桌。\n\n聊塞車，聊天氣，數紅包。\n就是沒人敢提，決賽最後一球。\n\n然後，丸子也剩最後一顆。\n館主夾起來，看了大家一眼。\n「這球，界內。」\n\n全桌：「出界！！！」\n\n再一圈。🏮\n\n你們家圍爐，每年都會吵的是哪一件事？\n\nFamily dinner on New Year's Eve, with seven tennis bosses 🏮 Everyone avoids one topic: the last ball of the final. Then someone brings it up.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #除夕 #圍爐 #過年",
  "threads": "除夕夜，七個人吃飯，聊塞車、聊天氣，就是沒人敢提決賽最後一球。\n\n直到館主夾走最後一顆丸子：\n「這球，界內。」\n\n全桌：「出界！」\n\n你們家每年圍爐都會吵的是哪一件事？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Seven bosses, one last meatball",
+  "ig": "Family dinner on New Year's Eve, with seven tennis bosses 🏮 Everyone avoids one topic: the last ball of the final. Then someone brings it up."
+ }
 }

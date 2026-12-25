@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Eight sides. Which one are you holding?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "need": 3.25,
    "words": 11,
    "text": "拍柄，是一個八角形的轉盤。",
-   "y": null
+   "y": null,
+   "en": "Your grip is an eight-sided dial."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "need": 3.0,
    "words": 10,
    "text": "八個面，轉一面 45 度。",
-   "y": null
+   "y": null,
+   "en": "Eight sides. Each turn is 45 degrees."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "need": 3.0,
    "words": 10,
    "text": "看食指根部，壓在第幾面。",
-   "y": null
+   "y": null,
+   "en": "Check where your index knuckle sits."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "need": 2.75,
    "words": 9,
    "text": "第二面：發球、截擊、切球。",
-   "y": null
+   "y": null,
+   "en": "Side 2: serve, volley, slice."
   },
   {
    "t": [
@@ -128,7 +133,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第三面：平擊，球最快。",
-   "y": null
+   "y": null,
+   "en": "Side 3: flat. The fastest ball."
   },
   {
    "t": [
@@ -139,7 +145,8 @@
    "need": 2.75,
    "words": 9,
    "text": "第四面：上旋，過網就掉。",
-   "y": null
+   "y": null,
+   "en": "Side 4: topspin. Clears the net, dives."
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "need": 2.5,
    "words": 8,
    "text": "記錯一面，門就不開。",
-   "y": null
+   "y": null,
+   "en": "One side off, and the door stays shut."
   },
   {
    "t": [
@@ -183,7 +191,8 @@
    "need": 2.0,
    "words": 6,
    "text": "喀。就是這一面。",
-   "y": null
+   "y": null,
+   "en": "Click. That's the one."
   }
  ],
  "labels": [
@@ -259,7 +268,7 @@
    50.54
   ]
  ],
- "ig": "拍柄不是圓的，是八角形。每轉一面，就是 45 度。\n\n看食指根部壓在哪一面（右手、拍面立起來，最上面是第一面）：\n第二面：發球、截擊、切球\n第三面：平擊，球最快\n第四面：上旋，過網就往下掉\n\n今天就練：閉著眼睛轉拍，摸出是第幾面，十次對八次。\n\n先去摸一下你的拍子……你平常握第幾面？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #握拍 #網球新手",
+ "ig": "拍柄不是圓的，是八角形。每轉一面，就是 45 度。\n\n看食指根部壓在哪一面（右手、拍面立起來，最上面是第一面）：\n第二面：發球、截擊、切球\n第三面：平擊，球最快\n第四面：上旋，過網就往下掉\n\n今天就練：閉著眼睛轉拍，摸出是第幾面，十次對八次。\n\n先去摸一下你的拍子……你平常握第幾面？\n\nYour racket handle isn't round. It has eight sides, and each one gives you a different shot 🔐 Close your eyes, spin it, and guess which side you're on.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #握拍 #網球新手",
  "threads": "拍柄有八個面，握在哪一面，球就往哪邊長。\n\n第二面切球、第三面平擊、第四面上旋。\n\n你去摸摸看，你平常是第幾面？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -283,5 +292,9 @@
    "用空氣阻力＋旋轉力算的：切球 76 公里、倒旋 1,500 轉；平擊 115 公里、800 轉；上旋 104 公里、2,800 轉（高度放大約三倍）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Eight sides. Which one are you holding?",
+  "ig": "Your racket handle isn't round. It has eight sides, and each one gives you a different shot 🔐 Close your eyes, spin it, and guess which side you're on."
+ }
 }
