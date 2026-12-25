@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "185 people. Do any two walk the same?"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1330,
     1421
-   ]
+   ],
+   "en": "Everybody walks differently."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1325,
     1427
-   ]
+   ],
+   "en": "Some roll."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1325,
     1427
-   ]
+   ],
+   "en": "Some float."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1325,
     1427
-   ]
+   ],
+   "en": "Some forgot how."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1343,
     1408
-   ]
+   ],
+   "en": "185 of them, and no two alike."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1320,
     1432
-   ]
+   ],
+   "en": "Last one, please keep up."
   }
  ],
  "labels": [],
@@ -179,8 +186,13 @@
    47.83
   ]
  ],
- "ig": "每個人，走路都不一樣。\n\n有人用滾的。\n有人用飄的。\n有人，忘了怎麼走。\n\n一百八十五個人排成一列，沒有兩個一樣。\n\n最後一個，請跟上。🐌\n\n你找得到幾個？你走路比較像哪一個：抬頭挺胸、趕時間、還是一路滑手機？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #走路 #動畫",
+ "ig": "每個人，走路都不一樣。\n\n有人用滾的。\n有人用飄的。\n有人，忘了怎麼走。\n\n一百八十五個人排成一列，沒有兩個一樣。\n\n最後一個，請跟上。🐌\n\n你找得到幾個？你走路比較像哪一個：抬頭挺胸、趕時間、還是一路滑手機？\n\n185 people walk by and no two are alike 🐌 Some roll, some float, some forgot how. Last one, please keep up.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #走路 #動畫",
  "threads": "一百八十五個人排成一列走過去，沒有兩個走得一樣。\n\n有人用滾的，有人用飄的，有人忘了怎麼走。\n最後一個，請跟上。🐌\n\n你走路比較像哪一個：抬頭挺胸、趕時間、還是一路滑手機？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "7e7864d8c3b3661bb3257b573af35bbd16e48fc4",
+ "en": {
+  "title": "185 people. Do any two walk the same?",
+  "ig": "185 people walk by and no two are alike 🐌 Some roll, some float, some forgot how. Last one, please keep up."
+ }
 }
