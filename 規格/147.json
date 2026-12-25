@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why won't this carrot come out?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1389,
     1474
-   ]
+   ],
+   "en": "Parents, please lower your phones."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1377,
     1484
-   ]
+   ],
+   "en": "Once upon a time, there was a big carrot."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Rabbit pulled. It wouldn't come out."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "He called for help, and more help."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "\"…I forgot my line.\""
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "\"Cactus, please don't hug him yet.\""
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "One, two, three, pull!"
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "\"I was waiting for this ball to land.\""
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "\"OK, I'm good. Thanks, everyone.\""
   }
  ],
  "labels": [],
@@ -245,8 +255,13 @@
    44.79
   ]
  ],
- "ig": "大班期末表演：拔蘿蔔。\n\n兔子拔不動，叫了仙人掌來抱住他（請不要）。\n向日葵忘詞，太陽掉下來，家長的手機一支都沒放低。\n\n最後蘿蔔自己走出來，說他只是在等一顆球落地。\n\n你小時候上台演過什麼？有台詞嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #幼稚園 #拔蘿蔔",
+ "ig": "大班期末表演：拔蘿蔔。\n\n兔子拔不動，叫了仙人掌來抱住他（請不要）。\n向日葵忘詞，太陽掉下來，家長的手機一支都沒放低。\n\n最後蘿蔔自己走出來，說他只是在等一顆球落地。\n\n你小時候上台演過什麼？有台詞嗎？\n\nThe class play: the giant carrot 🥕 Rabbit can't pull it out, Cactus hugs him (please don't), Sunflower forgets her line, and no parent lowers a phone. Then the carrot walks out on its own.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #幼稚園 #拔蘿蔔",
  "threads": "全班拔了半天，沒有人先問蘿蔔一句。\n\n你幼稚園表演演過什麼，樹還是石頭？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "d05c353e8e21ad99242fa407447b75ce099e4fea",
+ "en": {
+  "title": "Why won't this carrot come out?",
+  "ig": "The class play: the giant carrot 🥕 Rabbit can't pull it out, Cactus hugs him (please don't), Sunflower forgets her line, and no parent lowers a phone. Then the carrot walks out on its own."
+ }
 }
