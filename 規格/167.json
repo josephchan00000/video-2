@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 56,
  "color": "#A855F7",
- "name": "七個人發球前的三秒",
- "file": "影片/167_七個人發球前的三秒.mp4",
- "cover": "首圖/167_七個人發球前的三秒.jpg",
- "music": "音軌/167_七個人發球前的三秒_音樂.m4a",
- "sfx": "音軌/167_七個人發球前的三秒_音效.m4a",
- "key": "七個人",
+ "name": "發球前的小動作_你是哪一種",
+ "file": "影片/167_發球前的小動作_你是哪一種.mp4",
+ "cover": "首圖/167_發球前的小動作_你是哪一種.jpg",
+ "music": "音軌/167_發球前的小動作_你是哪一種_音樂.m4a",
+ "sfx": "音軌/167_發球前的小動作_你是哪一種_音效.m4a",
+ "key": "哪一種",
  "size": [
   1080,
   1920
@@ -73,11 +73,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "同一個發球／為什麼有七個人？",
+   "text": "發球前的小動作／你是哪一種？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Little rituals before a serve. Yours?"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Kai bounces it three times."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Sarah looks at the sky."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "The master fixes her hair."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Silver Fox touches his hat."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Gale can't stand still."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "The statue does nothing."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Rin lets out a breath."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Before a serve, no two are alike."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "One ball, seven people."
   }
  ],
  "labels": [],
@@ -245,8 +255,13 @@
    40.92
   ]
  ],
- "ig": "發球前的三秒，是全場最安靜的三秒。\n\n阿凱，拍三下。\n莎拉，看天空。\n館主，撥頭髮。\n銀狐，摸帽子。\n疾風，停不下來。\n石像，什麼都不做。\n凜，吐一口氣。\n\n同一顆球，七個人。\n\n你做重要的事之前，會先做哪一個小動作？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #發球",
+ "ig": "發球前的三秒，是全場最安靜的三秒。\n\n阿凱，拍三下。\n莎拉，看天空。\n館主，撥頭髮。\n銀狐，摸帽子。\n疾風，停不下來。\n石像，什麼都不做。\n凜，吐一口氣。\n\n同一顆球，七個人。\n\n你做重要的事之前，會先做哪一個小動作？\n\nThe three quietest seconds on court are right before a serve. Three bounces, a look at the sky, one breath 🌌 What little ritual do you do before something big?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #發球",
  "threads": "發球前，誰都不像誰。\n\n有人拍三下，有人看天空，有人什麼都不做。\n\n你是哪一種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "cf923a8d22fd21ace10835587169ddfe50dc0683",
+ "en": {
+  "title": "Little rituals before a serve. Yours?",
+  "ig": "The three quietest seconds on court are right before a serve. Three bounces, a look at the sky, one breath 🌌 What little ritual do you do before something big?"
+ }
 }
