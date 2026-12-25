@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 52,
  "color": "#00F0FF",
- "name": "跟球保持距離",
- "file": "影片/178_跟球保持距離.mp4",
- "cover": "首圖/178_跟球保持距離.jpg",
- "music": "音軌/178_跟球保持距離_音樂.m4a",
- "sfx": "音軌/178_跟球保持距離_音效.m4a",
- "key": "忘了",
+ "name": "老是打不好_你離球太近了",
+ "file": "影片/178_老是打不好_你離球太近了.mp4",
+ "cover": "首圖/178_老是打不好_你離球太近了.jpg",
+ "music": "音軌/178_老是打不好_你離球太近了_音樂.m4a",
+ "sfx": "音軌/178_老是打不好_你離球太近了_音效.m4a",
+ "key": "離球太近",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "停車都會留距離／打球怎麼忘了？",
+   "text": "老是打不好？／你離球太近了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Bad shots? You're too close to the ball"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1375,
     1473
-   ]
+   ],
+   "en": "Bad shots often mean you're too close."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1379,
     1469
-   ]
+   ],
+   "en": "Ball at your body, and your arm jams."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     359,
     1472
-   ]
+   ],
+   "en": "Leave one arm's length, plus a little."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     365,
     1480
-   ]
+   ],
+   "en": "Too close: beep beep beep."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     365,
     1477
-   ]
+   ],
+   "en": "Too far: can't reach."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Park with small steps."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     348,
     1465
-   ]
+   ],
+   "en": "Today: toss, half step back, hit."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Watch for people behind you."
   }
  ],
  "labels": [
@@ -418,7 +427,7 @@
    48.17
   ]
  ],
- "ig": "停車的時候，大家都會留距離。\n打球就忘了。\n\n打不好，常常是停太近。球貼到身體，手就夾住，揮不出去。\n\n留一隻手臂，再多一點點。太近，嗶嗶嗶。太遠，搆不到。\n\n今天練十顆：自己丟球，退半步，再打。\n\n你平常是停太近，還是停太遠？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正手拍",
+ "ig": "停車的時候，大家都會留距離。\n打球就忘了。\n\n打不好，常常是停太近。球貼到身體，手就夾住，揮不出去。\n\n留一隻手臂，再多一點點。太近，嗶嗶嗶。太遠，搆不到。\n\n今天練十顆：自己丟球，退半步，再打。\n\n你平常是停太近，還是停太遠？\n\nWe all leave space when we park. Then we play tennis and forget 🚗 Keep the ball one arm's length away, plus a little. Today: ten balls. Toss, half step back, hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正手拍",
  "threads": "打球最常見的倒車事故：停太近。\n\n球貼到身體，手肘夾住，怎麼揮都不順。\n\n留一隻手臂，再多一點點。\n\n你打球的時候，比較常太近還是太遠？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -434,5 +443,10 @@
    "notizie.it/en/Tennis-forehand-technique--common-mistakes-and-targeted-exercises/"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "4ada134e5900d26baeaea8ea6baedeaa7e7b6e85",
+ "en": {
+  "title": "Bad shots? You're too close to the ball",
+  "ig": "We all leave space when we park. Then we play tennis and forget 🚗 Keep the ball one arm's length away, plus a little. Today: ten balls. Toss, half step back, hit."
+ }
 }
