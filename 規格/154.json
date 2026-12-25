@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two-handed backhand: which hand hits?"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "Two-handed backhand feels wrong?"
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1387,
     1473
-   ]
+   ],
+   "en": "You think your right hand is hitting."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Now flip the whole world."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1391,
     1469
-   ]
+   ],
+   "en": "Your backhand becomes your best shot."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     334,
     1481
-   ]
+   ],
+   "en": "Backhand left, forehand right."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "See it?"
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     253,
     1481
-   ]
+   ],
+   "en": "Top hand, the left, is the driver."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     255,
     1484
-   ]
+   ],
+   "en": "Bottom hand is just a passenger."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     1393,
     1466
-   ]
+   ],
+   "en": "Drill: ten forehands, left hand only."
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "Then put your right hand back."
   },
   {
    "t": [
@@ -215,7 +226,8 @@
    "y": [
     1384,
     1480
-   ]
+   ],
+   "en": "The one in the mirror plays better."
   }
  ],
  "labels": [
@@ -272,7 +284,7 @@
    47.29
   ]
  ],
- "ig": "把畫面左右翻過來，雙手反拍就變成你最熟的正拍。\n\n上面的左手是司機，下面的右手是乘客。\n\n練法：放掉右手，只用左手打十顆正拍。打順了，再把右手放回來。\n\n（慣用手是左手的人，全部反過來。）\n\n你的反拍，現在是哪一隻手在出力？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙手反拍 #反手拍",
+ "ig": "把畫面左右翻過來，雙手反拍就變成你最熟的正拍。\n\n上面的左手是司機，下面的右手是乘客。\n\n練法：放掉右手，只用左手打十顆正拍。打順了，再把右手放回來。\n\n（慣用手是左手的人，全部反過來。）\n\n你的反拍，現在是哪一隻手在出力？\n\nFlip a two-handed backhand and it's just a forehand. Your top hand drives, your bottom hand rides along. Hit ten lefty forehands today, then put the other hand back. (Lefties, swap sides.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙手反拍 #反手拍",
  "threads": "雙手反拍打不順，常常是因為一直想用右手去打。\n\n翻過來看就懂了：那是左手的正拍。\n\n右手負責坐好就好。\n\n你用左手打正拍，十顆能過幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -288,5 +300,9 @@
    "PubMed 35730365（16 位右手持拍的選手）：非慣用手用東方式握法時，拍頭角速度和球速都比較高"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Two-handed backhand: which hand hits?",
+  "ig": "Flip a two-handed backhand and it's just a forehand. Your top hand drives, your bottom hand rides along. Hit ten lefty forehands today, then put the other hand back. (Lefties, swap sides.)"
+ }
 }

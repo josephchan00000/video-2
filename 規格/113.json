@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "That chair-leg ball once played a match."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1393,
     1469
-   ]
+   ],
+   "en": "The day he was born, there was a hiss."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "Same can. Two older brothers."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1393,
     1469
-   ]
+   ],
+   "en": "He played one match when he was young."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "After seven games, they swapped him out."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1380,
     1482
-   ]
+   ],
+   "en": "Then he worked as a practice ball."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1380,
     1483
-   ]
+   ],
+   "en": "He got bitten once."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1390,
     1472
-   ]
+   ],
+   "en": "Lost his fuzz. Lost his bounce."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1398,
     1464
-   ]
+   ],
+   "en": "Then someone cut a cross into him."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1393,
     1469
-   ]
+   ],
+   "en": "Now he works in a third-grade classroom."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1393,
     1470
-   ]
+   ],
+   "en": "He says being quiet is a job, too."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1380,
     1483
-   ]
+   ],
+   "en": "The chairs don't screech anymore."
   }
  ],
  "labels": [
@@ -350,7 +362,7 @@
    46.33
   ]
  ],
- "ig": "他出生那天，有嘶的一聲。同一罐，還有兩個哥哥。\n\n年輕的時候上過一次場，打了七局就被換下來。後來去陪練，被咬過一次，毛掉了，也不太會跳了。有人在他身上割了一個十字。\n\n他現在在三年二班上班。他說，安靜也是一種工作。\n\n你以前的教室，椅腳有沒有套球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #教室 #回憶",
+ "ig": "他出生那天，有嘶的一聲。同一罐，還有兩個哥哥。\n\n年輕的時候上過一次場，打了七局就被換下來。後來去陪練，被咬過一次，毛掉了，也不太會跳了。有人在他身上割了一個十字。\n\n他現在在三年二班上班。他說，安靜也是一種工作。\n\n你以前的教室，椅腳有沒有套球？\n\nOne match, seven games, one dog bite. Now he keeps the chairs quiet in a third-grade classroom 🎾 Did your school have tennis balls on the chair legs?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #教室 #回憶",
  "threads": "下次看到教室椅腳的網球，記得他可能是退役選手。\n\n你們學校的椅子會叫嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -358,5 +370,9 @@
    "職業比賽換球的規矩：第一次在前七局後換，之後每九局換一次（ITF 規則附錄的換球方式）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "That chair-leg ball once played a match.",
+  "ig": "One match, seven games, one dog bite. Now he keeps the chairs quiet in a third-grade classroom 🎾 Did your school have tennis balls on the chair legs?"
+ }
 }
