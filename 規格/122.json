@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Always in the net? You aim too low"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1364,
     1444
-   ]
+   ],
+   "en": "Same gunpowder, folks. Two balls!"
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1348,
     1460
-   ]
+   ],
+   "en": "Ball one just skims the net."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     936,
     1454
-   ]
+   ],
+   "en": "It lands 6.8 m short of the baseline."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     585,
     1460
-   ]
+   ],
+   "en": "Ball two clears it by a meter."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     889,
     1449
-   ]
+   ],
+   "en": "3.1 m from the baseline. Deep and safe."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1362,
     1446
-   ]
+   ],
+   "en": "Skim it one degree low, and it's in the net."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1364,
     1444
-   ]
+   ],
+   "en": "Clear by 1 m and even 3° off still lands in."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     409,
     1439
-   ]
+   ],
+   "en": "One meter is a racket and a half."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1366,
     1442
-   ]
+   ],
+   "en": "Try today: 20 in a row over the rope."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1348,
     1451
-   ]
+   ],
+   "en": "Next! A little higher, please."
   }
  ],
  "labels": [
@@ -269,7 +280,7 @@
    46.5
   ]
  ],
- "ig": "一樣的火藥，兩顆球🎪\n\n第一顆貼著網子過（20 公分）：落地離底線還有 6.8 公尺，又短又危險。\n第二顆過網 1 公尺：離底線 3.1 公尺，又深又安全。\n\n更重要的是容錯：\n貼網的球，角度低一度就掛網。\n過網一公尺，高三度低三度都還在界內。\n\n一公尺有多高？網子上面疊一支半球拍。\n\n今天就練：在網子上方一公尺拉一條繩子，越過繩子、連進 20 顆。\n\n你平常是掛網多，還是出界多？\n\n（時速 100 公里、每分鐘 1,500 轉、離地 90 公分打到球，用空氣阻力和旋轉力算出的球路）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #掛網",
+ "ig": "一樣的火藥，兩顆球🎪\n\n第一顆貼著網子過（20 公分）：落地離底線還有 6.8 公尺，又短又危險。\n第二顆過網 1 公尺：離底線 3.1 公尺，又深又安全。\n\n更重要的是容錯：\n貼網的球，角度低一度就掛網。\n過網一公尺，高三度低三度都還在界內。\n\n一公尺有多高？網子上面疊一支半球拍。\n\n今天就練：在網子上方一公尺拉一條繩子，越過繩子、連進 20 顆。\n\n你平常是掛網多，還是出界多？\n\n（時速 100 公里、每分鐘 1,500 轉、離地 90 公分打到球，用空氣阻力和旋轉力算出的球路）\n\nSame swing, two heights. Clear the net by a meter and the ball lands deeper, and even 3° off it still goes in 🎪\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #掛網",
  "threads": "一樣的力氣：貼網 20 公分過，落地離底線 6.8 公尺；過網 1 公尺，離底線 3.1 公尺。\n\n而且貼網的球，角度低一度就掛網；高一公尺，差三度都還進得去。\n\n你平常是掛網多，還是出界多？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -289,5 +300,9 @@
    "球拍標準長度 68.6 公分（27 吋）× 1.5 ＝ 103 公分"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Always in the net? You aim too low",
+  "ig": "Same swing, two heights. Clear the net by a meter and the ball lands deeper, and even 3° off it still goes in 🎪"
+ }
 }

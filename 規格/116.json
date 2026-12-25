@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Even the fastest man waits for eggs"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 3.0,
    "words": 10,
    "text": "全世界最快的人，在排隊。",
-   "y": null
+   "y": null,
+   "en": "The fastest man alive is in line."
   },
   {
    "t": [
@@ -91,7 +93,8 @@
    "need": 2.25,
    "words": 7,
    "text": "前面，有十四個人。",
-   "y": null
+   "y": null,
+   "en": "Fourteen people ahead of him."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "need": 3.0,
    "words": 10,
    "text": "老闆翻一顆蛋，要四分鐘。",
-   "y": null
+   "y": null,
+   "en": "Flipping one egg takes four minutes."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 2.5,
    "words": 8,
    "text": "菜單，他看完了。兩次。",
-   "y": null
+   "y": null,
+   "en": "He's read the menu. Twice."
   },
   {
    "t": [
@@ -124,7 +129,8 @@
    "need": 2.75,
    "words": 9,
    "text": "他等到一滴水，往下掉。",
-   "y": null
+   "y": null,
+   "en": "He watched a single drop fall."
   },
   {
    "t": [
@@ -135,7 +141,8 @@
    "need": 2.25,
    "words": 7,
    "text": "隊伍，前進了一步。",
-   "y": null
+   "y": null,
+   "en": "The line moved. One step."
   },
   {
    "t": [
@@ -146,7 +153,8 @@
    "need": 1.8,
    "words": 2,
    "text": "「……三拍。」",
-   "y": null
+   "y": null,
+   "en": "“I only need three shots.”"
   },
   {
    "t": [
@@ -157,7 +165,8 @@
    "need": 2.6,
    "words": 3,
    "text": "（還——沒——好——）",
-   "y": null
+   "y": null,
+   "en": "(Not… ready… yet…)"
   }
  ],
  "labels": [
@@ -218,8 +227,12 @@
    46.42
   ]
  ],
- "ig": "全世界最快的人，在排隊買早餐。\n\n前面有十四個人，每個人在他眼裡都是慢動作。\n老闆翻一顆蛋，要四分鐘。菜單他看完了，兩次。連屋簷滴一滴水，他都等得到它落地。\n\n終於輪到他：「……三拍。」\n\n老闆：還——沒——好——\n\n你排隊的時候，都在做什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #早餐店 #排隊",
+ "ig": "全世界最快的人，在排隊買早餐。\n\n前面有十四個人，每個人在他眼裡都是慢動作。\n老闆翻一顆蛋，要四分鐘。菜單他看完了，兩次。連屋簷滴一滴水，他都等得到它落地。\n\n終於輪到他：「……三拍。」\n\n老闆：還——沒——好——\n\n你排隊的時候，都在做什麼？\n\nHe can end any point in three shots. He still has to wait for his eggs like everybody else 🍳\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #早餐店 #排隊",
  "threads": "疾風打球只要三拍。\n買早餐要排十四個人。\n\n再快的人，也要等老闆翻蛋。\n你排隊都在做什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Even the fastest man waits for eggs",
+  "ig": "He can end any point in three shots. He still has to wait for his eggs like everybody else 🍳"
+ }
 }
