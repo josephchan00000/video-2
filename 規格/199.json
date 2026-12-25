@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Always half a beat late? Squat first"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1389,
     1458
-   ]
+   ],
+   "en": "In sumo, it starts when both squat."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Tennis, too."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1373,
     1474
-   ]
+   ],
+   "en": "He's standing up, racket hanging."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     514,
     1466
-   ]
+   ],
+   "en": "The racket head has 80 cm extra to go."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1383,
     1467
-   ]
+   ],
+   "en": "One: feet wider than your shoulders."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "Two: bend your knees, sit low."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1392,
     1456
-   ]
+   ],
+   "en": "Three: racket up at chest, left hand on it."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "As your opponent hits, do a tiny hop."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     452,
     1480
-   ]
+   ],
+   "en": "You get there 0.1 seconds sooner."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1394,
     1453
-   ]
+   ],
+   "en": "Today: before each ball, squat and count one."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "\"Not squatting yet? Doesn't count.\""
   }
  ],
  "labels": [
@@ -332,7 +344,7 @@
    55.17
   ]
  ],
- "ig": "相撲，兩邊都蹲好才算開始。網球也是。\n\n很多人慢半拍，不是腳慢，是還沒準備好。拍子垂在腳邊，拍頭要多走 80 公分才到胸口。\n\n一，腳踩開，比肩膀寬。\n二，膝蓋彎，屁股坐低。\n三，拍頭到胸口，左手扶著拍喉。\n\n對手一打，輕輕跳一下再動。實驗量過，會早 0.1 秒碰到目標。\n\n今天就練：每一球之前，蹲好，心裡數一。\n\n你們球友裡，誰的拍子永遠垂在腳邊？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #準備姿勢 #相撲",
+ "ig": "相撲，兩邊都蹲好才算開始。網球也是。\n\n很多人慢半拍，不是腳慢，是還沒準備好。拍子垂在腳邊，拍頭要多走 80 公分才到胸口。\n\n一，腳踩開，比肩膀寬。\n二，膝蓋彎，屁股坐低。\n三，拍頭到胸口，左手扶著拍喉。\n\n對手一打，輕輕跳一下再動。實驗量過，會早 0.1 秒碰到目標。\n\n今天就練：每一球之前，蹲好，心裡數一。\n\n你們球友裡，誰的拍子永遠垂在腳邊？\n\nYou're not slow, you're just not ready. Feet wide, sit low, racket up at your chest, then a tiny hop as your opponent hits. You'll get there about 0.1 seconds sooner 🍠\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #準備姿勢 #相撲",
  "threads": "慢半拍的人，通常不是腳慢，是還沒蹲好。\n\n腳踩開、屁股坐低、拍頭到胸口。\n對手一打，輕輕跳一下，早 0.1 秒。\n\n你打球的時候，會記得蹲嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -352,5 +364,10 @@
    "一般教練教學的準備姿勢；羽球世界前幾名的選手，墊步落地時兩腳距離平均是身高的一半（PMC11698525）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "dea4a5a52383a52805c9f5e6dffc4f05441996bb",
+ "en": {
+  "title": "Always half a beat late? Squat first",
+  "ig": "You're not slow, you're just not ready. Feet wide, sit low, racket up at your chest, then a tiny hop as your opponent hits. You'll get there about 0.1 seconds sooner 🍠"
+ }
 }
