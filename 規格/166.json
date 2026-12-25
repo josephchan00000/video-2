@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three smiling consorts. No ball to play."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 3.25,
    "words": 11,
    "text": "皇上今天，只跟一個人對打。",
-   "y": null
+   "y": null,
+   "en": "Today, the Emperor will play only one of them."
   },
   {
    "t": [
@@ -91,7 +93,8 @@
    "need": 2.75,
    "words": 9,
    "text": "三位娘娘，都笑著遞球。",
-   "y": null
+   "y": null,
+   "en": "All three consorts offer a ball and smile."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "need": 2.25,
    "words": 7,
    "text": "臣妾這顆，剛烤過。／蘆筍鵝",
-   "y": null
+   "y": null,
+   "en": "\"Mine is freshly baked.\""
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 2.25,
    "words": 7,
    "text": "臣妾這顆，有繡花。／蘿絲",
-   "y": null
+   "y": null,
+   "en": "\"Mine is embroidered.\""
   },
   {
    "t": [
@@ -124,7 +129,8 @@
    "need": 2.75,
    "words": 9,
    "text": "臣妾這顆，泡過番茄汁。／番茄醬",
-   "y": null
+   "y": null,
+   "en": "\"Mine was soaked in tomato juice.\""
   },
   {
    "t": [
@@ -135,7 +141,8 @@
    "need": 1.8,
    "words": 5,
    "text": "……朕自己有帶。／皇上",
-   "y": null
+   "y": null,
+   "en": "\"…I brought my own.\""
   },
   {
    "t": [
@@ -146,7 +153,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這球，出界了。／三位娘娘",
-   "y": null
+   "y": null,
+   "en": "\"That ball was out.\""
   },
   {
    "t": [
@@ -157,7 +165,8 @@
    "need": 1.8,
    "words": 2,
    "text": "（退下）",
-   "y": null
+   "y": null,
+   "en": "(They withdraw.)"
   }
  ],
  "labels": [
@@ -255,8 +264,13 @@
    49.33
   ]
  ],
- "ig": "皇上今天，只跟一個人對打。三位娘娘都笑著遞球。\n\n蘆筍鵝：臣妾這顆，剛烤過。\n蘿絲：臣妾這顆，有繡花。（針還在上面）\n番茄醬：臣妾這顆，泡過番茄汁。\n\n皇上：……朕自己有帶。\n\n然後他打出界了。\n三位娘娘異口同聲：這球，出界了。（退下）\n\n如果是你，你會選哪一顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #宮廷劇 #宮鬥",
+ "ig": "皇上今天，只跟一個人對打。三位娘娘都笑著遞球。\n\n蘆筍鵝：臣妾這顆，剛烤過。\n蘿絲：臣妾這顆，有繡花。（針還在上面）\n番茄醬：臣妾這顆，泡過番茄汁。\n\n皇上：……朕自己有帶。\n\n然後他打出界了。\n三位娘娘異口同聲：這球，出界了。（退下）\n\n如果是你，你會選哪一顆？\n\nToday, the Emperor will play only one of them, and all three consorts offer a ball and smile 👑 One is freshly baked, one is embroidered (the needles are still in it), one was soaked in tomato juice. He brought his own. Then he hit it out. Which ball would you pick?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #宮廷劇 #宮鬥",
  "threads": "皇上要打球，三位娘娘搶著遞球：\n一顆剛烤過，一顆針還在上面，一顆泡過番茄汁。\n\n你選哪一顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "227141db7129960bc8cb245e2ae767e06da4515a",
+ "en": {
+  "title": "Three smiling consorts. No ball to play.",
+  "ig": "Today, the Emperor will play only one of them, and all three consorts offer a ball and smile 👑 One is freshly baked, one is embroidered (the needles are still in it), one was soaked in tomato juice. He brought his own. Then he hit it out. Which ball would you pick?"
+ }
 }
