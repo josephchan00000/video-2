@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Five minutes to go. Still sitting there?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1368,
     1491
-   ]
+   ],
+   "en": "Attention, everyone!"
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "Five minutes to go. Wake your body up!"
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1363,
     1496
-   ]
+   ],
+   "en": "One: jog two laps."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "Get your heart going first."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1360,
     1499
-   ]
+   ],
+   "en": "Two: jumping jacks."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "Wake up your shoulders and legs together."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1369,
     1490
-   ]
+   ],
+   "en": "Three: lunge and twist."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "That's how your forehand turns."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1366,
     1493
-   ]
+   ],
+   "en": "Four: shadow swings."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "No ball, but swing all the way."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "One study: static stretching, no faster serve."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "Dynamic warm-up: 1% to 3% faster."
   },
   {
    "t": [
@@ -247,7 +260,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "You, the fridge in row three. Focus."
   }
  ],
  "labels": [],
@@ -277,7 +291,7 @@
    50.88
   ]
  ],
- "ig": "上場前五分鐘，照著做：\n\n一、跑兩圈：讓心跳先上來。\n二、開合跳：肩膀跟腳一起醒。\n三、弓步轉身：正手就是這樣轉的。\n四、空揮：沒有球，也要揮滿。\n\n有研究找了 26 位青少年選手來量：\n坐著拉筋，發球沒有變快；\n動起來熱身，發球快了 1% 到 3%。\n\n（第三排那個冰箱，認真一點）\n\n你平常上場前，都熱身幾分鐘？老實說。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #熱身",
+ "ig": "上場前五分鐘，照著做：\n\n一、跑兩圈：讓心跳先上來。\n二、開合跳：肩膀跟腳一起醒。\n三、弓步轉身：正手就是這樣轉的。\n四、空揮：沒有球，也要揮滿。\n\n有研究找了 26 位青少年選手來量：\n坐著拉筋，發球沒有變快；\n動起來熱身，發球快了 1% 到 3%。\n\n（第三排那個冰箱，認真一點）\n\n你平常上場前，都熱身幾分鐘？老實說。\n\nFive minutes before you play: two laps, jumping jacks, lunge and twist, shadow swings. In one study, a moving warm-up made serves 1–3% faster. Sitting and stretching didn't 📣 How long do you really warm up?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #熱身",
  "threads": "上場前五分鐘，不要坐著拉筋。\n\n跑兩圈、開合跳、弓步轉身、空揮。\n研究量過：動起來熱身，發球快 1% 到 3%；坐著拉筋，沒變快。\n\n你上場前都熱身幾分鐘？老實說。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -293,5 +307,10 @@
    "Ayala et al. 2016, PLOS One 11(4):e0152790"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "ca4e1286aa48038dbd3f557014c09d2a025cf886",
+ "en": {
+  "title": "Five minutes to go. Still sitting there?",
+  "ig": "Five minutes before you play: two laps, jumping jacks, lunge and twist, shadow swings. In one study, a moving warm-up made serves 1–3% faster. Sitting and stretching didn't 📣 How long do you really warm up?"
+ }
 }
