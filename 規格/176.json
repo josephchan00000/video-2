@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 51,
  "color": "#00F0FF",
- "name": "發球的最後一下_轉門把",
- "file": "影片/176_發球的最後一下_轉門把.mp4",
- "cover": "首圖/176_發球的最後一下_轉門把.jpg",
- "music": "音軌/176_發球的最後一下_轉門把_音樂.m4a",
- "sfx": "音軌/176_發球的最後一下_轉門把_音效.m4a",
- "key": "往哪邊",
+ "name": "發球一直沒力_最後少了轉門把",
+ "file": "影片/176_發球一直沒力_最後少了轉門把.mp4",
+ "cover": "首圖/176_發球一直沒力_最後少了轉門把.jpg",
+ "music": "音軌/176_發球一直沒力_最後少了轉門把_音樂.m4a",
+ "sfx": "音軌/176_發球一直沒力_最後少了轉門把_音效.m4a",
+ "key": "轉門把",
  "size": [
   1080,
   1920
@@ -69,11 +69,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "發球最後那一下／手到底往哪邊轉？",
+   "text": "發球一直沒力？／最後少了轉門把",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Weak serve? Finish with a doorknob turn"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "need": 3.5,
    "words": 12,
    "text": "發球最後那一下，皮膚擋住了。",
-   "y": null
+   "y": null,
+   "en": "Skin hides the last move of your serve."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "need": 3.25,
    "words": 11,
    "text": "前臂兩根骨頭，會轉到交叉。",
-   "y": null
+   "y": null,
+   "en": "Your two forearm bones twist and cross."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "need": 3.0,
    "words": 10,
    "text": "打到球以前，拍框對著球。",
-   "y": null
+   "y": null,
+   "en": "Before contact: racket edge to the ball."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打到那一刻，拍面轉正。",
-   "y": null
+   "y": null,
+   "en": "At contact: the strings turn square."
   },
   {
    "t": [
@@ -128,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打完還在轉，拇指朝下。",
-   "y": null
+   "y": null,
+   "en": "After: still turning, thumb down."
   },
   {
    "t": [
@@ -139,7 +145,8 @@
    "need": 2.75,
    "words": 9,
    "text": "就像把門把，往外轉開。",
-   "y": null
+   "y": null,
+   "en": "Like turning a doorknob outward."
   },
   {
    "t": [
@@ -153,7 +160,8 @@
    "y": [
     943,
     996
-   ]
+   ],
+   "en": "Half your racket speed is this arm turn."
   },
   {
    "t": [
@@ -164,7 +172,8 @@
    "need": 3.75,
    "words": 13,
    "text": "今天就練：握短拍，打完拇指朝下。",
-   "y": null
+   "y": null,
+   "en": "Today: choke up, finish thumb down."
   },
   {
    "t": [
@@ -175,7 +184,8 @@
    "need": 2.0,
    "words": 6,
    "text": "十球，八球打平。",
-   "y": null
+   "y": null,
+   "en": "Hit 8 out of 10 flat."
   },
   {
    "t": [
@@ -186,7 +196,8 @@
    "need": 2.5,
    "words": 8,
    "text": "門開了，球就出去了。",
-   "y": null
+   "y": null,
+   "en": "The door opens, and the ball's out."
   }
  ],
  "labels": [
@@ -244,7 +255,7 @@
    54.46
   ]
  ],
- "ig": "發球的最後一下，藏在皮膚底下，所以這集照了三張 X 光。\n\n1 打到以前：拍框對著球，像要拿刀切下去\n2 打到那一刻：手臂一轉，拍面轉正\n3 打完還在轉：拇指朝下\n\n動作就像把門把往外轉開。\n研究量過，拍頭的速度有一半來自手臂這一轉。\n\n今天就練：握短一點，站近一點，打完看看拇指有沒有朝下。十球，八球打平就過關。\n\n你發球打完，拇指是朝上還是朝下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #平擊發球",
+ "ig": "發球的最後一下，藏在皮膚底下，所以這集照了三張 X 光。\n\n1 打到以前：拍框對著球，像要拿刀切下去\n2 打到那一刻：手臂一轉，拍面轉正\n3 打完還在轉：拇指朝下\n\n動作就像把門把往外轉開。\n研究量過，拍頭的速度有一半來自手臂這一轉。\n\n今天就練：握短一點，站近一點，打完看看拇指有沒有朝下。十球，八球打平就過關。\n\n你發球打完，拇指是朝上還是朝下？\n\nThe last move of a serve is hidden under your skin, so we took X-rays 🩻 Edge to the ball, strings turn square at contact, thumb down after. About half your racket speed comes from that turn.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #平擊發球",
  "threads": "發球老是切歪？通常是少轉了一下。\n\n拍框先對著球上去，最後像轉門把一樣轉開，打完拇指朝下。\n\n你現在比一次，拇指朝哪？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -268,5 +279,10 @@
    "畫面說明"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "febfe95fe7db0a3c367b9b8ae93ecedbb647202a",
+ "en": {
+  "title": "Weak serve? Finish with a doorknob turn",
+  "ig": "The last move of a serve is hidden under your skin, so we took X-rays 🩻 Edge to the ball, strings turn square at contact, thumb down after. About half your racket speed comes from that turn."
+ }
 }
