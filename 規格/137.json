@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Just watch their feet. How many steps?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "Today, feet only."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Most people take about four steps a ball."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "Good players take ten."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Big steps first, to get there."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Small steps after, to get it right."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Skip those and all you can do is reach."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "Try it today: before every hit,"
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "take three little steps."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "Busy up top. Busier down below."
   }
  ],
  "labels": [
@@ -264,7 +274,7 @@
    48.54
   ]
  ],
- "ig": "今天把上半身遮起來，只看腳。\n\n一般人一球大概走四步，高手走十步。\n前面大步，負責到；後面小步，負責準。\n\n少了那幾個小碎步，就只能伸手去撈。\n今天就練：每次打之前，先踩三個小步。\n\n你打一球走幾步，數過嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #腳步",
+ "ig": "今天把上半身遮起來，只看腳。\n\n一般人一球大概走四步，高手走十步。\n前面大步，負責到；後面小步，負責準。\n\n少了那幾個小碎步，就只能伸手去撈。\n今天就練：每次打之前，先踩三個小步。\n\n你打一球走幾步，數過嗎？\n\nWe covered the top half so you can watch the feet 👟 Most people take about four steps per ball, good players take ten. Big steps get you there, small steps get you set. Three little steps before every hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #腳步",
  "threads": "高手一球走十步，前三步跑到，後面七步都在微調。\n\n你數過自己幾步嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -280,5 +290,10 @@
    "教練共通的說法（TennisOne〈Steps in tennis〉談調整步）；影片裡 3 大步＋7 小步是示範，不是統計"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "2f95ed88028ad6e50a5b3cbc38c94ee6358a0f6a",
+ "en": {
+  "title": "Just watch their feet. How many steps?",
+  "ig": "We covered the top half so you can watch the feet 👟 Most people take about four steps per ball, good players take ten. Big steps get you there, small steps get you set. Three little steps before every hit."
+ }
 }
