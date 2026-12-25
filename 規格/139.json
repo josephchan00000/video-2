@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 39,
  "color": "#00F0FF",
- "name": "這顆球還能用嗎",
- "file": "影片/139_這顆球還能用嗎.mp4",
- "cover": "首圖/139_這顆球還能用嗎.jpg",
- "music": "音軌/139_這顆球還能用嗎_音樂.m4a",
- "sfx": "音軌/139_這顆球還能用嗎_音效.m4a",
- "key": "多高",
+ "name": "你的球老了嗎_在家就量得出來",
+ "file": "影片/139_你的球老了嗎_在家就量得出來.mp4",
+ "cover": "首圖/139_你的球老了嗎_在家就量得出來.jpg",
+ "music": "音軌/139_你的球老了嗎_在家就量得出來_音樂.m4a",
+ "sfx": "音軌/139_你的球老了嗎_在家就量得出來_音效.m4a",
+ "key": "在家就量得出來",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "從一百公分放手／他會彈多高？",
+   "text": "你的球老了嗎？／在家就量得出來",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is your ball too old? Test it at home"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     152,
     387
-   ]
+   ],
+   "en": "Is this ball still good?"
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "Drop it from 100 centimeters."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     275,
     1352
-   ]
+   ],
+   "en": "Bounces above 53? Pass."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "This one? Only 44."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     280,
     380
-   ]
+   ],
+   "en": "The air inside slowly leaks out."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "You can test it at home, too."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     291,
     1235
-   ]
+   ],
+   "en": "Drop from your waist. Below the knee? Replace."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     275,
     384
-   ]
+   ],
+   "en": "Next."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1234,
     1365
-   ]
+   ],
+   "en": "Fail."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1234,
     1365
-   ]
+   ],
+   "en": "…He's not a ball."
   }
  ],
  "labels": [
@@ -321,7 +332,7 @@
    47.08
   ]
  ],
- "ig": "你袋子裡那顆球，還能用嗎？\n\n比賽用球有標準：從 254 公分落下，要彈到 135～147 公分。\n換算成一百公分，就是 53～58 公分。\n\n在家裡也能量：\n1️⃣ 找一塊硬地板\n2️⃣ 把球拿到腰的高度，放手，不要丟\n3️⃣ 彈不過膝蓋，就可以退休了\n\n球打開以後，裡面的氣會慢慢漏掉，放著不打也會。\n\n不合格的球不用丟：給桌腳穿、給狗狗追，都很合格。\n\n你家最老的那顆球，幾歲了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #網球新手",
+ "ig": "你袋子裡那顆球，還能用嗎？\n\n比賽用球有標準：從 254 公分落下，要彈到 135～147 公分。\n換算成一百公分，就是 53～58 公分。\n\n在家裡也能量：\n1️⃣ 找一塊硬地板\n2️⃣ 把球拿到腰的高度，放手，不要丟\n3️⃣ 彈不過膝蓋，就可以退休了\n\n球打開以後，裡面的氣會慢慢漏掉，放著不打也會。\n\n不合格的球不用丟：給桌腳穿、給狗狗追，都很合格。\n\n你家最老的那顆球，幾歲了？\n\nIs that old ball in your bag still good? 🎾 Find a hard floor, hold the ball at your waist, and let go. If it doesn't bounce past your knee, it's time to retire it. The air leaks out even if you never play with it. Table legs and dogs will love the old ones. How old is your oldest ball?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #網球新手",
  "threads": "網球放著不打，也會老。\n\n從腰的高度放手，彈不過膝蓋，就可以退休了。\n（比賽用球的標準：一百公分，大約要彈到 53～58）\n\n你家最老的那顆球，幾歲了？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -341,5 +352,10 @@
    "估法，不是正式測量"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "12568601d567f26c4f1964a4a84d7b23cd70e624",
+ "en": {
+  "title": "Is your ball too old? Test it at home",
+  "ig": "Is that old ball in your bag still good? 🎾 Find a hard floor, hold the ball at your waist, and let go. If it doesn't bounce past your knee, it's time to retire it. The air leaks out even if you never play with it. Table legs and dogs will love the old ones. How old is your oldest ball?"
+ }
 }
