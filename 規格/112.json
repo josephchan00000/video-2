@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He found a pink racket. He transformed."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1359,
     1440
-   ]
+   ],
+   "en": "Mr. Confirm. Last round before he clocks out."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "Whoever finds it has to transform."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "…is there a form to sign?"
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1356,
     1443
-   ]
+   ],
+   "en": "(Transforming. Please wait.)"
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1332,
     1467
-   ]
+   ],
+   "en": "Ribbons. Confirmed."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1331,
     1468
-   ]
+   ],
+   "en": "Stars. Confirmed."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1329,
     1470
-   ]
+   ],
+   "en": "Bow. Confirmed."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1235,
     1424
-   ]
+   ],
+   "en": "Love and safety."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1275,
     1464
-   ]
+   ],
+   "en": "Both are required."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1349,
     1451
-   ]
+   ],
+   "en": "Streetlight: fixed."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1339,
     1461
-   ]
+   ],
+   "en": "…I'm expensing this."
   }
  ],
  "labels": [],
@@ -265,8 +277,12 @@
    45.88
   ]
  ],
- "ig": "下班前最後巡場，地上有一支粉紅色球拍。\n\n「撿到的人，要變身喔。」\n「……有簽收單嗎？」\n\n緞帶，確認。✅\n星星，確認。✅\n蝴蝶結，確認。✅\n\n愛與安全，缺一不可💗\n（路燈順便修好了）\n\n他的表情從頭到尾沒有變過。\n\n……這個要報帳。\n\n你們公司這種可以報嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #魔法少女 #大叔",
+ "ig": "下班前最後巡場，地上有一支粉紅色球拍。\n\n「撿到的人，要變身喔。」\n「……有簽收單嗎？」\n\n緞帶，確認。✅\n星星，確認。✅\n蝴蝶結，確認。✅\n\n愛與安全，缺一不可💗\n（路燈順便修好了）\n\n他的表情從頭到尾沒有變過。\n\n……這個要報帳。\n\n你們公司這種可以報嗎？\n\nA safety inspector finds a magical pink racket and follows procedure ✅ His face never changes once.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #魔法少女 #大叔",
  "threads": "「撿到的人，要變身喔。」\n「……有簽收單嗎？」\n\n緞帶，確認。星星，確認。蝴蝶結，確認。\n大叔的表情從頭到尾沒變過。\n\n……這個要報帳。你們公司可以報嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "He found a pink racket. He transformed.",
+  "ig": "A safety inspector finds a magical pink racket and follows procedure ✅ His face never changes once."
+ }
 }
