@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The best ninja in town keeps getting caught"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1391,
     1470
-   ]
+   ],
+   "en": "Tonight, the village's best ninja strikes."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "No shadow. No footsteps."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Over the wall in one move."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1391,
     1472
-   ]
+   ],
+   "en": "On the ceiling, not even breathing."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "\"Who's there?\""
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "\"…Meow.\""
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1384,
     1477
-   ]
+   ],
+   "en": "\"Oh. A cat with a bell.\""
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Target secured."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1391,
     1470
-   ]
+   ],
+   "en": "By the time he left, everyone was awake."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1351,
     1511
-   ]
+   ],
+   "en": "…Ding."
   }
  ],
  "labels": [],
@@ -247,8 +258,13 @@
    48.83
   ]
  ],
- "ig": "全村最強的忍者，今晚出動。\n\n沒有影子，沒有腳步聲。翻牆，一氣呵成。貼在天花板上，連呼吸都停了。\n\n（叮）\n\n守衛：「誰？」\n他：「……喵。」\n\n他是一顆鈴鐺。設定上，他就輸了。\n\n你也有那種，一緊張就會發出聲音的朋友嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #忍者",
+ "ig": "全村最強的忍者，今晚出動。\n\n沒有影子，沒有腳步聲。翻牆，一氣呵成。貼在天花板上，連呼吸都停了。\n\n（叮）\n\n守衛：「誰？」\n他：「……喵。」\n\n他是一顆鈴鐺。設定上，他就輸了。\n\n你也有那種，一緊張就會發出聲音的朋友嗎？\n\nNo shadow, no footsteps, perfect technique. One small problem: he's a bell 🔔 Do you have a friend who makes noise when they're nervous?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #忍者",
  "threads": "全村最強的忍者，動作滿分，潛入滿分。\n\n唯一的缺點是：他是鈴鐺。\n\n（叮）\n\n如果是你，你會怎麼幫他消音？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "6a924dd08119ab8cf7c96152355b22943bd190a8",
+ "en": {
+  "title": "The best ninja in town keeps getting caught",
+  "ig": "No shadow, no footsteps, perfect technique. One small problem: he's a bell 🔔 Do you have a friend who makes noise when they're nervous?"
+ }
 }
