@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Scared of double faults? Don't push it"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "A second serve is a skydive."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1369,
     1479
-   ]
+   ],
+   "en": "Scared? All the more reason."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     831,
     1470
-   ]
+   ],
+   "en": "Go soft, and you clear by just 15 cm."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     152,
     1473
-   ]
+   ],
+   "en": "Pros swing just as fast on the second."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1370,
     1479
-   ]
+   ],
+   "en": "But the ball is 24% slower."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1369,
     1483
-   ]
+   ],
+   "en": "All that power goes to spin."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1369,
     1483
-   ]
+   ],
+   "en": "No spin: a tiny window."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1369,
     1479
-   ]
+   ],
+   "en": "Spin: twice as big."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     152,
     1472
-   ]
+   ],
+   "en": "Swing full speed, but only brush up."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1369,
     1478
-   ]
+   ],
+   "en": "Three. Two. One."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1369,
     1483
-   ]
+   ],
+   "en": "A timid swing finds the net."
   }
  ],
  "labels": [
@@ -360,7 +372,7 @@
    43.71
   ]
  ],
- "ig": "發第二球，就是跳傘。\n越怕，越要跳。\n\n手一軟，球過網只剩 15 公分。\n\n高手的二發，拍子跟一發一樣快。\n可是球慢了兩成四，那些力氣，都拿去轉了。\n\n球一轉，能進的角度大了一倍。\n\n今天就練：二發全力揮，只准往上刷。\n\n你的二發，是推過去，還是跳下去？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #跳傘",
+ "ig": "發第二球，就是跳傘。\n越怕，越要跳。\n\n手一軟，球過網只剩 15 公分。\n\n高手的二發，拍子跟一發一樣快。\n可是球慢了兩成四，那些力氣，都拿去轉了。\n\n球一轉，能進的角度大了一倍。\n\n今天就練：二發全力揮，只准往上刷。\n\n你的二發，是推過去，還是跳下去？\n\nA second serve is a skydive: the more scared you are, the more you have to commit 🪂 Swing just as fast, brush up, and let the spin bring it down.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #跳傘",
  "threads": "二發不是「輕一點」。\n研究量過：高手的一發、二發，拍子速度沒有差，差在力氣拿去轉。\n\n手一軟，過網只剩 15 公分。\n\n你二發都怎麼打？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -376,5 +388,9 @@
    "同一個算法，算過網又落在發球區內的角度範圍"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Scared of double faults? Don't push it",
+  "ig": "A second serve is a skydive: the more scared you are, the more you have to commit 🪂 Swing just as fast, brush up, and let the spin bring it down."
+ }
 }
