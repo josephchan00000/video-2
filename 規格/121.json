@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A racket nothing sticks to. Buy it?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1293,
     1578
-   ]
+   ],
+   "en": "Nonstick racket! Three minutes left!"
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1282,
     1589
-   ]
+   ],
+   "en": "Premium coating. Nothing sticks."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1357,
     1514
-   ]
+   ],
+   "en": "Eggs don't stick."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1364,
     1507
-   ]
+   ],
+   "en": "Cheese doesn't stick."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1364,
     1507
-   ]
+   ],
+   "en": "Tennis balls really don't stick!"
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1279,
     1592
-   ]
+   ],
+   "en": "Was 12,000. Now 999!"
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1279,
     1592
-   ]
+   ],
+   "en": "Tested by a pro."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "need": 2.75,
    "words": 9,
    "text": "用了三個月，手感很滑。",
-   "y": null
+   "y": null,
+   "en": "\"Three months in. Feels very slippery.\""
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1364,
     1507
-   ]
+   ],
+   "en": "Call now!"
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1365,
     1506
-   ]
+   ],
+   "en": "…The phone doesn't stick either."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1282,
     1589
-   ]
+   ],
+   "en": "Truly nonstick. Zero balls returned."
   }
  ],
  "labels": [
@@ -432,8 +444,13 @@
    45.67
   ]
  ],
- "ig": "不沾球拍，只剩三分鐘！\n\n雞蛋不沾。起司也不沾。網球更不沾。\n原價一萬二，現在 999，再送一支一樣不沾的。\n\n使用者奶油小姐：「用了三個月，手感很滑。」\n\n你買過最後悔的電視購物是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #電視購物 #不沾鍋",
+ "ig": "不沾球拍，只剩三分鐘！\n\n雞蛋不沾。起司也不沾。網球更不沾。\n原價一萬二，現在 999，再送一支一樣不沾的。\n\n使用者奶油小姐：「用了三個月，手感很滑。」\n\n你買過最後悔的電視購物是什麼？\n\nThe nonstick racket: eggs slide off, cheese slides off, and tennis balls slide off even better 🍳 Was 12,000, now 999, and you get a second one just as nonstick.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #電視購物 #不沾鍋",
  "threads": "不沾球拍，什麼都不沾。\n\n雞蛋不沾，起司不沾，網球也不沾。\n真的不沾，一球都沒接到。\n\n你家有哪個東西也是買了才發現用不到？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "e3d9b397b5991ccc79c9f5fafde9a46497684ec3",
+ "en": {
+  "title": "A racket nothing sticks to. Buy it?",
+  "ig": "The nonstick racket: eggs slide off, cheese slides off, and tennis balls slide off even better 🍳 Was 12,000, now 999, and you get a second one just as nonstick."
+ }
 }
