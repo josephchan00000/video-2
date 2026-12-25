@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Essay: \"My Dream Job.\" Why redo it?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1391,
     1484
-   ]
+   ],
+   "en": "When I grow up, I want to be a tennis ball."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1391,
     1484
-   ]
+   ],
+   "en": "Because everyone would look at me all day."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1387,
     1484
-   ]
+   ],
+   "en": "And tennis balls don't get homework."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1391,
     1484
-   ]
+   ],
+   "en": "If I fall, somebody picks me up."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1395,
     1479
-   ]
+   ],
+   "en": "When I'm old, I'll work under a chair leg."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1382,
     1493
-   ]
+   ],
+   "en": "Teacher wrote: Please redo."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1391,
     1488
-   ]
+   ],
+   "en": "That night, the teacher read it again."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     833,
     1499
-   ]
+   ],
+   "en": "Comment: \"Me too.\""
   }
  ],
  "labels": [],
@@ -219,8 +228,13 @@
    50.75
   ]
  ],
- "ig": "作文題目：我的志願。\n\n我的志願，是當一顆網球。\n因為大家都會一直看著我。\n而且網球不用寫功課。\n掉了，會有人把我撿回來。\n老了，就去椅子腳下面上班。\n\n老師寫：請重寫。\n\n晚上，老師又看了一遍。\n\n你小時候的志願，寫了什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #我的志願",
+ "ig": "作文題目：我的志願。\n\n我的志願，是當一顆網球。\n因為大家都會一直看著我。\n而且網球不用寫功課。\n掉了，會有人把我撿回來。\n老了，就去椅子腳下面上班。\n\n老師寫：請重寫。\n\n晚上，老師又看了一遍。\n\n你小時候的志願，寫了什麼？\n\nA kid's essay about growing up to be a tennis ball. The teacher said redo it, then read it once more that night 🎾 What did you want to be?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #我的志願",
  "threads": "我的志願是當一顆網球。\n\n大家都會看著我，不用寫功課，掉了有人撿。\n\n老了還可以去椅子腳下面上班。\n\n老師叫我重寫。你小時候寫什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "54f3b6ccd389c02fcbf30aa1c989b5fc4b275757",
+ "en": {
+  "title": "Essay: \"My Dream Job.\" Why redo it?",
+  "ig": "A kid's essay about growing up to be a tennis ball. The teacher said redo it, then read it once more that night 🎾 What did you want to be?"
+ }
 }
