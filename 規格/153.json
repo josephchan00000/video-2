@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The elevator opens. Is that the Moon?"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1386,
     1493
-   ]
+   ],
+   "en": "Which floor, please?"
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1384,
     1500
-   ]
+   ],
+   "en": "The tennis court."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1386,
     1493
-   ]
+   ],
+   "en": "Third floor: snow."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1386,
     1497
-   ]
+   ],
+   "en": "Sixth floor: lava."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1386,
     1493
-   ]
+   ],
+   "en": "Eighth floor: the ocean floor."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1386,
     1493
-   ]
+   ],
+   "en": "Eleventh floor: the Moon."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     1386,
     1497
-   ]
+   ],
+   "en": "Thirteenth floor."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     1368,
     1511
-   ]
+   ],
+   "en": "It's full."
   }
  ],
  "labels": [],
@@ -203,8 +212,13 @@
    42.25
   ]
  ],
- "ig": "他只是想去球場。\n\n三樓是雪地，六樓是岩漿，八樓是海底，十一樓是月球。電梯先生面無表情，一層一層喊。\n\n終於到了十三樓。客滿。\n\n你會在哪一樓出去？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #電梯 #短劇",
+ "ig": "他只是想去球場。\n\n三樓是雪地，六樓是岩漿，八樓是海底，十一樓是月球。電梯先生面無表情，一層一層喊。\n\n終於到了十三樓。客滿。\n\n你會在哪一樓出去？\n\nHe only wanted the tennis court. Snow, lava, the ocean floor, the Moon 🛗 Finally, the thirteenth floor. It's full.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #電梯 #短劇",
  "threads": "「請問，去幾樓？」\n\n「球場。」\n\n「十三樓，客滿。」\n\n（電梯先生的表情，從頭到尾沒有變過。）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "d887222c34319c02142ae51185a68772844c4103",
+ "en": {
+  "title": "The elevator opens. Is that the Moon?",
+  "ig": "He only wanted the tennis court. Snow, lava, the ocean floor, the Moon 🛗 Finally, the thirteenth floor. It's full."
+ }
 }
