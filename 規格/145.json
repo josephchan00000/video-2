@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "In turbulence, please hug your racket."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1371,
     1462
-   ]
+   ],
+   "en": "Welcome aboard Neon Air."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1371,
     1470
-   ]
+   ],
+   "en": "Please fasten your wristbands."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1384,
     1457
-   ]
+   ],
+   "en": "In turbulence, hug your own racket."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1375,
     1459
-   ]
+   ],
+   "en": "Exits are at both ends of the baseline."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1375,
     1460
-   ]
+   ],
+   "en": "Do not inflate your life vest yet."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1371,
     1467
-   ]
+   ],
+   "en": "…He inflated it."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1375,
     1460
-   ]
+   ],
+   "en": "Oxygen masks will drop automatically."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1371,
     1463
-   ]
+   ],
+   "en": "No lobs during the flight, please."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1371,
     1463
-   ]
+   ],
+   "en": "We are still in turbulence."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1371,
     1463
-   ]
+   ],
+   "en": "This flight has not taken off yet."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1371,
     1462
-   ]
+   ],
+   "en": "Turbulence provided by a little devil."
   }
  ],
  "labels": [],
@@ -261,8 +273,13 @@
    37.92
   ]
  ],
- "ig": "歡迎搭乘霓虹航空。\n\n請繫好您的護腕。\n遇到亂流，請抱住自己的球拍。\n逃生出口在底線兩側，救生衣請先不要充氣。\n\n至於亂流是哪裡來的……看到最後。\n\n你坐飛機最怕哪一種乘客？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #飛機 #搞笑",
+ "ig": "歡迎搭乘霓虹航空。\n\n請繫好您的護腕。\n遇到亂流，請抱住自己的球拍。\n逃生出口在底線兩側，救生衣請先不要充氣。\n\n至於亂流是哪裡來的……看到最後。\n\n你坐飛機最怕哪一種乘客？\n\nWelcome aboard Neon Air ✈️ Please fasten your wristbands, hug your own racket, and don't inflate your life vest yet. Stay to the end to find out where the turbulence comes from.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #飛機 #搞笑",
  "threads": "霓虹航空的飛安影片：亂流的時候，請抱住自己的球拍。\n\n最後才知道亂流是誰提供的。你敢搭嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "7433a847c99af46f2a6d8b3ed5c36f793bc55a89",
+ "en": {
+  "title": "In turbulence, please hug your racket.",
+  "ig": "Welcome aboard Neon Air ✈️ Please fasten your wristbands, hug your own racket, and don't inflate your life vest yet. Stay to the end to find out where the turbulence comes from."
+ }
 }
