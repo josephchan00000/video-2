@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Where does the round block go?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一起來唱，形狀歌。",
-   "y": null
+   "y": null,
+   "en": "Let's sing the Shape Song."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "need": 2.25,
    "words": 7,
    "text": "方形，放方形的洞。",
-   "y": null
+   "y": null,
+   "en": "Square block, square hole."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "need": 2.75,
    "words": 9,
    "text": "三角形，放三角形的洞。",
-   "y": null
+   "y": null,
+   "en": "Triangle block, triangle hole."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "need": 2.25,
    "words": 7,
    "text": "圓形，放圓形的洞。",
-   "y": null
+   "y": null,
+   "en": "Round block, round hole."
   },
   {
    "t": [
@@ -128,7 +133,8 @@
    "need": 1.8,
    "words": 5,
    "text": "大家都好棒。",
-   "y": null
+   "y": null,
+   "en": "Good job, everyone."
   },
   {
    "t": [
@@ -139,7 +145,8 @@
    "need": 1.8,
    "words": 4,
    "text": "三角形呢？",
-   "y": null
+   "y": null,
+   "en": "And the triangle?"
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "need": 1.8,
    "words": 4,
    "text": "方形的洞。",
-   "y": null
+   "y": null,
+   "en": "The square hole."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "need": 1.8,
    "words": 4,
    "text": "圓柱形呢？",
-   "y": null
+   "y": null,
+   "en": "And the cylinder?"
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "need": 1.8,
    "words": 4,
    "text": "方形的洞。",
-   "y": null
+   "y": null,
+   "en": "The square hole."
   },
   {
    "t": [
@@ -183,7 +193,8 @@
    "need": 1.8,
    "words": 3,
    "text": "圓形呢？",
-   "y": null
+   "y": null,
+   "en": "And the circle?"
   },
   {
    "t": [
@@ -194,7 +205,8 @@
    "need": 1.8,
    "words": 4,
    "text": "也是方形。",
-   "y": null
+   "y": null,
+   "en": "Also the square."
   },
   {
    "t": [
@@ -205,7 +217,8 @@
    "need": 1.8,
    "words": 4,
    "text": "那，網球呢？",
-   "y": null
+   "y": null,
+   "en": "And a tennis ball?"
   },
   {
    "t": [
@@ -216,7 +229,8 @@
    "need": 2.0,
    "words": 6,
    "text": "對，放方形的洞。",
-   "y": null
+   "y": null,
+   "en": "That's right. The square hole."
   }
  ],
  "labels": [],
@@ -250,8 +264,13 @@
    45.58
   ]
  ],
- "ig": "方形，放方形的洞。三角形，放三角形的洞。圓形，放圓形的洞。大家都好棒。\n\n然後老師發現，其實全部都可以放方形的洞。\n\n圓圈仔需要靜一靜。\n\n那，網球呢？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #兒歌 #積木",
+ "ig": "方形，放方形的洞。三角形，放三角形的洞。圓形，放圓形的洞。大家都好棒。\n\n然後老師發現，其實全部都可以放方形的洞。\n\n圓圈仔需要靜一靜。\n\n那，網球呢？\n\nSquare block, square hole. Triangle block, square hole. Round block… also the square hole 🟩 Ring Guy needs a moment.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #兒歌 #積木",
  "threads": "方形，放方形的洞。\n\n三角形，放方形的洞。\n\n圓形，放方形的洞。\n\n圓圈仔：（先離開了）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "54f3b6ccd389c02fcbf30aa1c989b5fc4b275757",
+ "en": {
+  "title": "Where does the round block go?",
+  "ig": "Square block, square hole. Triangle block, square hole. Round block… also the square hole 🟩 Ring Guy needs a moment."
+ }
 }
