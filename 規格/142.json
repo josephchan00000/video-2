@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It never runs. You still can't escape."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1352,
     1447
-   ]
+   ],
+   "en": "An ordinary afternoon by the lake."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1357,
     1443
-   ]
+   ],
+   "en": "It's not running. It just keeps walking."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1352,
     1447
-   ]
+   ],
+   "en": "Every time you look, it's closer."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1347,
     1453
-   ]
+   ],
+   "en": "\"…Let's pack up.\""
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1347,
     1453
-   ]
+   ],
+   "en": "Everyone starts packing."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "\"Walk faster!\""
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "…It's in front of us."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "It's looking at the ball."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1345,
     1454
-   ]
+   ],
+   "en": "Put the ball on the ground."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1337,
     1463
-   ]
+   ],
+   "en": "Back away slowly."
   }
  ],
  "labels": [],
@@ -255,8 +266,13 @@
    45.71
   ]
  ],
- "ig": "湖邊，很普通的下午。\n\n然後鵝來了🪿\n牠沒有跑，就是一直走。\n每看一次，就近一點。\n\n（遇到鵝的標準程序：把球，放在地上。慢慢後退。）\n\n你有被鵝追過嗎？跑了多遠？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #鵝 #恐怖片",
+ "ig": "湖邊，很普通的下午。\n\n然後鵝來了🪿\n牠沒有跑，就是一直走。\n每看一次，就近一點。\n\n（遇到鵝的標準程序：把球，放在地上。慢慢後退。）\n\n你有被鵝追過嗎？跑了多遠？\n\nA quiet afternoon by the lake. Then the goose shows up 🪿 It never runs. It just walks. Standard procedure: put the ball on the ground and back away slowly.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #鵝 #恐怖片",
  "threads": "牠沒有跑，牠就是一直走。\n\n每看一次，就近一點。\n\n把球，放在地上。慢慢後退。\n\n你有被鵝追過嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "cc9c3e74c82bab11e27f001d15f0d4d78b8fcec0",
+ "en": {
+  "title": "It never runs. You still can't escape.",
+  "ig": "A quiet afternoon by the lake. Then the goose shows up 🪿 It never runs. It just walks. Standard procedure: put the ball on the ground and back away slowly."
+ }
 }
