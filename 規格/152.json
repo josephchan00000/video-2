@@ -45,7 +45,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A whole night market from one seat?"
   },
   {
    "t": [
@@ -59,7 +60,8 @@
    "y": [
     1163,
     1276
-   ]
+   ],
+   "en": "Sit tight. Here we go."
   },
   {
    "t": [
@@ -73,7 +75,8 @@
    "y": [
     1163,
     1277
-   ]
+   ],
+   "en": "This stall stir-fries tennis balls."
   },
   {
    "t": [
@@ -87,7 +90,8 @@
    "y": [
     1170,
     1267
-   ]
+   ],
+   "en": "No need to walk. They come to you."
   },
   {
    "t": [
@@ -101,7 +105,8 @@
    "y": [
     1163,
     1277
-   ]
+   ],
+   "en": "Hey, that's my ball."
   },
   {
    "t": [
@@ -115,7 +120,8 @@
    "y": [
     1163,
     1275
-   ]
+   ],
+   "en": "…Fine, they can borrow it."
   },
   {
    "t": [
@@ -129,7 +135,8 @@
    "y": [
     1166,
     1271
-   ]
+   ],
+   "en": "It's back, with a tiny umbrella."
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "y": [
     1163,
     1270
-   ]
+   ],
+   "en": "This one's asleep."
   },
   {
    "t": [
@@ -157,7 +165,8 @@
    "y": [
     1163,
     1275
-   ]
+   ],
+   "en": "Twelve stalls, and I never stood up."
   },
   {
    "t": [
@@ -171,7 +180,8 @@
    "y": [
     1156,
     1275
-   ]
+   ],
+   "en": "\"How much is this plate?\""
   }
  ],
  "labels": [],
@@ -209,8 +219,13 @@
    45.83
   ]
  ],
- "ig": "坐好，輸送帶要開了🍣\n\n炒球麵、撈球、燈籠、套圈圈、剉冰、許願……\n不用走，它們會自己過來。\n\n（中間有人把我的球拿去打，後來還回來了，還多了一支小傘。）\n\n「這盤，多少錢？」\n……等一下，她在看哪一盤？\n\n十二攤裡面，你會先停在哪一攤？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夜市 #迴轉壽司",
+ "ig": "坐好，輸送帶要開了🍣\n\n炒球麵、撈球、燈籠、套圈圈、剉冰、許願……\n不用走，它們會自己過來。\n\n（中間有人把我的球拿去打，後來還回來了，還多了一支小傘。）\n\n「這盤，多少錢？」\n……等一下，她在看哪一盤？\n\n十二攤裡面，你會先停在哪一攤？\n\nSit tight, the belt is moving 🍣 Stir-fried balls, ball scooping, lanterns, ring toss, shaved ice, wishes… they all come to you. Someone borrowed my ball and gave it back with a tiny umbrella. Which of the twelve stalls would you stop at first?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夜市 #迴轉壽司",
  "threads": "夜市逛一圈，坐著就好。\n\n中間有人把我的球拿去打。後來還回來了，還多了一支小傘。\n\n「這盤，多少錢？」……她在看哪一盤？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "ee38f3b2c2d0736f5ed3d701ecb508739c410a46",
+ "en": {
+  "title": "A whole night market from one seat?",
+  "ig": "Sit tight, the belt is moving 🍣 Stir-fried balls, ball scooping, lanterns, ring toss, shaved ice, wishes… they all come to you. Someone borrowed my ball and gave it back with a tiny umbrella. Which of the twelve stalls would you stop at first?"
+ }
 }
