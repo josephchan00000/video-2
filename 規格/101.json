@@ -93,7 +93,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It's zero already. Why no fireworks?"
   },
   {
    "t": [
@@ -107,7 +108,8 @@
    "y": [
     1383,
     1489
-   ]
+   ],
+   "en": "One minute left this year."
   },
   {
    "t": [
@@ -121,7 +123,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "This point isn't over yet."
   },
   {
    "t": [
@@ -135,7 +138,8 @@
    "y": [
     1383,
     1489
-   ]
+   ],
+   "en": "That ball went way too high."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "y": [
     1388,
     1484
-   ]
+   ],
+   "en": "Seven courts stop to watch."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "…It hasn't landed yet."
   },
   {
    "t": [
@@ -177,7 +183,8 @@
    "y": [
     1377,
     1494
-   ]
+   ],
+   "en": "Doesn't count."
   },
   {
    "t": [
@@ -191,7 +198,8 @@
    "y": [
     1334,
     1537
-   ]
+   ],
+   "en": "Happy New Year!"
   },
   {
    "t": [
@@ -205,7 +213,8 @@
    "y": [
     1334,
     1537
-   ]
+   ],
+   "en": "Your serve."
   }
  ],
  "labels": [
@@ -259,8 +268,12 @@
    54.67
   ]
  ],
- "ig": "今年最後一分，還沒打完。\n\n十、九、八……數到零了，球還在天上。\n按煙火的人手停在半空中，全城沒有人敢呼吸。\n\n球沒落地，就不算。\n\n你今年最後一件想做完的事是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #跨年 #倒數",
+ "ig": "今年最後一分，還沒打完。\n\n十、九、八……數到零了，球還在天上。\n按煙火的人手停在半空中，全城沒有人敢呼吸。\n\n球沒落地，就不算。\n\n你今年最後一件想做完的事是什麼？\n\nThree, two, one… and the ball is still in the air. The whole city holds its fireworks until it lands 🎆 What do you still want to finish this year?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #跨年 #倒數",
  "threads": "跨年倒數到零，煙火沒有放。\n\n因為最後一球還沒落地，不算。\n\n你今年還有哪一球沒落地？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "It's zero already. Why no fireworks?",
+  "ig": "Three, two, one… and the ball is still in the air. The whole city holds its fireworks until it lands 🎆 What do you still want to finish this year?"
+ }
 }
