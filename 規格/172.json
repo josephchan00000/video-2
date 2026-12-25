@@ -61,7 +61,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One pair of scissors, a whole harbor?"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1346,
     1437
-   ]
+   ],
+   "en": "One sheet of red paper, one pair of scissors."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1351,
     1433
-   ]
+   ],
+   "en": "Wherever it cuts, the harbor lights up."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1341,
     1443
-   ]
+   ],
+   "en": "Then it cuts out two people."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1346,
     1437
-   ]
+   ],
+   "en": "They stand up, and want to play tennis."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     1357,
     1427
-   ]
+   ],
+   "en": "The scissors move on, so they run after them."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1341,
     1443
-   ]
+   ],
+   "en": "There's no more paper ahead."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     1341,
     1443
-   ]
+   ],
+   "en": "…That's under our feet!"
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     397,
     716
-   ]
+   ],
+   "en": "Snip."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     1309,
     1474
-   ]
+   ],
+   "en": "…Slow down!"
   }
  ],
  "labels": [],
@@ -225,8 +235,13 @@
    43.29
   ]
  ],
- "ig": "一張紅紙，一把剪刀✂️\n\n剪到哪，港口就亮到哪。\n船、月亮、燈籠、房子，然後剪了兩個人。\n一站起來，就要打球。\n\n剪刀往前走，他們就往前跑。\n然後……\n\n喀嚓。「慢一點！」\n\n你最想剪出哪一種風景？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #剪紙 #夜市",
+ "ig": "一張紅紙，一把剪刀✂️\n\n剪到哪，港口就亮到哪。\n船、月亮、燈籠、房子，然後剪了兩個人。\n一站起來，就要打球。\n\n剪刀往前走，他們就往前跑。\n然後……\n\n喀嚓。「慢一點！」\n\n你最想剪出哪一種風景？\n\nOne sheet of red paper, one pair of scissors, a whole harbor ✂️ Then it cut out two people, and they wanted to play tennis.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #剪紙 #夜市",
  "threads": "一張紅紙，一把剪刀，剪出一整座港口。\n\n剪刀往前走，紙人就往前跑。跑到沒有紙的地方……\n\n喀嚓。「慢一點！」\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "fd0a8ae3602ed6f76a9f053b9583eab6e5825429",
+ "en": {
+  "title": "One pair of scissors, a whole harbor?",
+  "ig": "One sheet of red paper, one pair of scissors, a whole harbor ✂️ Then it cut out two people, and they wanted to play tennis."
+ }
 }
