@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What do claw machine toys do all day?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 3.0,
    "words": 10,
    "text": "我們住在這裡，每天打球。",
-   "y": null
+   "y": null,
+   "en": "We live here. We play every day."
   },
   {
    "t": [
@@ -91,7 +93,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有人投錢了。",
-   "y": null
+   "y": null,
+   "en": "Someone put a coin in."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "need": 1.8,
    "words": 3,
    "text": "快，裝死。",
-   "y": null
+   "y": null,
+   "en": "Quick, play dead."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他們的臉，都好大。",
-   "y": null
+   "y": null,
+   "en": "Their faces are so big."
   },
   {
    "t": [
@@ -124,7 +129,8 @@
    "need": 1.8,
    "words": 3,
    "text": "不要動。",
-   "y": null
+   "y": null,
+   "en": "Don't move."
   },
   {
    "t": [
@@ -135,7 +141,8 @@
    "need": 1.8,
    "words": 5,
    "text": "千萬，不要動。",
-   "y": null
+   "y": null,
+   "en": "Whatever you do, don't move."
   },
   {
    "t": [
@@ -146,7 +153,8 @@
    "need": 1.8,
    "words": 4,
    "text": "啊。是裁判。",
-   "y": null
+   "y": null,
+   "en": "Oh. It's the umpire."
   },
   {
    "t": [
@@ -157,7 +165,8 @@
    "need": 1.8,
    "words": 3,
    "text": "鬆掉了。",
-   "y": null
+   "y": null,
+   "en": "It let go."
   },
   {
    "t": [
@@ -168,7 +177,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他們每次都會鬆掉。",
-   "y": null
+   "y": null,
+   "en": "It always lets go."
   }
  ],
  "labels": [],
@@ -210,8 +220,13 @@
    47.33
   ]
  ],
- "ig": "你沒投錢的時候，夾娃娃機裡面其實每天都在打球。\n\n硬幣一掉下去，毛球、小幽靈、酪梨仔立刻躺平裝死。\n玻璃外面那張臉，好大。\n\n今天被夾走的是裁判。\n……鬆掉了。他們每次都會鬆掉。\n\n你夾娃娃最多花過多少？（可以打折回答）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夾娃娃機 #娃娃機",
+ "ig": "你沒投錢的時候，夾娃娃機裡面其實每天都在打球。\n\n硬幣一掉下去，毛球、小幽靈、酪梨仔立刻躺平裝死。\n玻璃外面那張臉，好大。\n\n今天被夾走的是裁判。\n……鬆掉了。他們每次都會鬆掉。\n\n你夾娃娃最多花過多少？（可以打折回答）\n\nWhen nobody is watching, the toys in the claw machine play tennis. Then a coin drops 🪙\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #夾娃娃機 #娃娃機",
  "threads": "夾娃娃機裡的人都知道：\n聽到硬幣聲，就躺平。\n\n爪子你不用怕，每次都會鬆掉。\n\n你最多花多少錢，才夾到一隻？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "4250b84c62d9d86ea390204f39a8fda3debbbdc3",
+ "en": {
+  "title": "What do claw machine toys do all day?",
+  "ig": "When nobody is watching, the toys in the claw machine play tennis. Then a coin drops 🪙"
+ }
 }
