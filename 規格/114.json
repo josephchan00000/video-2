@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tighter grip, faster ball? Let's press it."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1393,
     1479
-   ]
+   ],
+   "en": "Hello. Today we are pressing toothpaste."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "How tight is your grip?"
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1385,
     1491
-   ]
+   ],
+   "en": "Ten out of ten."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "He says he's fine."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     334,
     1481
-   ]
+   ],
+   "en": "One is clamped. One is just standing."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "The ball bounces back just as fast."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1393,
     1478
-   ]
+   ],
+   "en": "But the shock goes into your hand."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1385,
     1491
-   ]
+   ],
+   "en": "And one out of ten?"
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "…There goes the racket."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "Four."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Just enough to squeeze out toothpaste."
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1399,
     1473
-   ]
+   ],
+   "en": "Before you swing, relax to a four."
   },
   {
    "t": [
@@ -251,7 +264,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "…Cleanup time."
   }
  ],
  "labels": [],
@@ -289,7 +303,7 @@
    53.96
   ]
  ],
- "ig": "很多人以為握死一點，球會比較快。\n\n有人真的做過實驗：一支拍子夾死，一支只是站著，打在正中間，球彈回來的速度一樣。\n\n差別是，握越緊，震動越往你的手裡跑。\n\n教練常用的說法是十分裡面握四分，差不多就是擠牙膏的力氣。\n\n你平常握幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #握拍 #網球肘",
+ "ig": "很多人以為握死一點，球會比較快。\n\n有人真的做過實驗：一支拍子夾死，一支只是站著，打在正中間，球彈回來的速度一樣。\n\n差別是，握越緊，震動越往你的手裡跑。\n\n教練常用的說法是十分裡面握四分，差不多就是擠牙膏的力氣。\n\n你平常握幾分？\n\nDoes a tighter grip make the ball faster? In a lab test, a clamped racket and one just standing there sent the ball back at the same speed 🪥 Coaches say four out of ten, about what you'd use on toothpaste. What's your number?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #握拍 #網球肘",
  "threads": "把拍子夾死，跟讓它自己站著，打在正中間，球彈回來一樣快。\n\n所以握那麼緊幹嘛。\n\n四分就好，擠牙膏的力氣。\n\n你是握到手痠的那種嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -305,5 +319,10 @@
    "教練常用的 1–10 分握力說法：準備和引拍時 3–4 分（這是教學經驗，不是量出來的定律）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "cdb7b3722c79c04534ed4f20afec57316062998c",
+ "en": {
+  "title": "Tighter grip, faster ball? Let's press it.",
+  "ig": "Does a tighter grip make the ball faster? In a lab test, a clamped racket and one just standing there sent the ball back at the same speed 🪥 Coaches say four out of ten, about what you'd use on toothpaste. What's your number?"
+ }
 }

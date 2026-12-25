@@ -3,11 +3,11 @@
  "series": "霓虹網球教室",
  "ep": 35,
  "color": "#00F0FF",
- "name": "紅燈_黃燈_綠燈",
- "file": "影片/129_紅燈_黃燈_綠燈.mp4",
- "cover": "首圖/129_紅燈_黃燈_綠燈.jpg",
- "music": "音軌/129_紅燈_黃燈_綠燈_音樂.m4a",
- "sfx": "音軌/129_紅燈_黃燈_綠燈_音效.m4a",
+ "name": "紅燈先守綠燈才殺_這球是什麼燈",
+ "file": "影片/129_紅燈先守綠燈才殺_這球是什麼燈.mp4",
+ "cover": "首圖/129_紅燈先守綠燈才殺_這球是什麼燈.jpg",
+ "music": "音軌/129_紅燈先守綠燈才殺_這球是什麼燈_音樂.m4a",
+ "sfx": "音軌/129_紅燈先守綠燈才殺_這球是什麼燈_音效.m4a",
  "key": "什麼燈",
  "size": [
   1080,
@@ -65,11 +65,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "每一球都用力打？／先看它是什麼燈",
+   "text": "紅燈先守，綠燈才殺／這球是什麼燈？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Red: defend. Green: attack. Which is it?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "Every ball has a traffic light."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "Deep and low? Red light."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     280,
     383
-   ]
+   ],
+   "en": "It's below the net. You can only hit up."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     284,
     378
-   ]
+   ],
+   "en": "In between? Yellow. Go crosscourt."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "Short and high? Green light."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     275,
     384
-   ]
+   ],
+   "en": "Hit down on it."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     275,
     384
-   ]
+   ],
+   "en": "Call the color before it crosses the net."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1240,
     1340
-   ]
+   ],
+   "en": "It's green. What are you waiting for?"
   }
  ],
  "labels": [
@@ -318,7 +327,7 @@
    48.29
   ]
  ],
- "ig": "每一顆球，都有燈號。🚦\n\n🔴 又深又低：比網子低，只能往上打。先守，打高、打深。\n🟡 不高不低：打斜線，讓他跑。\n🟢 又短又高：比網子高，可以往下打。上！\n\n今天就練這個：\n對手一打，球還沒過網，就先大聲喊顏色。\n喊對了，再決定要不要用力。\n\n綠燈亮了，你在等什麼？\n\n你最常闖的是哪一盞：紅燈硬打，還是綠燈不敢打？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
+ "ig": "每一顆球，都有燈號。🚦\n\n🔴 又深又低：比網子低，只能往上打。先守，打高、打深。\n🟡 不高不低：打斜線，讓他跑。\n🟢 又短又高：比網子高，可以往下打。上！\n\n今天就練這個：\n對手一打，球還沒過網，就先大聲喊顏色。\n喊對了，再決定要不要用力。\n\n綠燈亮了，你在等什麼？\n\n你最常闖的是哪一盞：紅燈硬打，還是綠燈不敢打？\n\nEvery ball has a traffic light 🚦 Deep and low is red: defend, hit high and deep. In between is yellow: go crosscourt. Short and high is green: go. Which one do you run most, red or green?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
  "threads": "打網球一直失誤，常常是因為闖紅燈。\n\n🔴 又深又低：先守，打高打深\n🟡 不高不低：打斜線，讓他跑\n🟢 又短又高：打死它\n\n球過網前先喊顏色，再決定要不要用力。\n\n你比較常紅燈硬打，還是綠燈不敢打？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -334,5 +343,10 @@
    "Sportplan「Rally with 3 zones」練習；教練 Dmytro Kovalevych 的訪談也用同樣的喊色練習"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "cdb7b3722c79c04534ed4f20afec57316062998c",
+ "en": {
+  "title": "Red: defend. Green: attack. Which is it?",
+  "ig": "Every ball has a traffic light 🚦 Deep and low is red: defend, hit high and deep. In between is yellow: go crosscourt. Short and high is green: go. Which one do you run most, red or green?"
+ }
 }
