@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A racket upgrade for NT$30?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "\"3,000 years of wrapping. I'm the expert.\""
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     231,
     1482
-   ]
+   ],
+   "en": "Slippery hand? Change the overgrip."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "One costs about NT$30."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Start at the very bottom,"
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "and wrap upward at an angle."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Overlap each turn by 3 mm."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Wrinkles mean it's too loose."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "At the top, cut it at an angle."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Finish it with tape."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Dark or slippery? Change it again."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "\"The rest is for me.\""
   }
  ],
  "labels": [
@@ -306,7 +318,7 @@
    46.0
   ]
  ],
- "ig": "手會滑，先不用換球拍，換一條握把布就好。\n\n① 從最底下開始，斜斜往上纏\n② 每一圈疊大約三公釐\n③ 有皺紋就是沒拉緊，拉到平\n④ 到頂斜斜剪掉，膠帶收尾\n\n變黑、變滑，就再換一條。\n教你纏的人，纏了三千年，剩下的他自己用。\n\n你的握把布，上次換是什麼時候？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #握把布",
+ "ig": "手會滑，先不用換球拍，換一條握把布就好。\n\n① 從最底下開始，斜斜往上纏\n② 每一圈疊大約三公釐\n③ 有皺紋就是沒拉緊，拉到平\n④ 到頂斜斜剪掉，膠帶收尾\n\n變黑、變滑，就再換一條。\n教你纏的人，纏了三千年，剩下的他自己用。\n\n你的握把布，上次換是什麼時候？\n\nSlippery grip? You don't need a new racket, just a new overgrip. Taught by someone with 3,000 years of wrapping experience. 🩹\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #握把布",
  "threads": "網球最便宜的升級：一條三十塊左右的握把布。\n\n從底下開始、每圈疊三公釐、拉到沒有皺紋。\n\n老實說，你那條用多久了？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -330,5 +342,10 @@
    "台灣拍賣與購物網單條標價 17～35 元（2026 年查到的），有牌子的會貴一些，所以說「左右」"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "a78e440ade3e54e57035663b367dd45b75d7e658",
+ "en": {
+  "title": "A racket upgrade for NT$30?",
+  "ig": "Slippery grip? You don't need a new racket, just a new overgrip. Taught by someone with 3,000 years of wrapping experience. 🩹"
+ }
 }
