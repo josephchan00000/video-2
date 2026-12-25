@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 26,
  "color": "#00F0FF",
- "name": "分腿跳_他打球你落地",
- "file": "影片/103_分腿跳_他打球你落地.mp4",
- "cover": "首圖/103_分腿跳_他打球你落地.jpg",
- "music": "音軌/103_分腿跳_他打球你落地_音樂.m4a",
- "sfx": "音軌/103_分腿跳_他打球你落地_音效.m4a",
- "key": "什麼時候",
+ "name": "每球都慢半拍_你少了這一跳",
+ "file": "影片/103_每球都慢半拍_你少了這一跳.mp4",
+ "cover": "首圖/103_每球都慢半拍_你少了這一跳.jpg",
+ "music": "音軌/103_每球都慢半拍_你少了這一跳_音樂.m4a",
+ "sfx": "音軌/103_每球都慢半拍_你少了這一跳_音效.m4a",
+ "key": "這一跳",
  "size": [
   1080,
   1920
@@ -57,11 +57,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "兩隻腳跳起來／什麼時候落地才對？",
+   "text": "每球都慢半拍？／你少了這一跳",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Always half a beat late? Add this hop."
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1394,
     1488
-   ]
+   ],
+   "en": "A split step is like stepping to a beat."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     1389,
     1493
-   ]
+   ],
+   "en": "Hit the beat, and it dings."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     1389,
     1493
-   ]
+   ],
+   "en": "They hit the ball. You hop."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     246,
     1493
-   ]
+   ],
+   "en": "You see where it's going. You land."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     194,
     1511
-   ]
+   ],
+   "en": "Too early, and you land and wait."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     1163,
     1518
-   ]
+   ],
+   "en": "Too late, and the ball's gone."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     679,
     1518
-   ]
+   ],
+   "en": "Just right gets there first."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     432,
     1481
-   ]
+   ],
+   "en": "That hop saves you 0.1 seconds."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     384,
     496
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "y": [
     1402,
     1477
-   ]
+   ],
+   "en": "When they hit, say \"hop\" out loud."
   },
   {
    "t": [
@@ -215,7 +226,8 @@
    "y": [
     1349,
     1450
-   ]
+   ],
+   "en": "Hop too early, and it doesn't count."
   }
  ],
  "labels": [
@@ -498,7 +510,7 @@
    41.0
   ]
  ],
- "ig": "分腿跳就是踩拍子。\n\n對手碰到球，你起跳；看出方向，你落地，大概差 0.2 秒。跳太早，落地了還在等；跳太晚，球已經走了。實驗裡，有跳的人比沒跳的人快 0.1 秒到位。\n\n今天就練：對手碰球的那一下，嘴巴喊「跳」。你通常是太早還是太晚？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #分腿跳 #網球教學",
+ "ig": "分腿跳就是踩拍子。\n\n對手碰到球，你起跳；看出方向，你落地，大概差 0.2 秒。跳太早，落地了還在等；跳太晚，球已經走了。實驗裡，有跳的人比沒跳的人快 0.1 秒到位。\n\n今天就練：對手碰球的那一下，嘴巴喊「跳」。你通常是太早還是太晚？\n\nA split step is like stepping to a beat 🎵 They hit the ball, you hop. You see where it's going, you land. In tests, players who hopped got there 0.1 seconds sooner. Today, say \"hop\" the moment they hit. Are you usually early or late?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #分腿跳 #網球教學",
  "threads": "很多人有跳，可是跳太早，落地以後站在那邊等，等於沒跳。\n\n你是太早派，還是根本忘了跳派？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -518,5 +530,10 @@
    "Nieminen 等 2014（European Journal of Sport Science）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "e827d08d69b44fd1346d233f2c531a5363bbb2c2",
+ "en": {
+  "title": "Always half a beat late? Add this hop.",
+  "ig": "A split step is like stepping to a beat 🎵 They hit the ball, you hop. You see where it's going, you land. In tests, players who hopped got there 0.1 seconds sooner. Today, say \"hop\" the moment they hit. Are you usually early or late?"
+ }
 }
