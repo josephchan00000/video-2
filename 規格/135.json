@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Down the line is shorter. Why crosscourt?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     271,
     348
-   ]
+   ],
+   "en": "Destination: the far baseline."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     137,
     964
-   ]
+   ],
+   "en": "Down the line 23.8 m, crosscourt 25.2 m."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     264,
     355
-   ]
+   ],
+   "en": "Down the line, the net is 107 cm."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     137,
     354
-   ]
+   ],
+   "en": "Crosscourt, it's only 91 cm."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     263,
     356
-   ]
+   ],
+   "en": "Same swing: down the line, it's out."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     137,
     359
-   ]
+   ],
+   "en": "Hit ten crosscourt in a row,"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     260,
     359
-   ]
+   ],
+   "en": "then go down the line once."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     260,
     359
-   ]
+   ],
+   "en": "You have avoided the net post."
   }
  ],
  "labels": [
@@ -362,7 +371,7 @@
    41.12
   ]
  ],
- "ig": "導航給你兩條路：直線 23.8 公尺，斜線 25.2 公尺。\n\n斜線遠一點，可是網子中間低 16 公分，後面還多 1.4 公尺可以落地。\n同一拍，直線掛網，斜線過了。\n\n先連打十顆斜線，再換一顆直線。\n\n你比賽的時候，第一顆比較敢打哪一邊？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #戰術",
+ "ig": "導航給你兩條路：直線 23.8 公尺，斜線 25.2 公尺。\n\n斜線遠一點，可是網子中間低 16 公分，後面還多 1.4 公尺可以落地。\n同一拍，直線掛網，斜線過了。\n\n先連打十顆斜線，再換一顆直線。\n\n你比賽的時候，第一顆比較敢打哪一邊？\n\nTwo routes: down the line 23.8 m, crosscourt 25.2 m. Crosscourt is longer, but the net is 16 cm lower and you get 1.4 m more court to land in. Hit ten crosscourt first, then one down the line 🧭\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #戰術",
  "threads": "同一拍，打直線掛網，打斜線剛好過。\n\n網子中間低 16 公分，球場還多 1.4 公尺。你平常先打哪一邊？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -386,5 +395,10 @@
    "教學共識（斜線安全、換直線要挑球）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "a9c4acb4c5948012d1b6261ab8887d650f131b6f",
+ "en": {
+  "title": "Down the line is shorter. Why crosscourt?",
+  "ig": "Two routes: down the line 23.8 m, crosscourt 25.2 m. Crosscourt is longer, but the net is 16 cm lower and you get 1.4 m more court to land in. Hit ten crosscourt first, then one down the line 🧭"
+ }
 }
