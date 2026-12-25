@@ -1,290 +1,367 @@
 {
  "id": "122",
  "series": "霓虹網球教室",
- "ep": 33,
+ "ep": 0,
+ "cap": 2,
  "color": "#00F0FF",
- "name": "網球教室_瞄網子上面一公尺",
- "file": "影片/122_網球教室_瞄網子上面一公尺.mp4",
- "cover": "首圖/122_網球教室_瞄網子上面一公尺.jpg",
- "music": "音軌/122_網球教室_瞄網子上面一公尺_音樂.m4a",
- "sfx": "音軌/122_網球教室_瞄網子上面一公尺_音效.m4a",
- "key": "瞄的地方",
+ "name": "球老是掛網_因為他怕高",
+ "file": "影片/122_球老是掛網_因為他怕高.mp4",
+ "cover": "首圖/122_球老是掛網_因為他怕高.jpg",
+ "music": "音軌/122_球老是掛網_因為他怕高_音樂.m4a",
+ "sfx": "音軌/122_球老是掛網_因為他怕高_音效.m4a",
+ "key": "怕高",
  "size": [
   1080,
   1920
  ],
  "fps": 24,
- "seconds": 49.21,
+ "seconds": 51.25,
  "opening": [
   0,
-  3.75
+  3.0
  ],
  "shots": [
   [
    0.0,
-   3.75
+   3.0
   ],
   [
-   3.75,
-   8.96
+   3.0,
+   6.75
   ],
   [
-   8.96,
-   16.17
+   6.75,
+   11.5
   ],
   [
-   16.17,
-   23.75
+   11.5,
+   18.25
   ],
   [
-   23.75,
-   32.75
+   18.25,
+   23.88
   ],
   [
-   32.75,
-   37.17
+   23.88,
+   26.62
   ],
   [
-   37.17,
-   41.96
+   26.62,
+   30.0
   ],
   [
-   41.96,
-   49.21
+   30.0,
+   34.0
+  ],
+  [
+   34.0,
+   37.0
+  ],
+  [
+   37.0,
+   42.0
+  ],
+  [
+   42.0,
+   46.25
+  ],
+  [
+   46.25,
+   51.25
   ]
  ],
  "lines": [
   {
    "t": [
     0,
-    3.75
+    3.0
    ],
-   "need": 3.75,
-   "words": 13,
-   "text": "球老是掛網？／你瞄的地方太低了？",
+   "need": 3.0,
+   "words": 10,
+   "text": "球老是掛網？／因為他怕高",
    "y": [
     1240,
     1560
    ],
-   "en": "Always in the net? You aim too low"
+   "en": "Always in the net? He's afraid of heights"
   },
   {
    "t": [
     4.33,
-    7.83
+    6.13
    ],
-   "stays": 7.83,
-   "need": 3.5,
-   "words": 12,
-   "text": "各位觀眾，一樣的火藥，兩顆球！",
-   "y": [
-    1364,
-    1444
-   ],
-   "en": "Same gunpowder, folks. Two balls!"
+   "stays": 6.13,
+   "need": 1.8,
+   "words": 3,
+   "text": "「又是你。」",
+   "y": null,
+   "en": "\"You again.\""
   },
   {
    "t": [
-    9.21,
-    11.71
+    7.08,
+    8.88
    ],
-   "stays": 11.71,
-   "need": 2.5,
-   "words": 8,
-   "text": "第一顆，貼著網子過。",
-   "y": [
-    1348,
-    1460
-   ],
-   "en": "Ball one just skims the net."
+   "stays": 8.88,
+   "need": 1.8,
+   "words": 3,
+   "text": "「我怕高。」",
+   "y": null,
+   "en": "\"I'm afraid of heights.\""
   },
   {
    "t": [
-    12.12,
-    14.87
+    9.42,
+    11.22
    ],
-   "stays": 16.05,
-   "need": 2.75,
-   "words": 9,
-   "text": "離底線，還有六公尺八。",
-   "y": [
-    936,
-    1454
-   ],
-   "en": "It lands 6.8 m short of the baseline."
+   "stays": 11.22,
+   "need": 1.8,
+   "words": 3,
+   "text": "「我知道。」",
+   "y": null,
+   "en": "\"I know.\""
   },
   {
    "t": [
-    16.42,
-    18.92
+    11.79,
+    14.79
    ],
-   "stays": 18.92,
-   "need": 2.5,
-   "words": 8,
-   "text": "第二顆，過網一公尺。",
-   "y": [
-    585,
-    1460
-   ],
-   "en": "Ball two clears it by a meter."
-  },
-  {
-   "t": [
-    19.62,
-    23.12
-   ],
-   "stays": 23.63,
-   "need": 3.5,
-   "words": 12,
-   "text": "離底線三公尺一，又深又安全。",
-   "y": [
-    889,
-    1449
-   ],
-   "en": "3.1 m from the baseline. Deep and safe."
-  },
-  {
-   "t": [
-    24.04,
-    27.54
-   ],
-   "stays": 27.54,
-   "need": 3.5,
-   "words": 12,
-   "text": "貼網的球，角度低一度就掛網。",
-   "y": [
-    1362,
-    1446
-   ],
-   "en": "Skim it one degree low, and it's in the net."
-  },
-  {
-   "t": [
-    28.17,
-    31.92
-   ],
-   "stays": 31.92,
-   "need": 3.75,
-   "words": 13,
-   "text": "過網一公尺，差三度都還進得去。",
-   "y": [
-    1364,
-    1444
-   ],
-   "en": "Clear by 1 m and even 3° off still lands in."
-  },
-  {
-   "t": [
-    33.25,
-    36.25
-   ],
-   "stays": 36.25,
+   "stays": 14.79,
    "need": 3.0,
    "words": 10,
-   "text": "一公尺，就是一支半球拍。",
-   "y": [
-    409,
-    1439
-   ],
-   "en": "One meter is a racket and a half."
+   "text": "「貼著我飛，低一度就掛網。」",
+   "y": null,
+   "en": "\"Skim me, and one degree low hits the net.\""
   },
   {
    "t": [
-    37.46,
-    41.21
+    15.29,
+    17.54
    ],
-   "stays": 41.21,
-   "need": 3.75,
-   "words": 13,
-   "text": "今天就練：越過繩子，連進二十顆。",
-   "y": [
-    1366,
-    1442
-   ],
-   "en": "Try today: 20 in a row over the rope."
+   "stays": 17.54,
+   "need": 2.25,
+   "words": 7,
+   "text": "「就算過了，也很短。」",
+   "y": null,
+   "en": "\"Even if you clear me, you land short.\""
   },
   {
    "t": [
-    46.5,
-    49.0
+    18.58,
+    20.83
    ],
-   "stays": 49.09,
+   "stays": 20.83,
+   "need": 2.25,
+   "words": 7,
+   "text": "「往上一公尺，就好。」",
+   "y": null,
+   "en": "\"One meter higher. That's all.\""
+  },
+  {
+   "t": [
+    21.08,
+    23.58
+   ],
+   "stays": 23.58,
    "need": 2.5,
    "words": 8,
-   "text": "下一位，請跳高一點。",
-   "y": [
-    1348,
-    1451
+   "text": "「一支半球拍那麼高。」",
+   "y": null,
+   "en": "\"As tall as a racket and a half.\""
+  },
+  {
+   "t": [
+    24.21,
+    26.01
    ],
-   "en": "Next! A little higher, please."
+   "stays": 26.01,
+   "need": 1.8,
+   "words": 4,
+   "text": "「眼睛張開。」",
+   "y": null,
+   "en": "\"Open your eyes.\""
+  },
+  {
+   "t": [
+    27.08,
+    29.58
+   ],
+   "stays": 29.58,
+   "need": 2.5,
+   "words": 8,
+   "text": "「……整個球場都看得到。」",
+   "y": null,
+   "en": "\"...I can see the whole court.\""
+  },
+  {
+   "t": [
+    30.33,
+    33.58
+   ],
+   "stays": 33.58,
+   "need": 3.25,
+   "words": 11,
+   "text": "「高一公尺，差三度都還會進。」",
+   "y": null,
+   "en": "\"A meter up, even 3° off still goes in.\""
+  },
+  {
+   "t": [
+    34.5,
+    36.3
+   ],
+   "stays": 36.3,
+   "need": 1.8,
+   "words": 5,
+   "text": "「又深，又安全。」",
+   "y": null,
+   "en": "\"Deep, and safe.\""
+  },
+  {
+   "t": [
+    37.42,
+    41.42
+   ],
+   "stays": 41.42,
+   "need": 4.0,
+   "words": 14,
+   "text": "今天就練：拉一條繩子，連過二十顆。",
+   "y": null,
+   "en": "Try this: 20 in a row over a rope."
+  },
+  {
+   "t": [
+    42.42,
+    44.67
+   ],
+   "stays": 44.67,
+   "need": 2.25,
+   "words": 7,
+   "text": "「他好幾天沒來了。」",
+   "y": null,
+   "en": "\"He hasn't come by in days.\""
+  },
+  {
+   "t": [
+    47.0,
+    48.8
+   ],
+   "stays": 48.8,
+   "need": 1.8,
+   "words": 3,
+   "text": "「我怕高。」",
+   "y": null,
+   "en": "\"I'm afraid of heights.\""
+  },
+  {
+   "t": [
+    49.08,
+    50.88
+   ],
+   "stays": 50.88,
+   "need": 1.8,
+   "words": 1,
+   "text": "「……坐。」",
+   "y": null,
+   "en": "\"...Sit.\""
   }
  ],
  "labels": [
   {
    "t": [
-    10.12,
-    16.25
+    14.12,
+    15.24
    ],
-   "text": "時速 100 公里・每分鐘 1500 轉",
+   "text": "低 1 度",
    "y": [
-    240,
-    296
+    504,
+    616
    ]
   },
   {
    "t": [
-    11.62,
-    12.12
+    16.62,
+    18.25
    ],
-   "text": "公分",
+   "text": "離底線 6.7 公尺",
    "y": [
-    916,
-    997
+    278,
+    382
    ]
   },
   {
    "t": [
-    17.0,
-    23.75
+    20.5,
+    23.87
    ],
-   "text": "時速 100 公里・每分鐘 1500 轉",
+   "text": "1 公尺",
    "y": [
-    240,
-    296
+    666,
+    761
+   ]
+  },
+  {
+   "t": [
+    33.0,
+    33.99
+   ],
+   "text": "±3 度",
+   "y": [
+    263,
+    397
+   ]
+  },
+  {
+   "t": [
+    35.12,
+    36.99
+   ],
+   "text": "離底線 3.1 公尺",
+   "y": [
+    278,
+    382
    ]
   }
  ],
  "free": [
   [
-   7.83,
-   9.21
+   3.0,
+   4.33
   ],
   [
-   14.87,
-   16.42
+   6.13,
+   7.08
   ],
   [
-   23.12,
-   24.04
+   17.54,
+   18.58
   ],
   [
-   31.92,
-   33.25
+   26.01,
+   27.08
   ],
   [
-   36.25,
-   37.46
+   33.58,
+   34.5
   ],
   [
-   41.21,
-   46.5
+   36.3,
+   37.42
+  ],
+  [
+   41.42,
+   42.42
+  ],
+  [
+   44.67,
+   47.0
   ]
  ],
- "ig": "一樣的火藥，兩顆球🎪\n\n第一顆貼著網子過（20 公分）：落地離底線還有 6.8 公尺，又短又危險。\n第二顆過網 1 公尺：離底線 3.1 公尺，又深又安全。\n\n更重要的是容錯：\n貼網的球，角度低一度就掛網。\n過網一公尺，高三度低三度都還在界內。\n\n一公尺有多高？網子上面疊一支半球拍。\n\n今天就練：在網子上方一公尺拉一條繩子，越過繩子、連進 20 顆。\n\n你平常是掛網多，還是出界多？\n\n（時速 100 公里、每分鐘 1,500 轉、離地 90 公分打到球，用空氣阻力和旋轉力算出的球路）\n\nSame swing, two heights. Clear the net by a meter and the ball lands deeper, and even 3° off it still goes in 🎪\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #掛網",
- "threads": "一樣的力氣：貼網 20 公分過，落地離底線 6.8 公尺；過網 1 公尺，離底線 3.1 公尺。\n\n而且貼網的球，角度低一度就掛網；高一公尺，差三度都還進得去。\n\n你平常是掛網多，還是出界多？\n\n#獨立遊戲開發 #霓虹破發",
+ "ig": "球老是掛網，是因為他怕高。\n\n網子問他：「又是你？」\n他說：「我怕高。」\n網子說：「我知道。」\n\n貼著網子飛，低一度就掛網。\n就算過了，也很短：離底線還有 6.7 公尺，對手一步就打到。\n\n往上一公尺就好。大概一支半球拍那麼高。\n一樣的力氣，球會落在離底線 3.1 公尺，又深又安全，方向上下差三度都還會進。\n\n今天就練：在網子上面一公尺拉一條繩子，連過二十顆。\n\n你平常是掛網多，還是出界多？\n\n（時速 100 公里、每分鐘 1,500 轉、離地 90 公分打到球，用空氣阻力和旋轉力算出的球路）\n\nAlways hitting the net? He's afraid of heights. 🎾 \"You again.\" \"I'm afraid of heights.\" \"I know.\" Skim the net and one degree low means you're in it. Aim one meter higher, about a racket and a half: same power, but the ball lands 3.1 m from the baseline and even 3° off still goes in. Try this today: a rope one meter above the net, 20 in a row.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #掛網",
+ "threads": "球老是掛網，是因為他怕高。\n\n網子說：「往上一公尺，就好。」\n\n貼著網子飛，低一度就掛網。\n高一公尺，差三度都還會進，而且又深。\n\n一公尺，就是一支半球拍。\n\n你平常是掛網多，還是出界多？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
-   "過網 20 公分：落在離底線 6.8 公尺；過網 1 公尺：離底線 3.1 公尺",
+   "過網 20 公分：落在離底線 6.7 公尺；過網 1 公尺：離底線 3.1 公尺",
    "時速 100 公里、每分鐘 1,500 轉、擊球點離地 90 公分，從底線打直線；用空氣阻力＋旋轉升力公式（Cross & Lindsey）算出的球路"
   ],
   [
@@ -300,9 +377,8 @@
    "球拍標準長度 68.6 公分（27 吋）× 1.5 ＝ 103 公分"
   ]
  ],
- "cap": 2,
  "en": {
-  "title": "Always in the net? You aim too low",
-  "ig": "Same swing, two heights. Clear the net by a meter and the ball lands deeper, and even 3° off it still goes in 🎪"
+  "title": "Always in the net? He's afraid of heights",
+  "ig": "Always hitting the net? He's afraid of heights. 🎾 \"You again.\" \"I'm afraid of heights.\" \"I know.\" Skim the net and one degree low means you're in it. Aim one meter higher, about a racket and a half: same power, but the ball lands 3.1 m from the baseline and even 3° off still goes in. Try this today: a rope one meter above the net, 20 in a row."
  }
 }
