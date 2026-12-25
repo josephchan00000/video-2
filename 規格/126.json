@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Swinging hard, but the ball's still soft?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 3.25,
    "words": 11,
    "text": "同一顆球，他連網都過不了。",
-   "y": null
+   "y": null,
+   "en": "Same ball. He can't even clear the net."
   },
   {
    "t": [
@@ -91,7 +93,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球一過來，先轉肩膀。",
-   "y": null
+   "y": null,
+   "en": "Ball's coming? Turn your shoulders first."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "need": 4.0,
    "words": 14,
    "text": "職業選手，肩膀比髖多轉 27 度。",
-   "y": null
+   "y": null,
+   "en": "Pros turn shoulders 27° more than hips."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 3.5,
    "words": 12,
    "text": "轉到背對他，拍子就在後面了。",
-   "y": null
+   "y": null,
+   "en": "Show them your back. The racket follows."
   },
   {
    "t": [
@@ -124,7 +129,8 @@
    "need": 3.5,
    "words": 12,
    "text": "轉好別停。停一秒，力氣剩一半。",
-   "y": null
+   "y": null,
+   "en": "Don't pause. One second costs half the power."
   },
   {
    "t": [
@@ -135,7 +141,8 @@
    "need": 2.0,
    "words": 6,
    "text": "來，把他也上緊。",
-   "y": null
+   "y": null,
+   "en": "Come on, let's wind him up, too."
   },
   {
    "t": [
@@ -146,7 +153,8 @@
    "need": 3.75,
    "words": 13,
    "text": "今天就練：球過網，肩膀已經轉好。",
-   "y": null
+   "y": null,
+   "en": "Try this: be turned before it crosses the net."
   },
   {
    "t": [
@@ -157,7 +165,8 @@
    "need": 2.75,
    "words": 9,
    "text": "左肩對著網子，打十球。",
-   "y": null
+   "y": null,
+   "en": "Left shoulder to the net. Hit ten."
   },
   {
    "t": [
@@ -168,7 +177,8 @@
    "need": 2.75,
    "words": 9,
    "text": "沒上發條，當然走不動。",
-   "y": null
+   "y": null,
+   "en": "No wind-up, no go."
   }
  ],
  "labels": [
@@ -218,7 +228,7 @@
    50.46
   ]
  ],
- "ig": "手很用力，球卻軟趴趴？因為你沒上發條。\n\n球一過來，先轉肩膀，轉到快背對他，拍子自己就在後面了。\n職業選手的肩膀，比髖部多轉 27 度，那個差距就是存起來的力氣。\n\n還有，轉好別停：停一秒，存的力氣少一半以上。\n\n今天就練：球過網的時候，肩膀已經轉好。左肩對著網子，打十球。\n\n你是手先動，還是肩膀先動？拍一支影片就知道。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #轉肩 #正手拍",
+ "ig": "手很用力，球卻軟趴趴？因為你沒上發條。\n\n球一過來，先轉肩膀，轉到快背對他，拍子自己就在後面了。\n職業選手的肩膀，比髖部多轉 27 度，那個差距就是存起來的力氣。\n\n還有，轉好別停：停一秒，存的力氣少一半以上。\n\n今天就練：球過網的時候，肩膀已經轉好。左肩對著網子，打十球。\n\n你是手先動，還是肩膀先動？拍一支影片就知道。\n\nSwinging hard but the ball's still soft? You didn't wind up 🔑 Turn your shoulders first until your back almost faces them, and don't pause. Which moves first for you, your hand or your shoulders?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #轉肩 #正手拍",
  "threads": "手一直揮、球還是軟，通常是肩膀沒轉。\n\n轉身就像上發條，力氣先存著，等球來再放。\n轉好別停，停一秒就少一半。\n\n你打球，是手先動還是肩膀先動？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -238,5 +248,10 @@
    "同上：引用臥推研究，停頓約一秒，儲存的彈性能損失 55%"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "c65db0f1c1dee75e70d4654446a0d3620f05f76b",
+ "en": {
+  "title": "Swinging hard, but the ball's still soft?",
+  "ig": "Swinging hard but the ball's still soft? You didn't wind up 🔑 Turn your shoulders first until your back almost faces them, and don't pause. Which moves first for you, your hand or your shoulders?"
+ }
 }
