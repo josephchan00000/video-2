@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Whose serve in a tiebreak? Dance it once."
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1385,
     1477
-   ]
+   ],
+   "en": "How does a tiebreak go? Let's dance it."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1380,
     1482
-   ]
+   ],
+   "en": "First player serves one."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     302,
     1486
-   ]
+   ],
+   "en": "Opponent serves two."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1380,
     1482
-   ]
+   ],
+   "en": "Back to you, also two."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     302,
     1477
-   ]
+   ],
+   "en": "Opponent, one more. That's six points."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1338,
     1524
-   ]
+   ],
+   "en": "Change ends."
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1389,
     1473
-   ]
+   ],
+   "en": "First to seven, but win by two."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1385,
     1477
-   ]
+   ],
+   "en": "Can't remember? Dance it."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1389,
     1473
-   ]
+   ],
+   "en": "One, two, two, one, change ends."
   }
  ],
  "labels": [
@@ -305,7 +315,7 @@
    46.5
   ]
  ],
- "ig": "搶七怎麼輪？\n\n第一個人發一球。換對手，兩球。再換回來，兩球。對手再發一球，滿六分，換邊。\n\n一、二、二、一，換邊。\n\n先到七分，還要比對手多兩分才算贏。換邊以後，對手把剩下那一球發完，再輪回來。\n\n存起來，下次打到六比六的時候拿出來看。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #搶七 #網球規則",
+ "ig": "搶七怎麼輪？\n\n第一個人發一球。換對手，兩球。再換回來，兩球。對手再發一球，滿六分，換邊。\n\n一、二、二、一，換邊。\n\n先到七分，還要比對手多兩分才算贏。換邊以後，對手把剩下那一球發完，再輪回來。\n\n存起來，下次打到六比六的時候拿出來看。\n\nWhose serve is it in a tiebreak? One, two, two, one, change ends 🕺 First to seven, win by two. Save this for the next time you're at 6–6.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #搶七 #網球規則",
  "threads": "搶七的口訣：\n\n一、二、二、一，換邊。\n\n背不起來，就站起來跳一次。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -325,5 +335,10 @@
    "1＋2＋2＝5 分，第 6 分是對手那兩球的第一球，所以換邊落在「一、二、二、一」之後"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "54f3b6ccd389c02fcbf30aa1c989b5fc4b275757",
+ "en": {
+  "title": "Whose serve in a tiebreak? Dance it once.",
+  "ig": "Whose serve is it in a tiebreak? One, two, two, one, change ends 🕺 First to seven, win by two. Save this for the next time you're at 6–6."
+ }
 }
