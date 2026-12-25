@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The whole crowd is sunflowers"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1380,
     1480
-   ]
+   ],
+   "en": "This video won't show the court."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "Just the ones watching."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1380,
     1480
-   ]
+   ],
+   "en": "Third row, middle: half a beat late."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "The rally gets faster and faster—"
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "There goes the pollen."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "A lob."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "…Still not down."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "The ball sits on top of the net."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "Who won?"
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "They know."
   }
  ],
  "labels": [],
@@ -239,8 +250,13 @@
    48.08
   ]
  ],
- "ig": "這支影片，不拍球場。\n只拍十四個看球的人。\n\n左邊、右邊、左邊、右邊。\n高球，全部抬頭。\n球停在網子上，全部倒抽一口氣。\n\n比賽好不好看，看他們的脖子就知道。\n\n（第四排有一位，他支持的那個輸了）\n\n你猜，贏的是左邊那個，還是右邊那個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #向日葵 #看球",
+ "ig": "這支影片，不拍球場。\n只拍十四個看球的人。\n\n左邊、右邊、左邊、右邊。\n高球，全部抬頭。\n球停在網子上，全部倒抽一口氣。\n\n比賽好不好看，看他們的脖子就知道。\n\n（第四排有一位，他支持的那個輸了）\n\n你猜，贏的是左邊那個，還是右邊那個？\n\nThis video won't show the court, just fourteen fans watching 🌻 Left, right, left, right. A lob, and they all look up. The ball stops on the net, and they all gasp. You can tell a good match by their necks. Who do you think won, left or right?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #向日葵 #看球",
  "threads": "整場比賽一顆球都沒拍到。\n\n只拍十四朵向日葵的脖子：\n左、右、左、右、抬頭、倒抽一口氣。\n\n你猜贏的是左邊還是右邊？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "4e86c7be3458a30bfcee3c5633515d2bf8e44ea1",
+ "en": {
+  "title": "The whole crowd is sunflowers",
+  "ig": "This video won't show the court, just fourteen fans watching 🌻 Left, right, left, right. A lob, and they all look up. The ball stops on the net, and they all gasp. You can tell a good match by their necks. Who do you think won, left or right?"
+ }
 }
