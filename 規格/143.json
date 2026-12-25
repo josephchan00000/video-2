@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 41,
  "color": "#00F0FF",
- "name": "雙打怎麼站_兩支雨刷",
- "file": "影片/143_雙打怎麼站_兩支雨刷.mp4",
- "cover": "首圖/143_雙打怎麼站_兩支雨刷.jpg",
- "music": "音軌/143_雙打怎麼站_兩支雨刷_音樂.m4a",
- "sfx": "音軌/143_雙打怎麼站_兩支雨刷_音效.m4a",
- "key": "雨刷",
+ "name": "雙打兩個人_要像雨刷一起動",
+ "file": "影片/143_雙打兩個人_要像雨刷一起動.mp4",
+ "cover": "首圖/143_雙打兩個人_要像雨刷一起動.jpg",
+ "music": "音軌/143_雙打兩個人_要像雨刷一起動_音樂.m4a",
+ "sfx": "音軌/143_雙打兩個人_要像雨刷一起動_音效.m4a",
+ "key": "像雨刷",
  "size": [
   1080,
   1920
@@ -61,11 +61,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "雙打怎麼站／雨刷早就會了？",
+   "text": "雙打兩個人／要像雨刷一起動",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Doubles partners should move like wipers"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1374,
     1465
-   ]
+   ],
+   "en": "On a rainy day, watch the wipers."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1374,
     1469
-   ]
+   ],
+   "en": "Left together, right together."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1369,
     1470
-   ]
+   ],
+   "en": "And they never crash."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "Doubles is the same."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1385,
     1459
-   ]
+   ],
+   "en": "Wherever the ball goes, you both go."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1048,
     1475
-   ]
+   ],
+   "en": "One covers the sideline,"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1044,
     1474
-   ]
+   ],
+   "en": "the other covers the middle."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "If only one of you moves,"
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1369,
     1474
-   ]
+   ],
+   "en": "a door opens in the middle."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "Picture a pole"
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "tying the two of you together."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "If one wiper stops,"
   },
   {
    "t": [
@@ -247,7 +260,8 @@
    "y": [
     1369,
     1470
-   ]
+   ],
+   "en": "the other can't clear the glass."
   }
  ],
  "labels": [],
@@ -285,7 +299,7 @@
    46.21
   ]
  ],
- "ig": "雙打的兩個人，像車子前面的兩支雨刷：一起往左，一起往右，從來不會撞在一起。\n\n球去哪一邊，兩個人就往哪一邊移。一個人守邊線，另一個人守中間。只有一個人走，中間就會開一扇門。\n\n想像有一根棍子綁著你們。搭檔被拉到外面，你就往中間靠。（距離不用一直一樣，可以有一點彈性。）\n\n存起來，下次雙打前傳給你的搭檔。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球教學",
+ "ig": "雙打的兩個人，像車子前面的兩支雨刷：一起往左，一起往右，從來不會撞在一起。\n\n球去哪一邊，兩個人就往哪一邊移。一個人守邊線，另一個人守中間。只有一個人走，中間就會開一扇門。\n\n想像有一根棍子綁著你們。搭檔被拉到外面，你就往中間靠。（距離不用一直一樣，可以有一點彈性。）\n\n存起來，下次雙打前傳給你的搭檔。\n\nDoubles partners should move like windshield wipers 🌧️ When the ball goes left, you both go left. One covers the line, one covers the middle. If only one moves, a door opens in the middle.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #雙打 #網球教學",
  "threads": "雙打的祕訣，雨刷早就會了。\n\n一起往左，一起往右。\n\n一支停了，另一支就刷不乾淨。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -305,5 +319,10 @@
    "PlayYourCourt；OnCourt OffCourt Doubles Tandem 說明書"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "43f5037b2dd06a4bbde48bd1c2e668e7f573cd64",
+ "en": {
+  "title": "Doubles partners should move like wipers",
+  "ig": "Doubles partners should move like windshield wipers 🌧️ When the ball goes left, you both go left. One covers the line, one covers the middle. If only one moves, a door opens in the middle."
+ }
 }

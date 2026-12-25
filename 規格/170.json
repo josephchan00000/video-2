@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This video has no tennis. Really."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1322,
     1543
-   ]
+   ],
+   "en": "Hello, and welcome to the fishing show."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     595,
     1481
-   ]
+   ],
+   "en": "What he's holding is a fishing rod."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     575,
     1483
-   ]
+   ],
+   "en": "This is the bait."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1322,
     1543
-   ]
+   ],
+   "en": "The key to fishing is sitting still."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "Take your time. No rush."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1322,
     1543
-   ]
+   ],
+   "en": "They're great friends. Nobody's keeping score."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "What a catch today."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "There's no tennis in this video."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "All of the above is true."
   }
  ],
  "labels": [
@@ -252,8 +262,13 @@
    48.79
   ]
  ],
- "ig": "各位好，歡迎收看釣魚節目。\n\n他手上這支，是釣竿。\n這顆，是魚餌。\n釣魚最重要的，是坐著不動。\n\n兩位感情很好，沒有輸贏。\n這支影片，從頭到尾沒有網球。\n\n以上，都是真的。\n\n你數得出我們總共說了幾個謊嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #愚人節 #釣魚",
+ "ig": "各位好，歡迎收看釣魚節目。\n\n他手上這支，是釣竿。\n這顆，是魚餌。\n釣魚最重要的，是坐著不動。\n\n兩位感情很好，沒有輸贏。\n這支影片，從頭到尾沒有網球。\n\n以上，都是真的。\n\n你數得出我們總共說了幾個謊嗎？\n\nWelcome to the fishing show 🎣 What he's holding is a fishing rod. This is the bait. There's no tennis in this video, and everything we said is true. How many lies did you count?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #愚人節 #釣魚",
  "threads": "這是一支釣魚影片，裡面完全沒有網球。\n\n以上都是真的。\n\n你數得出來，我們總共說了幾個謊嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "43f5037b2dd06a4bbde48bd1c2e668e7f573cd64",
+ "en": {
+  "title": "This video has no tennis. Really.",
+  "ig": "Welcome to the fishing show 🎣 What he's holding is a fishing rod. This is the bait. There's no tennis in this video, and everything we said is true. How many lies did you count?"
+ }
 }
