@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He talked for 7 minutes. On mute."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1441,
     1538
-   ]
+   ],
+   "en": "Pre-match tactics meeting."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1241,
     1353
-   ]
+   ],
+   "en": "Face Face froze."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1244,
     1353
-   ]
+   ],
+   "en": "Cool Bed says he's at the beach."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1241,
     1353
-   ]
+   ],
+   "en": "Wangbao talked for seven minutes."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1241,
     1338
-   ]
+   ],
+   "en": "He was on mute."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1252,
     1327
-   ]
+   ],
+   "en": "His shared screen is a dinner menu."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1249,
     1353
-   ]
+   ],
+   "en": "Erika says, \"Let me sum up.\""
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     264,
     1542
-   ]
+   ],
+   "en": "Everybody says, \"Got it.\""
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1431,
     1528
-   ]
+   ],
+   "en": "The opponents are in the call too."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1371,
     1472
-   ]
+   ],
+   "en": "OK, let's play it like that."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1357,
     1483
-   ]
+   ],
+   "en": "(Like what?)"
   }
  ],
  "labels": [
@@ -606,8 +618,12 @@
    40.0
   ]
  ],
- "ig": "賽前戰術會議。臉臉畫面停住了，酷床鋪說他在海邊，旺寶講了七分鐘沒開麥克風，分享的畫面是晚餐菜單。\n\n艾瑞卡說我總結一下，然後她也斷線了。大家都說收到。\n\n對手也在會議裡，而且他是主持人。\n\n你們開會最常出現的是哪一種？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #線上會議 #上班族",
+ "ig": "賽前戰術會議。臉臉畫面停住了，酷床鋪說他在海邊，旺寶講了七分鐘沒開麥克風，分享的畫面是晚餐菜單。\n\n艾瑞卡說我總結一下，然後她也斷線了。大家都說收到。\n\n對手也在會議裡，而且他是主持人。\n\n你們開會最常出現的是哪一種？\n\nFour players, one tactics call, zero tactics. And the opponent is the host. 💻\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #線上會議 #上班族",
  "threads": "「那就照這樣打。」\n\n（照哪樣？）\n\n你們公司的會議，也是這樣結束的嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "He talked for 7 minutes. On mute.",
+  "ig": "Four players, one tactics call, zero tactics. And the opponent is the host. 💻"
+ }
 }
