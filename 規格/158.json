@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 44,
  "color": "#00F0FF",
- "name": "上旋_要加幾分糖",
- "file": "影片/158_上旋_要加幾分糖.mp4",
- "cover": "首圖/158_上旋_要加幾分糖.jpg",
- "music": "音軌/158_上旋_要加幾分糖_音樂.m4a",
- "sfx": "音軌/158_上旋_要加幾分糖_音效.m4a",
- "key": "全糖",
+ "name": "球轉越多越不出界_微糖到全糖給你看",
+ "file": "影片/158_球轉越多越不出界_微糖到全糖給你看.mp4",
+ "cover": "首圖/158_球轉越多越不出界_微糖到全糖給你看.jpg",
+ "music": "音軌/158_球轉越多越不出界_微糖到全糖給你看_音樂.m4a",
+ "sfx": "音軌/158_球轉越多越不出界_微糖到全糖給你看_音效.m4a",
+ "key": "越不出界",
  "size": [
   1080,
   1920
@@ -73,11 +73,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "上旋要幾分糖？／全糖會飛多高？",
+   "text": "球轉越多越不出界／微糖到全糖給你看",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "More spin, fewer misses, by sugar level"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1379,
     1469
-   ]
+   ],
+   "en": "Welcome. How sweet is your topspin?"
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1386,
     1465
-   ]
+   ],
+   "en": "Sugar means spin. Brush from low to high."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     109,
     1472
-   ]
+   ],
+   "en": "Light sugar: low over the net, little kick."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     109,
     1472
-   ]
+   ],
+   "en": "Half sugar: higher, and it kicks."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1379,
     1472
-   ]
+   ],
+   "en": "Full sugar: way up, then it dives."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "Sweeter means higher, with more kick."
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "But it's a little slower."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Ice is a stiff arm."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "Sealing the cup."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "One half-sugar, no ice."
   }
  ],
  "labels": [
@@ -561,7 +572,7 @@
    50.08
   ]
  ],
- "ig": "上旋跟手搖飲一樣，甜度可以選。\n\n微糖：低低過網，不太跳。\n半糖：過網高，落地會跳。\n全糖：繞很高，再往下鑽，彈起來更高。\n\n代價是，會慢一點。\n\n那冰塊呢？冰塊是手太僵。記得去冰。\n\n你的正手，平常點幾分糖？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #上旋",
+ "ig": "上旋跟手搖飲一樣，甜度可以選。\n\n微糖：低低過網，不太跳。\n半糖：過網高，落地會跳。\n全糖：繞很高，再往下鑽，彈起來更高。\n\n代價是，會慢一點。\n\n那冰塊呢？冰塊是手太僵。記得去冰。\n\n你的正手，平常點幾分糖？\n\nTopspin comes in sugar levels: light goes low, half kicks, full climbs high and dives 🧋 More sugar means a slower ball. And no ice, please: ice is a stiff arm.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #上旋",
  "threads": "上旋的糖度表：\n\n微糖，低低過網。\n半糖，過網高一點，落地會跳。\n全糖，繞很高再往下鑽，但會慢一點。\n\n手太僵的，叫正常冰。\n\n你平常點哪一杯？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -577,5 +588,10 @@
    ""
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "7c15cd97c74aa9ec48e20c88704505b1cff8aff8",
+ "en": {
+  "title": "More spin, fewer misses, by sugar level",
+  "ig": "Topspin comes in sugar levels: light goes low, half kicks, full climbs high and dives 🧋 More sugar means a slower ball. And no ice, please: ice is a stiff arm."
+ }
 }
