@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 40,
  "color": "#00F0FF",
- "name": "切式發球_他上鉤了",
- "file": "影片/141_切式發球_他上鉤了.mp4",
- "cover": "首圖/141_切式發球_他上鉤了.jpg",
- "music": "音軌/141_切式發球_他上鉤了_音樂.m4a",
- "sfx": "音軌/141_切式發球_他上鉤了_音效.m4a",
- "key": "跑不見了",
+ "name": "這顆發球_把他拖到場外去",
+ "file": "影片/141_這顆發球_把他拖到場外去.mp4",
+ "cover": "首圖/141_這顆發球_把他拖到場外去.jpg",
+ "music": "音軌/141_這顆發球_把他拖到場外去_音樂.m4a",
+ "sfx": "音軌/141_這顆發球_把他拖到場外去_音效.m4a",
+ "key": "拖到場外",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "發球還沒得分／他怎麼就跑不見了？",
+   "text": "這顆發球／把他拖到場外去",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This serve drags him off the court"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1375,
     1498
-   ]
+   ],
+   "en": "(whispering) The water is calm."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "He's about to cast."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1375,
     1498
-   ]
+   ],
+   "en": "He slices the side of the ball."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1314,
     1561
-   ]
+   ],
+   "en": "It spins 2,200 times a minute."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "First, it curves wide."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1375,
     1498
-   ]
+   ],
+   "en": "It lands and keeps sliding away."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1375,
     1497
-   ]
+   ],
+   "en": "Hooked him."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1375,
     1498
-   ]
+   ],
+   "en": "Easy now. Reel him in slowly."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1375,
     1498
-   ]
+   ],
+   "en": "He's behind the billboard."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1314,
     1559
-   ]
+   ],
+   "en": "All that open court is yours."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1383,
     1492
-   ]
+   ],
+   "en": "A big one. At least 70 kilos."
   }
  ],
  "labels": [
@@ -332,7 +344,7 @@
    49.42
   ]
  ],
- "ig": "今天的餌：切式發球。\n\n切球是刷球的側面，一分鐘轉大約兩千兩百圈，平擊只有一千兩百。\n所以它先往外彎，落地再往外滑。球速是慢一點，但對手得追到場外去。\n\n等他出去了，下一球打另一邊，整片都是空的。\n\n你上次被切球拉到最遠，是跑到哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #切式發球 #釣魚",
+ "ig": "今天的餌：切式發球。\n\n切球是刷球的側面，一分鐘轉大約兩千兩百圈，平擊只有一千兩百。\n所以它先往外彎，落地再往外滑。球速是慢一點，但對手得追到場外去。\n\n等他出去了，下一球打另一邊，整片都是空的。\n\n你上次被切球拉到最遠，是跑到哪裡？\n\nToday's bait: the slice serve 🎣 Brush the side of the ball. It curves wide, then slides even wider after it lands. He's off the court, so hit the next one into the open side.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #切式發球 #釣魚",
  "threads": "切式發球就是釣魚。\n\n拋出去，往外彎，落地再往外滑。\n不要急，等他追到場外，另一邊整片都是空的。\n\n你被拉到最遠，跑到哪裡過？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -344,5 +356,10 @@
    "同上：切球 46.4 m/s（時速 167 公里）、平擊 52.0 m/s（時速 187 公里）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "71079d25fbb000266db3bfe83589b530010d222c",
+ "en": {
+  "title": "This serve drags him off the court",
+  "ig": "Today's bait: the slice serve 🎣 Brush the side of the ball. It curves wide, then slides even wider after it lands. He's off the court, so hit the next one into the open side."
+ }
 }
