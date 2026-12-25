@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why does the harbor wind avoid her?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 3.25,
    "words": 11,
    "text": "有人把一天的風，畫成了線。",
-   "y": null
+   "y": null,
+   "en": "Someone drew a day of wind as lines."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     859,
     1319
-   ]
+   ],
+   "en": "At the harbor, they all bend."
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 2.5,
    "words": 8,
    "text": "每一條，都繞著她走。",
-   "y": null
+   "y": null,
+   "en": "Every one of them goes around her."
   },
   {
    "t": [
@@ -116,7 +120,8 @@
    "need": 2.25,
    "words": 7,
    "text": "莎拉說，風聽她的。",
-   "y": null
+   "y": null,
+   "en": "Sarah says the wind listens to her."
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "need": 3.5,
    "words": 12,
    "text": "白天從海上來，晚上從山裡來。",
-   "y": null
+   "y": null,
+   "en": "From the sea by day, the hills by night."
   },
   {
    "t": [
@@ -138,7 +144,8 @@
    "need": 3.0,
    "words": 10,
    "text": "只有一條，從她手裡出去。",
-   "y": null
+   "y": null,
+   "en": "Only one line leaves her hand."
   },
   {
    "t": [
@@ -149,7 +156,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這一條，是球。",
-   "y": null
+   "y": null,
+   "en": "This one is the ball."
   }
  ],
  "labels": [
@@ -210,7 +218,7 @@
    50.33
   ]
  ],
- "ig": "有人把一天的風，畫成了線。\n\n白天從海上來，晚上從山裡來。\n到了港口，全部都轉彎，每一條都繞著同一個人走。\n\n莎拉說：風聽她的。\n\n只有一條不一樣，是從她手裡出去的。\n……這一條，是球。\n\n你在外面打球，最怕哪一種風？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #風 #港口",
+ "ig": "有人把一天的風，畫成了線。\n\n白天從海上來，晚上從山裡來。\n到了港口，全部都轉彎，每一條都繞著同一個人走。\n\n莎拉說：風聽她的。\n\n只有一條不一樣，是從她手裡出去的。\n……這一條，是球。\n\n你在外面打球，最怕哪一種風？\n\nSomeone drew a whole day of wind as lines. By day it comes from the sea, by night from the hills, and at the harbor every line bends around the same person. 🌬️ Only one is different: it leaves her hand. That one is the ball.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #風 #港口",
  "threads": "把一整天的風畫成線，會看到所有的線都繞過同一個人。\n\n只有一條從她手裡出去。那條不是風，是球。\n\n你打球最怕逆風還是側風？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -222,5 +230,10 @@
    "畫面用流體繞過圓柱的公式算出來的，不是量到的風"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "dfa4aa7734ccb4448b4d7d553bf7d7e7c3981339",
+ "en": {
+  "title": "Why does the harbor wind avoid her?",
+  "ig": "Someone drew a whole day of wind as lines. By day it comes from the sea, by night from the hills, and at the harbor every line bends around the same person. 🌬️ Only one is different: it leaves her hand. That one is the ball."
+ }
 }

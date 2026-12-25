@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "200 characters. One word each."
   },
   {
    "t": [
@@ -170,12 +171,17 @@
    44.33
   ]
  ],
- "ig": "第兩百支。大家站成一個大圓，鏡頭轉一圈，一個人喊一個字。\n\n「第兩百支，終於人到齊了。」\n「贏過的舉手。」\n「輸過的，也舉手。」\n「沒被叫到名字的，下一百支見。」\n\n最後三個字，全部的人一起喊：再、一、球。\n\n如果你也站在這一圈裡，你想喊哪一個字？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #角色設計 #網球",
+ "ig": "第兩百支。大家站成一個大圓，鏡頭轉一圈，一個人喊一個字。\n\n「第兩百支，終於人到齊了。」\n「贏過的舉手。」\n「輸過的，也舉手。」\n「沒被叫到名字的，下一百支見。」\n\n最後三個字，全部的人一起喊：再、一、球。\n\n如果你也站在這一圈裡，你想喊哪一個字？\n\nTwo hundred characters stand in one big circle, the camera goes around once, and each of them shouts one word. The last three, they shout together: One. More. Ball. 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #角色設計 #網球",
  "threads": "第兩百支：兩百個角色圍成一圈，一人喊一個字。\n\n最後三個字是大家一起喊的：再、一、球。\n\n這一圈裡面，你認得幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
    "原創角色與場景",
    "沒有外部數據"
   ]
- ]
+ ],
+ "zh": "717f804795d67337bc4241016aa61da90203c58d",
+ "en": {
+  "title": "200 characters. One word each.",
+  "ig": "Two hundred characters stand in one big circle, the camera goes around once, and each of them shouts one word. The last three, they shout together: One. More. Ball. 🎾"
+ }
 }
