@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lob over your head? Don't run backwards."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "Someone hits a lob."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "He goes straight into reverse."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "He can't see behind him."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1366,
     1483
-   ]
+   ],
+   "en": "…Bam."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1374,
     1470
-   ]
+   ],
+   "en": "Backwards, you top out at 70% speed."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     562,
     1469
-   ]
+   ],
+   "en": "In two seconds, that's nearly 3 meters less."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     642,
     1460
-   ]
+   ],
+   "en": "Fall back, and it's your wrists and head."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Step one: turn around."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Cross over and run."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Turn your head. Watch the ball."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Get behind it, then hit."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1384,
     1463
-   ]
+   ],
+   "en": "A friend raises a hand: turn, run five steps."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1366,
     1483
-   ]
+   ],
+   "en": "No reversing."
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Do not drive in reverse."
   }
  ],
  "labels": [
@@ -454,7 +469,7 @@
    53.21
   ]
  ],
- "ig": "行車紀錄器，21 點 07 分🚨\n\n有人放了高球，他直接倒車。\n後鏡頭看得一清二楚，他自己看不到。\n\n人倒著跑，最快只有往前跑的七成。同樣兩秒，少跑快三公尺，而且一往後倒，撞的就是手腕跟後腦勺。\n\n正確的走法只有三步：\n① 先轉身\n② 交叉步往後跑\n③ 頭轉過來盯著球，跑到球後面再打\n\n今天就練：朋友手一舉，你就轉身跑五步，一步都不准倒退。\n\n你們球場誰最愛倒車？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓球",
+ "ig": "行車紀錄器，21 點 07 分🚨\n\n有人放了高球，他直接倒車。\n後鏡頭看得一清二楚，他自己看不到。\n\n人倒著跑，最快只有往前跑的七成。同樣兩秒，少跑快三公尺，而且一往後倒，撞的就是手腕跟後腦勺。\n\n正確的走法只有三步：\n① 先轉身\n② 交叉步往後跑\n③ 頭轉過來盯著球，跑到球後面再打\n\n今天就練：朋友手一舉，你就轉身跑五步，一步都不准倒退。\n\n你們球場誰最愛倒車？\n\nDashcam, 21:07 🚨 Someone lobs, and he goes straight into reverse. Running backwards tops out at about 70% of your speed. Turn, cross over, watch the ball, get behind it. Who reverses at your club?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓球",
  "threads": "高球過頭，千萬不要倒著跑🚨\n\n倒著跑最快只有七成速度，後面有什麼你也看不到。\n先轉身、交叉步、頭轉過來看球，跑到球後面再打。\n\n請勿倒車行駛。你上次倒車撞到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -478,5 +493,10 @@
    "essentialtennis.com：側身用交叉步或滑步退到球的下面"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "ecdafeac165027093fc4eebbbdd44c77d846e6ea",
+ "en": {
+  "title": "Lob over your head? Don't run backwards.",
+  "ig": "Dashcam, 21:07 🚨 Someone lobs, and he goes straight into reverse. Running backwards tops out at about 70% of your speed. Turn, cross over, watch the ball, get behind it. Who reverses at your club?"
+ }
 }
