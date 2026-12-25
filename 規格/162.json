@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Bounce it over the shoulder. Unhittable?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1353,
     1424
-   ]
+   ],
+   "en": "Today, the bar is right in front of him."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     273,
     1431
-   ]
+   ],
+   "en": "Attempt one: hard and flat."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     490,
     1432
-   ]
+   ],
+   "en": "It bounces to 1.2 meters. Clear."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1337,
     1441
-   ]
+   ],
+   "en": "The bar goes up to 1.4 meters."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1337,
     1441
-   ]
+   ],
+   "en": "Same serve. It hits the bar."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1342,
     1435
-   ]
+   ],
+   "en": "This time, brush from 7 o'clock"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1337,
     1441
-   ]
+   ],
+   "en": "up to 1 o'clock."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1337,
     1441
-   ]
+   ],
+   "en": "High over the net, dropping fast,"
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1337,
     1441
-   ]
+   ],
+   "en": "and it kicks up high."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1337,
     1441
-   ]
+   ],
+   "en": "1.45!"
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1337,
     1441
-   ]
+   ],
+   "en": "He has to hit it on tiptoe."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1342,
     1435
-   ]
+   ],
+   "en": "Over the shoulder. Good jump."
   }
  ],
  "labels": [
@@ -342,7 +355,7 @@
    50.96
   ]
  ],
- "ig": "把跳高的橫桿，放在對手面前🏅\n\n第一次，平平的打：彈到 1.2 公尺，大概在腰。\n升到 1.4 公尺，一樣的球，撞桿了。\n\n第三次，拍子從七點鐘，刷到一點鐘。\n球過網高、掉得急，彈起來就高：1.45 公尺，超過肩膀。\n\n（左撇子：五點鐘刷到十一點鐘。）\n\n你的第二發，彈得過對手的肩膀嗎？\n\n（數字是用空氣阻力、旋轉力和落地反彈算出來的，量的是球到底線的時候）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #上旋發球",
+ "ig": "把跳高的橫桿，放在對手面前🏅\n\n第一次，平平的打：彈到 1.2 公尺，大概在腰。\n升到 1.4 公尺，一樣的球，撞桿了。\n\n第三次，拍子從七點鐘，刷到一點鐘。\n球過網高、掉得急，彈起來就高：1.45 公尺，超過肩膀。\n\n（左撇子：五點鐘刷到十一點鐘。）\n\n你的第二發，彈得過對手的肩膀嗎？\n\n（數字是用空氣阻力、旋轉力和落地反彈算出來的，量的是球到底線的時候）\n\nPut a high jump bar in front of your opponent 🏅 A flat serve bounces to 1.2 meters, about waist high. Brush up from 7 to 1 o'clock, and it kicks up to 1.45, over the shoulder. (Lefties: 5 to 11.) Does your second serve get over their shoulder?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #上旋發球",
  "threads": "平的發球，到你面前彈 1.2 公尺，剛好好打。\n\n拍子從七點鐘刷到一點鐘，球過網高、掉得急，彈到 1.45 公尺，超過肩膀。\n\n你的第二發，彈得過對手的肩膀嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -362,5 +375,10 @@
    "John Yandell 高速攝影，7 位職業等級男選手的平均"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "7e7864d8c3b3661bb3257b573af35bbd16e48fc4",
+ "en": {
+  "title": "Bounce it over the shoulder. Unhittable?",
+  "ig": "Put a high jump bar in front of your opponent 🏅 A flat serve bounces to 1.2 meters, about waist high. Brush up from 7 to 1 o'clock, and it kicks up to 1.45, over the shoulder. (Lefties: 5 to 11.) Does your second serve get over their shoulder?"
+ }
 }
