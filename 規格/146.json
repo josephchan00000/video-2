@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Who gets hit in the face every day?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 3.25,
    "words": 11,
    "text": "每天，都有人往我臉上打球。",
-   "y": null
+   "y": null,
+   "en": "Every day, someone hits balls at my face."
   },
   {
    "t": [
@@ -91,7 +93,8 @@
    "need": 2.5,
    "words": 8,
    "text": "兩邊的人，我都認識。",
-   "y": null
+   "y": null,
+   "en": "I know the people on both sides."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他們，互相看不順眼。",
-   "y": null
+   "y": null,
+   "en": "They can't stand each other."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 3.5,
    "words": 12,
    "text": "有時候，球會在我頭上想一下。",
-   "y": null
+   "y": null,
+   "en": "Sometimes a ball stops on my head to think."
   },
   {
    "t": [
@@ -124,7 +129,8 @@
    "need": 2.0,
    "words": 6,
    "text": "晚上他們回家，",
-   "y": null
+   "y": null,
+   "en": "At night, they go home."
   },
   {
    "t": [
@@ -135,7 +141,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我還是站著。",
-   "y": null
+   "y": null,
+   "en": "I'm still standing."
   },
   {
    "t": [
@@ -146,7 +153,8 @@
    "need": 2.75,
    "words": 9,
    "text": "有一天，只來了一個人。",
-   "y": null
+   "y": null,
+   "en": "One day, only one of them came."
   },
   {
    "t": [
@@ -157,7 +165,8 @@
    "need": 3.5,
    "words": 12,
    "text": "他們靠過來，重量都在我身上。",
-   "y": null
+   "y": null,
+   "en": "They lean in, all their weight on me."
   },
   {
    "t": [
@@ -168,7 +177,8 @@
    "need": 1.8,
    "words": 3,
    "text": "沒關係，",
-   "y": null
+   "y": null,
+   "en": "It's fine."
   },
   {
    "t": [
@@ -179,7 +189,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我站得住。",
-   "y": null
+   "y": null,
+   "en": "I can hold."
   }
  ],
  "labels": [],
@@ -217,8 +228,13 @@
    44.25
   ]
  ],
- "ig": "我是球場中間那張網子。每天都有人往我臉上打球。\n\n兩邊的人我都認識，他們互相看不順眼。\n晚上大家回家，我還是站著。\n\n有一天只來了一個人。他打了兩顆就不打了，一直看對面。\n後來另一個也來了，兩個人靠在我身上，什麼都沒說，好重。\n\n沒關係，我站得住。\n\n你也常常是站在中間的那一個嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球網子 #站在中間的人",
+ "ig": "我是球場中間那張網子。每天都有人往我臉上打球。\n\n兩邊的人我都認識，他們互相看不順眼。\n晚上大家回家，我還是站著。\n\n有一天只來了一個人。他打了兩顆就不打了，一直看對面。\n後來另一個也來了，兩個人靠在我身上，什麼都沒說，好重。\n\n沒關係，我站得住。\n\n你也常常是站在中間的那一個嗎？\n\nI'm the net in the middle. They can't stand each other, and I get hit in the face every day. It's fine. I can hold 🥹\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球網子 #站在中間的人",
  "threads": "我是網子。\n兩邊的人都往我臉上打球，兩邊的人我都認識。\n\n他們和好的時候，也是靠在我身上。\n\n你也是站在中間的那個人嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "5f6c7dd77d5edf7f87127493d7eec6e42df14c70",
+ "en": {
+  "title": "Who gets hit in the face every day?",
+  "ig": "I'm the net in the middle. They can't stand each other, and I get hit in the face every day. It's fine. I can hold 🥹"
+ }
 }
