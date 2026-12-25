@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "His biggest weakness: he can't move"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Position: line judge."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "\"What's your biggest weakness?\""
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "\"...I can't move.\""
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "\"Not at all?\""
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "\"Not even my eyes.\""
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "\"Let's test that.\""
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "\"Has anyone tried to bribe you?\""
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "\"A crow did.\""
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1375,
     1487
-   ]
+   ],
+   "en": "\"What if it rains?\""
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "\"I get wet.\""
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "\"Can you start tomorrow?\""
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "...He's already out there."
   }
  ],
  "labels": [],
@@ -271,8 +284,13 @@
    43.08
   ]
  ],
- "ig": "應徵職位：線審。\n\n「你最大的缺點是？」\n「……我不會動。」\n「完全不會？」\n「眼睛也不會。」\n\n三位主管看了看履歷，沒有人笑。\n\n你面試的時候，最怕被問到哪一題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #面試 #上班",
+ "ig": "應徵職位：線審。\n\n「你最大的缺點是？」\n「……我不會動。」\n「完全不會？」\n「眼睛也不會。」\n\n三位主管看了看履歷，沒有人笑。\n\n你面試的時候，最怕被問到哪一題？\n\nA scarecrow interviews for a line judge job. Three years of farm experience, never blinks, cannot be bribed 🌾 When can he start?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #面試 #上班",
  "threads": "「明天可以上班嗎？」\n他已經在那裡了。\n\n你有沒有一個缺點，剛好適合你的工作？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "acb88accf241329a6393b24e8831fe8f46de0769",
+ "en": {
+  "title": "His biggest weakness: he can't move",
+  "ig": "A scarecrow interviews for a line judge job. Three years of farm experience, never blinks, cannot be bribed 🌾 When can he start?"
+ }
 }

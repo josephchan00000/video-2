@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Big arms won't help. What powers a serve?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1319,
     1553
-   ]
+   ],
+   "en": "Your serve isn't powered by your arm."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1377,
     1495
-   ]
+   ],
+   "en": "The first domino is your feet."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1319,
     1553
-   ]
+   ],
+   "en": "Legs and body give over half of it."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1383,
     1492
-   ]
+   ],
+   "en": "Each one after is lighter and faster."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1377,
     1495
-   ]
+   ],
+   "en": "Now take out the knees."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1377,
     1495
-   ]
+   ],
+   "en": "The power stops right here."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1377,
     1495
-   ]
+   ],
+   "en": "If the body gives 20% less,"
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1377,
     1497
-   ]
+   ],
+   "en": "the shoulder has to go 33% faster."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1330,
     1545
-   ]
+   ],
+   "en": "Today: bend your knees as you toss."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1392,
     1480
-   ]
+   ],
+   "en": "Bend more, swing 3.3 km/h faster."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1377,
     1497
-   ]
+   ],
+   "en": "The hand is only the last domino."
   }
  ],
  "labels": [
@@ -298,7 +310,7 @@
    55.92
   ]
  ],
- "ig": "發球的力氣，不是手臂給的。\n\n腿跟身體先給了一半以上，手只是最後一塊骨牌。\n中間抽掉一塊膝蓋，後面就得自己硬推：身體少出兩成，肩膀要快三成三才補得回來。\n\n今天就練一件事：拋球的時候，膝蓋彎下去。\n\n你發球的時候，膝蓋有彎嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #骨牌",
+ "ig": "發球的力氣，不是手臂給的。\n\n腿跟身體先給了一半以上，手只是最後一塊骨牌。\n中間抽掉一塊膝蓋，後面就得自己硬推：身體少出兩成，肩膀要快三成三才補得回來。\n\n今天就練一件事：拋球的時候，膝蓋彎下去。\n\n你發球的時候，膝蓋有彎嗎？\n\nYour serve starts in your feet, not your arm. Legs and body give more than half the power, and the hand is the last domino to fall 🎾 Bend your knees as you toss.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #骨牌",
  "threads": "發球沒力，先不要練手臂。\n\n腿跟身體給了 51～55% 的力，手只是最後一塊骨牌。\n膝蓋不彎，肩膀就要多扛。\n\n你發完球，是腿痠還是肩膀痠？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -318,5 +330,10 @@
    "Girard 等人〈Influence of restricted knee motion during the flat first serve in tennis〉J Strength Cond Res 2007, 21(3): 950–957"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "6a924dd08119ab8cf7c96152355b22943bd190a8",
+ "en": {
+  "title": "Big arms won't help. What powers a serve?",
+  "ig": "Your serve starts in your feet, not your arm. Legs and body give more than half the power, and the hand is the last domino to fall 🎾 Bend your knees as you toss."
+ }
 }
