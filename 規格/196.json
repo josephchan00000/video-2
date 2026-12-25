@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Missing overheads? Check this hand first."
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "The ball goes up, and you lose it."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "A lighthouse never lets it go."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "You have one, too: your left hand."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Turn sideways. Point at the ball."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "Backpedal, and it drops behind you."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "Cross over, and it stays in front."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "0.1 seconds late, the ball is 1 meter lower."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "So keep pointing till the last moment."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Try this today, no racket."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Catch ten lobs with your left hand."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Light it up. Then hit."
   }
  ],
  "labels": [
@@ -279,7 +291,7 @@
    44.71
   ]
  ],
- "ig": "高壓球揮空，通常不是手慢，是球跟丟了。\n\n燈塔怎麼跟船？一道光，一直照著它。\n你的燈塔，是沒拿拍的那隻手：\n\n① 球一飛高，馬上側身，手指著球\n② 用交叉步側著往後退，不要倒著跑\n③ 指到最後一刻，再揮\n\n為什麼要跟這麼緊？從八公尺掉下來的球，到你拍子的高度時一秒走十公尺半。\n晚 0.1 秒，球就低了一公尺。\n\n今天就練：不拿拍，請朋友餵高球，用左手接十顆（左撇子用右手）。\n\n你打高壓，手會指著球嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓扣殺",
+ "ig": "高壓球揮空，通常不是手慢，是球跟丟了。\n\n燈塔怎麼跟船？一道光，一直照著它。\n你的燈塔，是沒拿拍的那隻手：\n\n① 球一飛高，馬上側身，手指著球\n② 用交叉步側著往後退，不要倒著跑\n③ 指到最後一刻，再揮\n\n為什麼要跟這麼緊？從八公尺掉下來的球，到你拍子的高度時一秒走十公尺半。\n晚 0.1 秒，球就低了一公尺。\n\n今天就練：不拿拍，請朋友餵高球，用左手接十顆（左撇子用右手）。\n\n你打高壓，手會指著球嗎？\n\nMissing overheads usually isn't slow hands. You lost the ball. Turn sideways, point at it with your free hand, cross over as you move back, and keep pointing until you swing. (Lefties, use your right.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高壓扣殺",
  "threads": "高壓球揮空，通常是球跟丟了。\n\n側身、左手指著它、交叉步往後退，指到最後一刻才揮。\n球掉下來的時候，晚 0.1 秒就低了一公尺。\n\n你打高壓，手會指著球嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -299,5 +311,10 @@
    "TennisServer《Turbo Tennis》2001-10（Ron Waite）：退的時候當成要用不拿拍的手把球接住，手一直指著球"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "6a924dd08119ab8cf7c96152355b22943bd190a8",
+ "en": {
+  "title": "Missing overheads? Check this hand first.",
+  "ig": "Missing overheads usually isn't slow hands. You lost the ball. Turn sideways, point at it with your free hand, cross over as you move back, and keep pointing until you swing. (Lefties, use your right.)"
+ }
 }
