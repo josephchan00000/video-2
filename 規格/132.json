@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Serve too fast? Your swing's too big."
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1327,
     1429
-   ]
+   ],
+   "en": "A serve at 180 km/h."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "It lands in under half a second."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1327,
     1429
-   ]
+   ],
+   "en": "In 0.7 seconds, it's on you."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     378,
     1418
-   ]
+   ],
+   "en": "Reading it takes 0.2 seconds."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1327,
     1429
-   ]
+   ],
+   "en": "That leaves you half a second."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "A full take-back?"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "The ball's already gone."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     321,
     1434
-   ]
+   ],
+   "en": "Just turn your shoulders."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1343,
     1413
-   ]
+   ],
+   "en": "Take it back two-thirds of the usual."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Then push forward, gently."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1340,
     1416
-   ]
+   ],
+   "en": "They hit hard, so you can swing 30% less."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1327,
     1429
-   ]
+   ],
+   "en": "Just get it back. Style is optional."
   }
  ],
  "labels": [
@@ -312,7 +325,7 @@
    49.08
   ]
  ],
- "ig": "竹林，沒有風。一顆時速 180 的發球🎋\n\n不到半秒落地，0.7 秒到你面前。\n看懂它先花掉 0.2 秒，剩下的只有半秒。\n\n這時候還把拍子拉到底，球已經過去了。\n\n高手只做兩件事：\n① 只轉肩膀，拉拍大約平常的三分之二\n② 往前輕輕推，借他的力\n\n他打得快，你就可以少揮三成，回去的球一樣快。\n\n接發球的時候，你是揮大力，還是輕輕推？\n\n（發球時間用空氣阻力算出來的，從 2.7 公尺高打到你站的底線）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "竹林，沒有風。一顆時速 180 的發球🎋\n\n不到半秒落地，0.7 秒到你面前。\n看懂它先花掉 0.2 秒，剩下的只有半秒。\n\n這時候還把拍子拉到底，球已經過去了。\n\n高手只做兩件事：\n① 只轉肩膀，拉拍大約平常的三分之二\n② 往前輕輕推，借他的力\n\n他打得快，你就可以少揮三成，回去的球一樣快。\n\n接發球的時候，你是揮大力，還是輕輕推？\n\n（發球時間用空氣阻力算出來的，從 2.7 公尺高打到你站的底線）\n\nA 180 km/h serve is on you in 0.7 seconds, and reading it already costs 0.2 🎋 No time for a full swing. Turn your shoulders, take it back two-thirds, push forward. Do you swing big on returns?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "時速 180 的發球，0.7 秒就到你面前。\n\n看懂它花掉 0.2 秒，剩半秒。\n拍子拉到底？球已經過去了。\n\n只轉肩膀、往前推，借他的力，回去一樣快。\n\n你接發球是揮大力，還是輕輕推？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -332,5 +345,10 @@
    "拍面反彈公式 v出＝e×v來＋(1＋e)×v拍，e 取 0.4；來球剩 73 公里，要打回 100 公里：拍頭只要 50，打靜止的球要 71，少 30%"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "cc9c3e74c82bab11e27f001d15f0d4d78b8fcec0",
+ "en": {
+  "title": "Serve too fast? Your swing's too big.",
+  "ig": "A 180 km/h serve is on you in 0.7 seconds, and reading it already costs 0.2 🎋 No time for a full swing. Turn your shoulders, take it back two-thirds, push forward. Do you swing big on returns?"
+ }
 }
