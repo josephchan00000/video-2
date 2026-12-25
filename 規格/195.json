@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "7 unheard voicemails. The last one said…"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1350,
     1434
-   ]
+   ],
+   "en": "After the match, he's the last one here."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1350,
     1434
-   ]
+   ],
+   "en": "Seven voicemails he never played."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1342,
     1442
-   ]
+   ],
+   "en": "\"Eat something after, okay?\""
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1350,
     1434
-   ]
+   ],
+   "en": "\"It's raining. Got an umbrella?\""
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1342,
     1442
-   ]
+   ],
+   "en": "\"Does your knee still hurt?\""
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1353,
     1431
-   ]
+   ],
+   "en": "\"It's nothing. Just checking in.\""
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1347,
     1438
-   ]
+   ],
+   "en": "\"You don't have to win.\""
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1341,
     1439
-   ]
+   ],
+   "en": "\"Just come home.\""
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1341,
     1443
-   ]
+   ],
+   "en": "He called back."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1341,
     1441
-   ]
+   ],
+   "en": "…Mom, I won."
   }
  ],
  "labels": [
@@ -326,8 +337,12 @@
    48.96
   ]
  ],
- "ig": "比賽打完，更衣室只剩他一個人。\n手機裡，七通沒聽的留言。\n\n打完記得吃飯。\n外面下雨，有帶傘嗎？\n膝蓋還會痛嗎？\n\n最後一通，她說：你不用贏沒關係，記得回家就好。\n\n你媽媽最常傳給你的一句話是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #媽媽 #母親節",
+ "ig": "比賽打完，更衣室只剩他一個人。\n手機裡，七通沒聽的留言。\n\n打完記得吃飯。\n外面下雨，有帶傘嗎？\n膝蓋還會痛嗎？\n\n最後一通，她說：你不用贏沒關係，記得回家就好。\n\n你媽媽最常傳給你的一句話是什麼？\n\nSeven voicemails from Mom, and not one of them is about winning. What does your mom always text you? ☂️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #媽媽 #母親節",
  "threads": "平常沒聽的語音留言，今天一次聽完。\n\n最後一通是：你不用贏沒關係，記得回家就好。你媽最常跟你說哪一句？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "7 unheard voicemails. The last one said…",
+  "ig": "Seven voicemails from Mom, and not one of them is about winning. What does your mom always text you? ☂️"
+ }
 }
