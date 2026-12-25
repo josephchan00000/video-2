@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One court, filmed for 100 years"
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "1926."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "The people changed."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "The signs changed."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "The film changed."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "The court changed."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     1449,
     1555
-   ]
+   ],
+   "en": "The tree grew tall."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "The noodle stand didn't change."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "And the ball never stopped."
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "Over the net,"
   },
   {
    "t": [
@@ -225,7 +235,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "and over again."
   },
   {
    "t": [
@@ -239,7 +250,8 @@
    "y": [
     1399,
     1481
-   ]
+   ],
+   "en": "2026. It's our turn."
   },
   {
    "t": [
@@ -253,7 +265,8 @@
    "y": [
     1389,
     1495
-   ]
+   ],
+   "en": "The next hundred years…"
   },
   {
    "t": [
@@ -267,7 +280,8 @@
    "y": [
     1362,
     1518
-   ]
+   ],
+   "en": "Who's serving?"
   }
  ],
  "labels": [],
@@ -321,8 +335,13 @@
    45.5
   ]
  ],
- "ig": "鏡頭架在同一個地方，從一九二六年拍到二〇二六年。\n\n人換了，招牌換了，底片換了，球場也換了。樹長高了，麵攤沒有換。\n\n球一直過網，一次都沒有停。\n\n下一個一百年，誰來發球？\n\n（這是霓虹社區自己的故事，地點和店家都是我們想出來的。）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #百年老街 #底片",
+ "ig": "鏡頭架在同一個地方，從一九二六年拍到二〇二六年。\n\n人換了，招牌換了，底片換了，球場也換了。樹長高了，麵攤沒有換。\n\n球一直過網，一次都沒有停。\n\n下一個一百年，誰來發球？\n\n（這是霓虹社區自己的故事，地點和店家都是我們想出來的。）\n\nOne camera, one spot, 1926 to 2026. Everything changes except the noodle stand, and the ball never stops 🎾 (A story we made up about our own little neon town.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #百年老街 #底片",
  "threads": "一百年裡面，什麼都換了。\n\n只有麵攤跟那顆球沒有換。\n\n你家附近，哪一間店開最久？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "a78e440ade3e54e57035663b367dd45b75d7e658",
+ "en": {
+  "title": "One court, filmed for 100 years",
+  "ig": "One camera, one spot, 1926 to 2026. Everything changes except the noodle stand, and the ball never stops 🎾 (A story we made up about our own little neon town.)"
+ }
 }
