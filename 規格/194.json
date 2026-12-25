@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hit it at the body. Why does it work?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "Hitting at someone. Isn't that rude?"
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "No. It's tactics."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1395,
     1734
-   ]
+   ],
+   "en": "Measured: 88 cm away on average."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "What if you can't open your arms?"
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1391,
     1469
-   ]
+   ],
+   "en": "To swing, your elbow needs space."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1384,
     1479
-   ]
+   ],
+   "en": "Jammed against you, it has nowhere to go."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1391,
     1469
-   ]
+   ],
+   "en": "So aim at the hip on their racket side."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "All they can do is poke at it."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1396,
     1467
-   ]
+   ],
+   "en": "A top pro's second serve: 63% at the body."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1396,
     1464
-   ]
+   ],
+   "en": "Try this: ten serves at hip height."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "\"The doors are closing.\""
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1384,
     1480
-   ]
+   ],
+   "en": "\"Please move inside the car.\""
   }
  ],
  "labels": [
@@ -283,7 +296,7 @@
    58.92
   ]
  ],
- "ig": "早上八點半的車廂，手夾在身體旁邊，動不了。\n\n追身球就是這個意思。\n\n實際量過，正拍打到球的時候，球離身體平均 88 公分，手才張得開。球貼著腰，手肘沒地方去，只能隨便碰一下。\n\n所以二發常常瞄準拿拍那邊的腰。打腰，不要打臉。\n今天就練：十顆，都打到腰的高度（大約 1 公尺）。\n\n你最怕球飛到身體的哪一邊？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #追身球 #網球戰術",
+ "ig": "早上八點半的車廂，手夾在身體旁邊，動不了。\n\n追身球就是這個意思。\n\n實際量過，正拍打到球的時候，球離身體平均 88 公分，手才張得開。球貼著腰，手肘沒地方去，只能隨便碰一下。\n\n所以二發常常瞄準拿拍那邊的腰。打腰，不要打臉。\n今天就練：十顆，都打到腰的高度（大約 1 公尺）。\n\n你最怕球飛到身體的哪一邊？\n\nRush hour, arms pinned to your sides. That's what a body serve feels like 🚇 Players hit forehands with the ball about 88 cm away on average, so aim at the hip on their racket side. The hip, never the face.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #追身球 #網球戰術",
  "threads": "往身上打不是沒禮貌，是讓他的手肘沒有地方去。\n\n跟早上八點半的車廂一樣。\n\n瞄準拿拍那邊的腰就好，不用打多快。\n\n你被追身球卡過嗎？那球後來飛去哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -307,5 +320,10 @@
    "網球戰術資料〈Body Return〉：打向慣用手那一側的髖部，肩膀轉不開，揮拍會卡住（雙打一發的統計裡追身球得分率並不高，所以片中不說「最有效」）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "5f6c7dd77d5edf7f87127493d7eec6e42df14c70",
+ "en": {
+  "title": "Hit it at the body. Why does it work?",
+  "ig": "Rush hour, arms pinned to your sides. That's what a body serve feels like 🚇 Players hit forehands with the ball about 88 cm away on average, so aim at the hip on their racket side. The hip, never the face."
+ }
 }
