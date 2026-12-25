@@ -77,7 +77,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "An ice cream has 40 seconds to win"
   },
   {
    "t": [
@@ -91,7 +92,8 @@
    "y": [
     1348,
     1467
-   ]
+   ],
+   "en": "He has only forty seconds."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "y": [
     1348,
     1461
-   ]
+   ],
+   "en": "Serve first. Hurry."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "y": [
     1353,
     1462
-   ]
+   ],
+   "en": "There goes the first drop."
   },
   {
    "t": [
@@ -133,7 +137,8 @@
    "y": [
     1355,
     1460
-   ]
+   ],
+   "en": "Every step makes him shorter."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "y": [
     1353,
     1456
-   ]
+   ],
+   "en": "His opponent is stalling on purpose."
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     1355,
     1460
-   ]
+   ],
+   "en": "\"Are you going to serve or not?\""
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     1353,
     1462
-   ]
+   ],
+   "en": "Match point. 15 seconds left."
   },
   {
    "t": [
@@ -189,7 +197,8 @@
    "y": [
     1353,
     1462
-   ]
+   ],
+   "en": "The other guy's melting too."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "y": [
     1348,
     1461
-   ]
+   ],
+   "en": "Last ball."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "y": [
     1348,
     1467
-   ]
+   ],
+   "en": "He won."
   },
   {
    "t": [
@@ -231,7 +242,8 @@
    "y": [
     1348,
     1467
-   ]
+   ],
+   "en": "Too bad he'll never see it."
   }
  ],
  "labels": [],
@@ -277,8 +289,13 @@
    47.67
   ]
  ],
- "ig": "正中午，四十八度，冰淇淋要打完一場球。\n\n他只有四十秒。\n每跑一步就矮一點，對手還故意慢慢發。\n\n最後他贏了。可惜他看不到。\n\n你吃冰淇淋，是先舔還是先咬？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #冰淇淋 #搞笑",
+ "ig": "正中午，四十八度，冰淇淋要打完一場球。\n\n他只有四十秒。\n每跑一步就矮一點，對手還故意慢慢發。\n\n最後他贏了。可惜他看不到。\n\n你吃冰淇淋，是先舔還是先咬？\n\nNoon, 48°C, and an ice cream has to finish a tennis match. He has forty seconds, and his opponent is stalling. He wins. Too bad he'll never see it 🍦\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #冰淇淋 #搞笑",
  "threads": "冰淇淋上場打球，整支片就是他融化的時間。\n\n他贏了，可惜看不到。你吃冰是先舔還是先咬？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "cc9c3e74c82bab11e27f001d15f0d4d78b8fcec0",
+ "en": {
+  "title": "An ice cream has 40 seconds to win",
+  "ig": "Noon, 48°C, and an ice cream has to finish a tennis match. He has forty seconds, and his opponent is stalling. He wins. Too bad he'll never see it 🍦"
+ }
 }

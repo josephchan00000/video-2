@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tight or loose strings? Pros can't tell"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     152,
     387
-   ]
+   ],
+   "en": "Racket strings are strings too."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "The tighter they are, the higher the note."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "Tight strings: a shorter bounce."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     275,
     387
-   ]
+   ],
+   "en": "Loose strings: a longer one."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     275,
     874
-   ]
+   ],
+   "en": "Always hitting long? Go tighter."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     275,
     1447
-   ]
+   ],
+   "en": "Always in the net? Go looser."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     280,
     383
-   ]
+   ],
+   "en": "18 top players tried two rackets."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     284,
     378
-   ]
+   ],
+   "en": "11 of them couldn't feel a 17 lb gap."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     280,
     383
-   ]
+   ],
+   "en": "Don't fuss over a few pounds. Tap it."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     284,
     378
-   ]
+   ],
+   "en": "Record it weekly. Lower note = looser."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1244,
     1375
-   ]
+   ],
+   "en": "Your shots are out of tune."
   }
  ],
  "labels": [
@@ -302,7 +314,7 @@
    53.88
   ]
  ],
- "ig": "拍線要緊一點，還是鬆一點？\n\n老是出界？線緊一點。\n老是掛網？線鬆一點。\n（真的有人做過實驗：線越緊，越常掛網；線越鬆，越常打太長）\n\n研究找了 18 位高手比兩支拍，差 17 磅，有 11 位分不出來。\n所以先調大方向，不用為了一兩磅睡不著。\n\n今天就練這個：\n🎵 換好線那天，敲一下拍面，用手機錄起來\n🎵 每週再錄一次\n🎵 聲音變低了，就是線鬆了\n\n你的線多久換一次？還是……斷了才換？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球拍 #穿線",
+ "ig": "拍線要緊一點，還是鬆一點？\n\n老是出界？線緊一點。\n老是掛網？線鬆一點。\n（真的有人做過實驗：線越緊，越常掛網；線越鬆，越常打太長）\n\n研究找了 18 位高手比兩支拍，差 17 磅，有 11 位分不出來。\n所以先調大方向，不用為了一兩磅睡不著。\n\n今天就練這個：\n🎵 換好線那天，敲一下拍面，用手機錄起來\n🎵 每週再錄一次\n🎵 聲音變低了，就是線鬆了\n\n你的線多久換一次？還是……斷了才換？\n\nAlways hitting long? Go tighter. Always in the net? Go looser. In one study, 11 of 18 strong players couldn't feel a 17-pound difference, so don't lose sleep over one or two 🎸\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球拍 #穿線",
  "threads": "老是出界，線緊一點。老是掛網，線鬆一點。\n研究找了 18 位高手，兩支拍差 17 磅，11 位分不出來。\n\n比磅數更有用的是聽聲音：換好線那天敲一下錄起來，之後每週敲一次，聲音變低就是鬆了。\n\n你的線多久換一次？還是斷了才換？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -326,5 +338,10 @@
    "弦振動公式，自己算的"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "cc9c3e74c82bab11e27f001d15f0d4d78b8fcec0",
+ "en": {
+  "title": "Tight or loose strings? Pros can't tell",
+  "ig": "Always hitting long? Go tighter. Always in the net? Go looser. In one study, 11 of 18 strong players couldn't feel a 17-pound difference, so don't lose sleep over one or two 🎸"
+ }
 }
