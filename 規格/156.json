@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He finished the letter. Why not send it?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "need": 2.5,
    "words": 8,
    "text": "二月十四號，雨很大。",
-   "y": null
+   "y": null,
+   "en": "February 14. Heavy rain."
   },
   {
    "t": [
@@ -91,7 +93,8 @@
    "need": 3.0,
    "words": 10,
    "text": "那天你說，下次再打一場。",
-   "y": null
+   "y": null,
+   "en": "You said we'd play again sometime."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "need": 3.0,
    "words": 10,
    "text": "我把燈都開著，開了三年。",
-   "y": null
+   "y": null,
+   "en": "I've left the lights on for three years."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球場的燈，真的都亮著。",
-   "y": null
+   "y": null,
+   "en": "The court lights really are on."
   },
   {
    "t": [
@@ -124,7 +129,8 @@
    "need": 3.25,
    "words": 11,
    "text": "其實那天最後一球，是界內。",
-   "y": null
+   "y": null,
+   "en": "That last ball that day? It was in."
   },
   {
    "t": [
@@ -135,7 +141,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……雨太大，",
-   "y": null
+   "y": null,
+   "en": "…The rain's too heavy."
   },
   {
    "t": [
@@ -146,7 +153,8 @@
    "need": 1.8,
    "words": 5,
    "text": "看不清楚了。",
-   "y": null
+   "y": null,
+   "en": "I can't read it anymore."
   }
  ],
  "labels": [],
@@ -164,8 +172,12 @@
    45.5
   ]
  ],
- "ig": "二月十四號，雨很大。館主在窗邊寫信。\n\n「那天你說，下次再打一場。\n我把燈都開著，開了三年。\n其實那天最後一球，是界內。」\n\n後面還有幾個字，雨滴進來，化開了。\n\n……那真的是雨嗎？\n\n你有沒有一封寫了，但沒有寄的信？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #情人節 #沒寄出的信",
+ "ig": "二月十四號，雨很大。館主在窗邊寫信。\n\n「那天你說，下次再打一場。\n我把燈都開著，開了三年。\n其實那天最後一球，是界內。」\n\n後面還有幾個字，雨滴進來，化開了。\n\n……那真的是雨嗎？\n\n你有沒有一封寫了，但沒有寄的信？\n\n\"You said we'd play again. I've left the lights on for three years. That last ball? It was in.\" 🌧️ Was that really rain on the paper? Have you ever written a letter you didn't send?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #情人節 #沒寄出的信",
  "threads": "「其實那天最後一球，是界內。」\n\n她等了三年才承認。\n後面還有一句，被雨化掉了，看不清楚。\n\n你猜她寫的是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "He finished the letter. Why not send it?",
+  "ig": "\"You said we'd play again. I've left the lights on for three years. That last ball? It was in.\" 🌧️ Was that really rain on the paper? Have you ever written a letter you didn't send?"
+ }
 }

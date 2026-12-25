@@ -85,7 +85,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He only wrote three words. Which ones?"
   },
   {
    "t": [
@@ -99,7 +100,8 @@
    "y": [
     1393,
     1467
-   ]
+   ],
+   "en": "New Year's couplets, written by hand."
   },
   {
    "t": [
@@ -113,7 +115,8 @@
    "y": [
     1390,
     1470
-   ]
+   ],
+   "en": "The old man wants seven lucky words."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "y": [
     1383,
     1477
-   ]
+   ],
+   "en": "He grinds ink. All morning."
   },
   {
    "t": [
@@ -141,7 +145,8 @@
    "y": [
     1383,
     1477
-   ]
+   ],
+   "en": "The first word. Nobody saw it."
   },
   {
    "t": [
@@ -155,7 +160,8 @@
    "y": [
     1383,
     1477
-   ]
+   ],
+   "en": "The second. The paper barely moved."
   },
   {
    "t": [
@@ -169,7 +175,8 @@
    "y": [
     1387,
     1473
-   ]
+   ],
+   "en": "The third. The brush is already down."
   },
   {
    "t": [
@@ -183,7 +190,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "Racket. Racket. Racket."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "y": [
     1383,
     1477
-   ]
+   ],
+   "en": "\"…And the other four words?\""
   },
   {
    "t": [
@@ -211,7 +220,8 @@
    "y": [
     1367,
     1495
-   ]
+   ],
+   "en": "Three strokes. Happy New Year."
   }
  ],
  "labels": [],
@@ -253,8 +263,12 @@
    48.79
   ]
  ],
- "ig": "除夕前一天，老鬍子請疾風寫春聯。\n\n要七個字，討個吉利。\n\n他磨墨磨了一個早上，寫的時候只用了三下。\n第一個字沒人看清楚，第三個字寫完，筆已經放下了。\n\n拍。拍。拍。\n\n「……還有四個字呢？」\n\n剩下四個字，你會幫他補什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #春聯",
+ "ig": "除夕前一天，老鬍子請疾風寫春聯。\n\n要七個字，討個吉利。\n\n他磨墨磨了一個早上，寫的時候只用了三下。\n第一個字沒人看清楚，第三個字寫完，筆已經放下了。\n\n拍。拍。拍。\n\n「……還有四個字呢？」\n\n剩下四個字，你會幫他補什麼？\n\nThe old man asked for seven lucky words. The ninja took all morning to grind the ink and three strokes to write: racket, racket, racket. What would you add for the last four? 🧧\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #春聯",
  "threads": "請疾風寫春聯，要七個字，他只寫三個。\n\n拍、拍、拍。\n\n三拍，新年好。\n\n剩下四個字，你會怎麼接？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "He only wrote three words. Which ones?",
+  "ig": "The old man asked for seven lucky words. The ninja took all morning to grind the ink and three strokes to write: racket, racket, racket. What would you add for the last four? 🧧"
+ }
 }
