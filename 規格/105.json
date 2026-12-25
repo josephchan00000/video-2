@@ -57,7 +57,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "100 years without moving. Is he broken?"
   },
   {
    "t": [
@@ -71,7 +72,8 @@
    "y": [
     1375,
     1456
-   ]
+   ],
+   "en": "100 years ago, he got ready for this shot."
   },
   {
    "t": [
@@ -85,7 +87,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "Some say he's waiting for an opponent."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "Some say he's practicing focus."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "Some say he broke down long ago."
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "Actually, there are eggs on his head."
   },
   {
    "t": [
@@ -141,7 +147,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "One nest after another."
   },
   {
    "t": [
@@ -155,7 +162,8 @@
    "y": [
     1365,
     1467
-   ]
+   ],
+   "en": "Year 100. The nest is empty."
   },
   {
    "t": [
@@ -169,7 +177,8 @@
    "y": [
     1367,
     1464
-   ]
+   ],
+   "en": "\"…I had to wait until they'd flown.\""
   }
  ],
  "labels": [
@@ -230,8 +239,13 @@
    45.79
   ]
  ],
- "ig": "他站在天台一百年，一動也不動。\n\n有人說他在等對手，有人說他在練專心，有人說他早就壞了。\n鏡頭拉近才知道，頭上有一窩蛋。\n\n一窩，又一窩。\n\n你有沒有為了誰，把一件事一直往後延？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #縮時 #溫柔",
+ "ig": "他站在天台一百年，一動也不動。\n\n有人說他在等對手，有人說他在練專心，有人說他早就壞了。\n鏡頭拉近才知道，頭上有一窩蛋。\n\n一窩，又一窩。\n\n你有沒有為了誰，把一件事一直往後延？\n\nHe stood on that roof for a hundred years, racket up, not moving. Everyone had a theory. Then you see what's on his head 🪺\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #縮時 #溫柔",
  "threads": "石像一百年沒動，大家都在猜為什麼。\n\n原來頭上有鳥蛋。你有沒有為了誰，把自己的事一直延後？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "2b5091c1c37daa1a33c8b624ef302870431359aa",
+ "en": {
+  "title": "100 years without moving. Is he broken?",
+  "ig": "He stood on that roof for a hundred years, racket up, not moving. Everyone had a theory. Then you see what's on his head 🪺"
+ }
 }
