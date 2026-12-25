@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The seven bosses, as little kids?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1401,
     1503
-   ]
+   ],
+   "en": "For Children's Day, I drew them."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1401,
     1503
-   ]
+   ],
+   "en": "Kai gets everyone to line up."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1409,
     1494
-   ]
+   ],
+   "en": "The Statue already didn't talk."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1395,
     1508
-   ]
+   ],
+   "en": "He always won at freeze games."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1401,
     1503
-   ]
+   ],
+   "en": "Gale ran too fast to draw."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1395,
     1508
-   ]
+   ],
+   "en": "The Master guards her sandcastle."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1389,
     1515
-   ]
+   ],
+   "en": "Silver Fox is secretly copying."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1401,
     1503
-   ]
+   ],
+   "en": "Rin says: one more, then home."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     507,
     613
-   ]
+   ],
+   "en": "When we're grown up, let's play again."
   }
  ],
  "labels": [
@@ -241,8 +251,13 @@
    49.83
   ]
  ],
- "ig": "兒童節，我畫了他們小時候🖍️\n\n阿凱在幫大家排隊。\n石像那時候就不說話了，玩木頭人他都贏。\n疾風跑太快，畫不到。\n館主在守她的沙堡，銀狐躲在草叢裡抄筆記。\n凜說，再一球就回家。（她說了十九次。）\n\n原來每個人的厲害，小時候就看得出來。\n\n你小時候，是哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #兒童節 #蠟筆畫",
+ "ig": "兒童節，我畫了他們小時候🖍️\n\n阿凱在幫大家排隊。\n石像那時候就不說話了，玩木頭人他都贏。\n疾風跑太快，畫不到。\n館主在守她的沙堡，銀狐躲在草叢裡抄筆記。\n凜說，再一球就回家。（她說了十九次。）\n\n原來每個人的厲害，小時候就看得出來。\n\n你小時候，是哪一個？\n\nFor Children's Day I drew the seven bosses as kids. 🖍️ Kai gets everyone to line up, the Statue always wins at freeze games, Gale is too fast to draw. Rin said \"one more, then home.\" She said it nineteen times. Which one were you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #兒童節 #蠟筆畫",
  "threads": "我畫了七個頭目小時候。\n\n玩木頭人，石像每次都贏。\n疾風跑太快，畫不到。\n凜說，再一球就回家。\n\n你小時候，是哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "dfa4aa7734ccb4448b4d7d553bf7d7e7c3981339",
+ "en": {
+  "title": "The seven bosses, as little kids?",
+  "ig": "For Children's Day I drew the seven bosses as kids. 🖍️ Kai gets everyone to line up, the Statue always wins at freeze games, Gale is too fast to draw. Rin said \"one more, then home.\" She said it nineteen times. Which one were you?"
+ }
 }

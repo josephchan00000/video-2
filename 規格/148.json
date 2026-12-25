@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why is half of her painting empty?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1394,
     1486
-   ]
+   ],
+   "en": "A drop of ink falls, and it's rain."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1389,
     1493
-   ]
+   ],
+   "en": "Drag it, and it's a roof."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1394,
     1486
-   ]
+   ],
+   "en": "The paler ones are long ago."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1389,
     1491
-   ]
+   ],
+   "en": "The last dot is her."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1389,
     1494
-   ]
+   ],
+   "en": "She doesn't say much."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1398,
     1484
-   ]
+   ],
+   "en": "When she answers, it's one stroke."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1389,
     1491
-   ]
+   ],
+   "en": "The ball flies to the empty part."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1389,
     1491
-   ]
+   ],
+   "en": "There's nothing there."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1376,
     1490
-   ]
+   ],
+   "en": "The empty space is you."
   }
  ],
  "labels": [],
@@ -241,8 +251,13 @@
    49.5
   ]
  ],
- "ig": "一滴墨落下去，是雨。\n拖一筆，是屋簷。\n最後一點，是她。\n\n館主話不多。別人問她什麼，她只用一筆回答。\n\n那顆球飛到沒有畫的地方，停在那裡。\n\n留白的地方，是你。\n\n如果是你，會站在這張畫的哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #水墨",
+ "ig": "一滴墨落下去，是雨。\n拖一筆，是屋簷。\n最後一點，是她。\n\n館主話不多。別人問她什麼，她只用一筆回答。\n\n那顆球飛到沒有畫的地方，停在那裡。\n\n留白的地方，是你。\n\n如果是你，會站在這張畫的哪裡？\n\nA drop of ink falls, and it's rain. Drag it, and it's a roof. The last dot is her. She doesn't say much; ask her anything and she answers with one stroke. 🖌️ Where in this painting would you stand?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #水墨",
  "threads": "整張水墨，只有一顆球是紅的。\n\n它飛到沒有畫的那一邊，就停住了。\n\n你覺得右邊那塊空白，該畫誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "dfa4aa7734ccb4448b4d7d553bf7d7e7c3981339",
+ "en": {
+  "title": "Why is half of her painting empty?",
+  "ig": "A drop of ink falls, and it's rain. Drag it, and it's a roof. The last dot is her. She doesn't say much; ask her anything and she answers with one stroke. 🖌️ Where in this painting would you stand?"
+ }
 }
