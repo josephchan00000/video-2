@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He thought he was a tennis ball..."
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1069,
     1429
-   ]
+   ],
+   "en": "\"Love Out of Bounds\", Episode 847"
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1359,
     1448
-   ]
+   ],
+   "en": "They always told me I was a tennis ball."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1350,
     1457
-   ]
+   ],
+   "en": "The results are in."
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1350,
     1457
-   ]
+   ],
+   "en": "You are not a tennis ball."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1350,
     1457
-   ]
+   ],
+   "en": "I can bounce!"
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     562,
     717
-   ]
+   ],
+   "en": "(Crack)"
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1350,
     1457
-   ]
+   ],
+   "en": "Then don't blame me."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1350,
     1457
-   ]
+   ],
+   "en": "Stop! He's your own child!"
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1350,
     1457
-   ]
+   ],
+   "en": "Then... who are you?"
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1350,
     1457
-   ]
+   ],
+   "en": "I'm your brother."
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     1355,
     1452
-   ]
+   ],
+   "en": "Last time, nobody yelled \"stop\"."
   },
   {
    "t": [
@@ -249,7 +261,8 @@
    "y": [
     1312,
     1495
-   ]
+   ],
+   "en": "...Mom?"
   }
  ],
  "labels": [
@@ -309,7 +322,12 @@
    46.42
   ]
  ],
- "ig": "《親情出界》第八百四十七集📺\n\n「從小他們就說，我是網球。」\n「報告出來了。你，不是網球。」\n（推近）（推近）（推近）⚡\n\n「住手！他是你親生的！」\n「那……你是誰？」\n「我是你哥。上一次，沒有人喊住手。」\n\n……媽？\n\n下一集你站哪一邊：認媽媽，還是快跑？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #八點檔 #台劇",
+ "ig": "《親情出界》第八百四十七集📺\n\n「從小他們就說，我是網球。」\n「報告出來了。你，不是網球。」\n（推近）（推近）（推近）⚡\n\n「住手！他是你親生的！」\n「那……你是誰？」\n「我是你哥。上一次，沒有人喊住手。」\n\n……媽？\n\n下一集你站哪一邊：認媽媽，還是快跑？\n\n\"Love Out of Bounds\", Episode 847 📺 He grew up thinking he was a tennis ball. Then the lab report came in.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #八點檔 #台劇",
  "threads": "「從小他們就說，我是網球。」\n「報告出來了。你，不是網球。」⚡⚡⚡\n\n「住手！他是你親生的！」\n「我是你哥。上一次，沒有人喊住手。」\n\n下一集：認媽媽，還是快跑？\n\n#獨立遊戲開發 #霓虹破發",
- "facts": []
+ "facts": [],
+ "zh": "a78e440ade3e54e57035663b367dd45b75d7e658",
+ "en": {
+  "title": "He thought he was a tennis ball...",
+  "ig": "\"Love Out of Bounds\", Episode 847 📺 He grew up thinking he was a tennis ball. Then the lab report came in."
+ }
 }
