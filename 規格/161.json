@@ -41,7 +41,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Five are hiding. Can you find the last?"
   },
   {
    "t": [
@@ -55,7 +56,8 @@
    "y": [
     253,
     346
-   ]
+   ],
+   "en": "Five characters are hiding in here."
   },
   {
    "t": [
@@ -69,7 +71,8 @@
    "y": [
     249,
     351
-   ]
+   ],
+   "en": "Find the four easy ones first."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "y": [
     253,
     346
-   ]
+   ],
+   "en": "One more. Do you see him?"
   },
   {
    "t": [
@@ -97,7 +101,8 @@
    "y": [
     249,
     351
-   ]
+   ],
+   "en": "He really is in there."
   },
   {
    "t": [
@@ -111,7 +116,8 @@
    "y": [
     249,
     351
-   ]
+   ],
+   "en": "He's been standing for 40 seconds."
   },
   {
    "t": [
@@ -122,7 +128,8 @@
    "need": 1.8,
    "words": 0,
    "text": "……",
-   "y": null
+   "y": null,
+   "en": "…"
   },
   {
    "t": [
@@ -136,7 +143,8 @@
    "y": [
     253,
     346
-   ]
+   ],
+   "en": "He just waved at you three times."
   }
  ],
  "labels": [
@@ -270,8 +278,13 @@
    54.75
   ]
  ],
- "ig": "找找看，這片森林裡藏了五個人。\n\n企鵝、烏龜、香菇、兔子，這四個很快。\n第五個是竹節蟲先生，他一直站在畫面正中間。\n\n他這輩子最想被找到，所以中途還跟你揮了三次手。\n\n你是第幾秒看到他的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #找找看 #竹節蟲",
+ "ig": "找找看，這片森林裡藏了五個人。\n\n企鵝、烏龜、香菇、兔子，這四個很快。\n第五個是竹節蟲先生，他一直站在畫面正中間。\n\n他這輩子最想被找到，所以中途還跟你揮了三次手。\n\n你是第幾秒看到他的？\n\nPenguin, turtle, mushroom, rabbit: easy. Mr. Stick Insect has been standing in the middle the whole time, and he waved at you three times 🍂\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #找找看 #竹節蟲",
  "threads": "這張圖裡藏了五個人。\n\n前四個大家都找得到，第五個站在正中間，還揮了三次手。\n\n你第幾秒看到的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "e3d9b397b5991ccc79c9f5fafde9a46497684ec3",
+ "en": {
+  "title": "Five are hiding. Can you find the last?",
+  "ig": "Penguin, turtle, mushroom, rabbit: easy. Mr. Stick Insect has been standing in the middle the whole time, and he waved at you three times 🍂"
+ }
 }
