@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's your left hand doing?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "On a forehand, your left hand is a balance pole."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1329,
     1427
-   ]
+   ],
+   "en": "Let it hang, and you tip over."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "Reach out with it and the shoulders turn."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Learn this today"
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "When the ball bounces, point with your left."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Pull it in, and the racket flies out."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "Say it: bounce, point, hit."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1324,
     1432
-   ]
+   ],
+   "en": "That hand is on the payroll too."
   }
  ],
  "labels": [
@@ -278,7 +287,7 @@
    49.0
   ]
  ],
- "ig": "打正拍的時候，你的左手在幹嘛？🎪\n\n左手垂著，整個人就歪一邊。\n走鋼索的人都知道，那隻手是平衡桿。\n\n今天就學這個（右手拍的人）：\n1️⃣ 球一彈，左手就往旁邊指過去\n2️⃣ 手一伸，肩膀自己就轉過去了\n3️⃣ 手一收，拍子就出去\n\n找個人丟球給你，邊打邊喊：「彈，指，打。」打十顆。\n（左手拍的人，整個反過來。）\n\n那隻手，也有領薪水。💰\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
+ "ig": "打正拍的時候，你的左手在幹嘛？🎪\n\n左手垂著，整個人就歪一邊。\n走鋼索的人都知道，那隻手是平衡桿。\n\n今天就學這個（右手拍的人）：\n1️⃣ 球一彈，左手就往旁邊指過去\n2️⃣ 手一伸，肩膀自己就轉過去了\n3️⃣ 手一收，拍子就出去\n\n找個人丟球給你，邊打邊喊：「彈，指，打。」打十顆。\n（左手拍的人，整個反過來。）\n\n那隻手，也有領薪水。💰\n\nWhat does your left hand do on a forehand? It's your balance pole 🎪 When the ball bounces, point to the side with it. Your shoulders turn by themselves. Bounce, point, hit! (Lefties: just flip it.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
  "threads": "打正拍的時候，沒拿拍的那隻手不是裝飾。\n\n球一彈，左手就往旁邊指過去，肩膀自己就轉了。\n手一收，拍子就出去。\n\n邊打邊喊：彈，指，打。\n\n那隻手，也有領薪水。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -294,5 +303,10 @@
    "左右對調"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "082b82923f93a0bded787316699f268d6ab39d57",
+ "en": {
+  "title": "What's your left hand doing?",
+  "ig": "What does your left hand do on a forehand? It's your balance pole 🎪 When the ball bounces, point to the side with it. Your shoulders turn by themselves. Bounce, point, hit! (Lefties: just flip it.)"
+ }
 }
