@@ -3,12 +3,12 @@
  "series": "霓虹世界檔案",
  "ep": 47,
  "color": "#A855F7",
- "name": "翻牌顯示器",
- "file": "影片/131_翻牌顯示器.mp4",
- "cover": "首圖/131_翻牌顯示器.jpg",
- "music": "音軌/131_翻牌顯示器_音樂.m4a",
- "sfx": "音軌/131_翻牌顯示器_音效.m4a",
- "key": "真的會到",
+ "name": "班機延誤_因為目的地太燙",
+ "file": "影片/131_班機延誤_因為目的地太燙.mp4",
+ "cover": "首圖/131_班機延誤_因為目的地太燙.jpg",
+ "music": "音軌/131_班機延誤_因為目的地太燙_音樂.m4a",
+ "sfx": "音軌/131_班機延誤_因為目的地太燙_音效.m4a",
+ "key": "太燙",
  "size": [
   1080,
   1920
@@ -65,11 +65,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "機場這塊板子／哪一班真的會到？",
+   "text": "班機延誤／因為目的地太燙",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Flight delayed. The destination's too hot."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1316,
     1555
-   ]
+   ],
+   "en": "Nineteen places, one board."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1316,
     1555
-   ]
+   ],
+   "en": "Moon Base: now boarding."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1316,
     1555
-   ]
+   ],
+   "en": "Molten Star Forge: delayed. Too hot."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1321,
     1550
-   ]
+   ],
+   "en": "Ice Field: canceled. Ball's still thawing."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1316,
     1555
-   ]
+   ],
+   "en": "Backward Theater: arrived yesterday."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1316,
     1555
-   ]
+   ],
+   "en": "Champions Night: tickets, please."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1376,
     1495
-   ]
+   ],
+   "en": "No other flights."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1379,
     1493
-   ]
+   ],
+   "en": "Your front door: on time."
   }
  ],
  "labels": [],
@@ -223,8 +232,13 @@
    46.96
   ]
  ],
- "ig": "霓虹航廈，出發大廳。\n\n往月面基地，登機中。\n往熔星鍛造廠，延誤。原因：太燙。\n往冰原，取消，球還在解凍。\n往逆秒大劇院，昨天就到了。\n\n板子整塊翻完，最後只剩一班準時。\n\n如果現在就能出發，你想去哪一站？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #機場 #翻牌顯示器",
+ "ig": "霓虹航廈，出發大廳。\n\n往月面基地，登機中。\n往熔星鍛造廠，延誤。原因：太燙。\n往冰原，取消，球還在解凍。\n往逆秒大劇院，昨天就到了。\n\n板子整塊翻完，最後只剩一班準時。\n\n如果現在就能出發，你想去哪一站？\n\nMoon Base, now boarding. Molten Star Forge, delayed: too hot. Backward Theater, arrived yesterday ✈️ The whole board flips over, and only one flight is on time.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #機場 #翻牌顯示器",
  "threads": "出發大廳的板子：\n\n熔星鍛造廠，延誤，太燙。\n冰原，取消，球還在解凍。\n逆秒大劇院，昨天就到了。\n\n你要搭哪一班？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "ee38f3b2c2d0736f5ed3d701ecb508739c410a46",
+ "en": {
+  "title": "Flight delayed. The destination's too hot.",
+  "ig": "Moon Base, now boarding. Molten Star Forge, delayed: too hot. Backward Theater, arrived yesterday ✈️ The whole board flips over, and only one flight is on time."
+ }
 }
