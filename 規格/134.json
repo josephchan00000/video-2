@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Peanut loves Jam. Everyone says no."
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1385,
     1491
-   ]
+   ],
+   "en": "It was pouring that day."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1395,
     1477
-   ]
+   ],
+   "en": "There was a net between them."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "She turned around."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "\"I'm Peanut.\""
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1385,
     1488
-   ]
+   ],
+   "en": "\"I'm Jam.\""
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1391,
     1481
-   ]
+   ],
+   "en": "Neither left until the rain stopped."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "His mom said: she's too clingy."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Her dad said: he's too hard."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1386,
     1486
-   ]
+   ],
+   "en": "The whole world said it wouldn't work."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1385,
     1491
-   ]
+   ],
+   "en": "\"Actually, it works.\""
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "All that's missing"
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "is two slices of bread."
   }
  ],
  "labels": [],
@@ -287,8 +300,13 @@
    54.21
   ]
  ],
- "ig": "那天雨很大。他是花生，她是果醬。\n\n他媽說，她太黏。她爸說，他太硬。\n\n全世界都說不適合，只有一個人說：其實很適合。\n\n那個人說完，才發現自己站在中間。\n\n你覺得哪兩樣東西，明明很怪，放在一起卻剛剛好？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #偶像劇 #花生果醬",
+ "ig": "那天雨很大。他是花生，她是果醬。\n\n他媽說，她太黏。她爸說，他太硬。\n\n全世界都說不適合，只有一個人說：其實很適合。\n\n那個人說完，才發現自己站在中間。\n\n你覺得哪兩樣東西，明明很怪，放在一起卻剛剛好？\n\nPeanut meets Jam on a rainy night. Everyone says they don't belong together. One slice of toast disagrees. 🥜\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #偶像劇 #花生果醬",
  "threads": "花生愛上果醬。\n\n他媽：她太黏。\n她爸：他太硬。\n三明治：其實很適合。……等一下，為什麼我在中間？\n\n你吃過最奇怪但很搭的組合是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "6a924dd08119ab8cf7c96152355b22943bd190a8",
+ "en": {
+  "title": "Peanut loves Jam. Everyone says no.",
+  "ig": "Peanut meets Jam on a rainy night. Everyone says they don't belong together. One slice of toast disagrees. 🥜"
+ }
 }
