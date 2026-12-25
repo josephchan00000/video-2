@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How much floor do you cover in singles?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "It's the size of an apartment."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1392,
     1471
-   ]
+   ],
+   "en": "11.9 by 8.2 meters. A perfect rectangle."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1392,
     1471
-   ]
+   ],
+   "en": "98 square meters, and one person cleans it."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "The hardest spot is this corner at the net."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "13.5 meters from the baseline."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "But 80% of the balls"
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "land within 2.5 meters of you."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "So after each shot, get back to the rug."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Try it today: one shot, one trip back."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Ten balls, ten times on the rug."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "\"Excuse me, is there a ceiling?\""
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "\"Amazing light. Motivated seller.\""
   }
  ],
  "labels": [
@@ -345,7 +358,7 @@
    34.92
   ]
  ],
- "ig": "這間 97.9 平方公尺，快三十坪，單打一個人掃。\n\n最難掃的是網前那個角，從底線過去要 13.5 公尺。\n好消息是，八成的球都在你身邊兩米五以內。\n\n所以打完不要站著看，先回到你的地毯。\n今天就練：打一球，回一次，十球十次都要踩到。\n\n你打完一球，會回去嗎，還是站在原地看？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #看房",
+ "ig": "這間 97.9 平方公尺，快三十坪，單打一個人掃。\n\n最難掃的是網前那個角，從底線過去要 13.5 公尺。\n好消息是，八成的球都在你身邊兩米五以內。\n\n所以打完不要站著看，先回到你的地毯。\n今天就練：打一球，回一次，十球十次都要踩到。\n\n你打完一球，會回去嗎，還是站在原地看？\n\nOne side of a singles court is 98 square meters, and you clean it alone 🧹 Good news: 80% of balls come within 2.5 meters of you. So don't stand and watch after you hit. Get back to your rug.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #看房",
  "threads": "單打一個人要守快三十坪。\n\n八成的球其實就在身邊兩米五，問題是打完你有沒有回去。\n\n你最常漏掃哪一個角？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -365,5 +378,10 @@
    "Armstrong 等，Journal of Sports Science and Medicine 2024（澳網鷹眼資料）"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "a830cca4e0f22256fd5faaf15a1beea1e1460db1",
+ "en": {
+  "title": "How much floor do you cover in singles?",
+  "ig": "One side of a singles court is 98 square meters, and you clean it alone 🧹 Good news: 80% of balls come within 2.5 meters of you. So don't stand and watch after you hit. Get back to your rug."
+ }
 }
