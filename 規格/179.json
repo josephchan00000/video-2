@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "To serve well, hold it like a… what?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     271,
     377
-   ]
+   ],
+   "en": "Welcome. Looking for a serve?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     265,
     385
-   ]
+   ],
+   "en": "Start with a hammer."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     265,
     379
-   ]
+   ],
+   "en": "Everyone knows how to hold a hammer."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     266,
     384
-   ]
+   ],
+   "en": "The hammer's face points at the nail."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     266,
     384
-   ]
+   ],
+   "en": "Don't move your hand. Swap in a racket."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     265,
     1133
-   ]
+   ],
+   "en": "Now the frame points at the ball."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     271,
     373
-   ]
+   ],
+   "en": "Just before contact, turn your arm in."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     285,
     365
-   ]
+   ],
+   "en": "That turn gives over half the racket speed."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     282,
     362
-   ]
+   ],
+   "en": "Like a frying pan, it's open too early."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     266,
     1532
-   ]
+   ],
+   "en": "Turn, and it goes wide. Don't, and it's weak."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     287,
     363
-   ]
+   ],
+   "en": "Try this: tap an air nail, frame first, x3."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     266,
     384
-   ]
+   ],
+   "en": "On the fourth, turn the face open."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     275,
     375
-   ]
+   ],
+   "en": "Hold it right, and the nail goes in itself."
   }
  ],
  "labels": [
@@ -364,7 +378,7 @@
    54.29
   ]
  ],
- "ig": "歡迎光臨。要買發球嗎？先拿一支鐵鎚。🔨\n\n發球的握法叫「大陸式」，就是拿鐵鎚的那個手。\n拍框先對著球，像鎚子對著釘子。\n快打到的時候，手臂往內一轉，拍面才打開。\n\n研究發現，打到球那一刻的拍頭速度，有 54% 來自上手臂往內轉。\n\n如果你拿得像平底鍋，拍面一開始就打開了：\n轉了，球會歪。不轉，又沒有力。\n\n今天就練：用拍框，對著空氣敲三下釘子。\n第四下，把拍面轉開。\n\n平底鍋先放回廚房。你發球是拿鐵鎚還是平底鍋？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #網球教學",
+ "ig": "歡迎光臨。要買發球嗎？先拿一支鐵鎚。🔨\n\n發球的握法叫「大陸式」，就是拿鐵鎚的那個手。\n拍框先對著球，像鎚子對著釘子。\n快打到的時候，手臂往內一轉，拍面才打開。\n\n研究發現，打到球那一刻的拍頭速度，有 54% 來自上手臂往內轉。\n\n如果你拿得像平底鍋，拍面一開始就打開了：\n轉了，球會歪。不轉，又沒有力。\n\n今天就練：用拍框，對著空氣敲三下釘子。\n第四下，把拍面轉開。\n\n平底鍋先放回廚房。你發球是拿鐵鎚還是平底鍋？\n\nHold your racket like a hammer, not a frying pan 🔨 The frame points at the ball until just before contact, then your arm turns in. In one study, that turn gave 54% of the racket speed. Hammer or pan: which are you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #網球教學",
  "threads": "發球請用拿鐵鎚的手。🔨\n\n拍框先對著球，快打到才把手臂往內轉、拍面打開。\n打到球那一刻的拍頭速度，有 54% 來自上手臂這一轉。\n\n拿成平底鍋，轉了會歪，不轉沒力。\n\n你現在是鐵鎚派，還是平底鍋派？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -383,5 +397,10 @@
    "敲三下空氣釘子、第四下轉開",
    "練習建議，不是統計。畫面裡手轉的角度是示意"
   ]
- ]
+ ],
+ "zh": "d1ac4f4fc01aca89cca492b793e8ee836b8f2fd2",
+ "en": {
+  "title": "To serve well, hold it like a… what?",
+  "ig": "Hold your racket like a hammer, not a frying pan 🔨 The frame points at the ball until just before contact, then your arm turns in. In one study, that turn gave 54% of the racket speed. Hammer or pan: which are you?"
+ }
 }
