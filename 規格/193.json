@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Volley in the net? You let go too early"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1382,
     1486
-   ]
+   ],
+   "en": "In archery, never let go too early."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     193,
     1486
-   ]
+   ],
+   "en": "Same with a backhand volley."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1391,
     1476
-   ]
+   ],
+   "en": "Left hand off early, and the head drops."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1382,
     1486
-   ]
+   ],
+   "en": "Four balls lower: into the net."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1388,
     1480
-   ]
+   ],
+   "en": "Left hand on the throat. Turn first."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1382,
     1486
-   ]
+   ],
+   "en": "Push forward, then let go."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1383,
     1485
-   ]
+   ],
+   "en": "Right hand forward, left hand back."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1388,
     1480
-   ]
+   ],
+   "en": "Today: let go only when the ball's there."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1382,
     1487
-   ]
+   ],
+   "en": "Twenty at a time."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1382,
     1486
-   ]
+   ],
+   "en": "Don't let go till you've aimed."
   }
  ],
  "labels": [
@@ -347,7 +358,7 @@
    47.42
   ]
  ],
- "ig": "反拍截擊老是掛網？看你的左手🏹\n\n射箭最怕太早放。\n反拍截擊也一樣：左手太早離開球拍，拍頭就掉下去。\n掉 30 度，拍面就低了四顆球，剛好掛網。\n\n這樣做：\n① 左手扶著拍喉（拍框下面那個三角形）\n② 肩膀先轉，拍頭留在手的上面\n③ 右手往前推了，左手才放，順勢往後\n\n今天就練：請人丟球，球到了才喊「放」，一次二十顆。\n沒有人陪？對牆也可以。\n\n（右手拿拍的人是左手扶；左撇子反過來）\n\n你的左手，都什麼時候放？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
+ "ig": "反拍截擊老是掛網？看你的左手🏹\n\n射箭最怕太早放。\n反拍截擊也一樣：左手太早離開球拍，拍頭就掉下去。\n掉 30 度，拍面就低了四顆球，剛好掛網。\n\n這樣做：\n① 左手扶著拍喉（拍框下面那個三角形）\n② 肩膀先轉，拍頭留在手的上面\n③ 右手往前推了，左手才放，順勢往後\n\n今天就練：請人丟球，球到了才喊「放」，一次二十顆。\n沒有人陪？對牆也可以。\n\n（右手拿拍的人是左手扶；左撇子反過來）\n\n你的左手，都什麼時候放？\n\nBackhand volley like an archer: keep your left hand on the racket throat, turn, push forward, and only then let go 🏹 Lefties, flip it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #截擊",
  "threads": "反拍截擊老是掛網，八成是左手太早放。\n\n左手扶著拍喉、肩膀先轉，往前推了才放手。\n太早放，拍頭掉 30 度，就低了四顆球。\n\n今天練：球到了才喊「放」，二十顆。\n\n你的左手都什麼時候放？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -367,5 +378,10 @@
    "MIT OCW PE.710 Tennis 講義：放開以後左手留在身體後面；TennisOne（Downs）：左手往後擋網的方向，當作平衡"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "31fd08fdafa3c61042fcff32c684993a57a473c3",
+ "en": {
+  "title": "Volley in the net? You let go too early",
+  "ig": "Backhand volley like an archer: keep your left hand on the racket throat, turn, push forward, and only then let go 🏹 Lefties, flip it."
+ }
 }
