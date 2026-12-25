@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lost ball! (He really wants his ladder.)"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1371,
     1488
-   ]
+   ],
+   "en": "Testing, testing."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1373,
     1487
-   ]
+   ],
+   "en": "Good evening, neighbors."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1371,
     1488
-   ]
+   ],
+   "en": "About that ball, third floor:"
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1313,
     1547
-   ]
+   ],
+   "en": "it's been on my roof for seven years."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1371,
     1488
-   ]
+   ],
+   "en": "Please come get it."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1373,
     1487
-   ]
+   ],
+   "en": "Third floor, I can see you."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1373,
     1487
-   ]
+   ],
+   "en": "And bring my ladder back."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1313,
     1547
-   ]
+   ],
+   "en": "I'm the one who hit the ball up there."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1371,
     1488
-   ]
+   ],
+   "en": "That's not important."
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "y": [
     1371,
     1488
-   ]
+   ],
+   "en": "You got it? Good."
   },
   {
    "t": [
@@ -223,7 +234,8 @@
    "y": [
     1371,
     1488
-   ]
+   ],
+   "en": "I repeat."
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "y": [
     1373,
     1487
-   ]
+   ],
+   "en": "That ladder is mine."
   }
  ],
  "labels": [],
@@ -283,8 +296,13 @@
    52.75
   ]
  ],
- "ig": "各位里民，大家好。\n\n三樓的那顆球，在我家屋頂已經七年了，麻煩來拿。\n順便，把梯子還我。\n\n那顆球是我打上去的，這個不重要。\n重複一次，那個梯子，是我的。\n\n你家附近的廣播，最近在講什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #里長廣播 #社區日常",
+ "ig": "各位里民，大家好。\n\n三樓的那顆球，在我家屋頂已經七年了，麻煩來拿。\n順便，把梯子還我。\n\n那顆球是我打上去的，這個不重要。\n重複一次，那個梯子，是我的。\n\n你家附近的廣播，最近在講什麼？\n\nAttention, neighbors: a ball has been on my roof for seven years. Please come get it, and bring my ladder back 🪜 I'm the one who hit it up there. That's not important.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #里長廣播 #社區日常",
  "threads": "里長廣播：\n\n三樓的那顆球，在我家屋頂七年了，麻煩來拿。\n順便把梯子還我。\n\n你借出去最久沒還的東西是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "e0e8403a63cd827784de8b452ffcebb710e3fcc3",
+ "en": {
+  "title": "Lost ball! (He really wants his ladder.)",
+  "ig": "Attention, neighbors: a ball has been on my roof for seven years. Please come get it, and bring my ladder back 🪜 I'm the one who hit it up there. That's not important."
+ }
 }
