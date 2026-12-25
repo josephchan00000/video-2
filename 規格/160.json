@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 45,
  "color": "#00F0FF",
- "name": "換邊九十秒，高手在做什麼",
- "file": "影片/160_換邊九十秒，高手在做什麼.mp4",
- "cover": "首圖/160_換邊九十秒，高手在做什麼.jpg",
- "music": "音軌/160_換邊九十秒，高手在做什麼_音樂.m4a",
- "sfx": "音軌/160_換邊九十秒，高手在做什麼_音效.m4a",
- "key": "九十秒",
+ "name": "換邊那九十秒_高手都在偷做什麼",
+ "file": "影片/160_換邊那九十秒_高手都在偷做什麼.mp4",
+ "cover": "首圖/160_換邊那九十秒_高手都在偷做什麼.jpg",
+ "music": "音軌/160_換邊那九十秒_高手都在偷做什麼_音樂.m4a",
+ "sfx": "音軌/160_換邊那九十秒_高手都在偷做什麼_音效.m4a",
+ "key": "偷做什麼",
  "size": [
   1080,
   1920
@@ -61,11 +61,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "換邊那九十秒／你都在發呆嗎？",
+   "text": "換邊那九十秒／高手都在偷做什麼？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What do pros do in a 90-second break?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "A changeover lasts just 90 seconds."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "For a good player, every second has a job."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1351,
     1508
-   ]
+   ],
+   "en": "Sit down."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "Slow your breathing first."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1354,
     1505
-   ]
+   ],
+   "en": "Drink."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "200 ml, or 400 when it's hot."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Dry your hands and your grip."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "If it slips, your skills won't help."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1351,
     1508
-   ]
+   ],
+   "en": "Think about one thing."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1326,
     1542
-   ]
+   ],
+   "en": "Next point, where does ball one go?"
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1278,
     1521
-   ]
+   ],
+   "en": "Back out!"
   }
  ],
  "labels": [],
@@ -253,7 +265,7 @@
    49.08
   ]
  ],
- "ig": "換邊的九十秒，高手是這樣用的：\n\n1. 坐下：先把呼吸慢下來。\n2. 喝水：大約兩百毫升；天熱（27 度以上）要四百。\n3. 擦手、擦握把：手一滑，再會打也沒用。\n4. 想一件事：下一分，第一球打哪裡。只想這一件。\n\n小提醒：規則裡，每盤第一局打完換邊，是不能坐下休息的。\n\n你換邊的時候，都在想什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #換邊",
+ "ig": "換邊的九十秒，高手是這樣用的：\n\n1. 坐下：先把呼吸慢下來。\n2. 喝水：大約兩百毫升；天熱（27 度以上）要四百。\n3. 擦手、擦握把：手一滑，再會打也沒用。\n4. 想一件事：下一分，第一球打哪裡。只想這一件。\n\n小提醒：規則裡，每盤第一局打完換邊，是不能坐下休息的。\n\n你換邊的時候，都在想什麼？\n\n90 seconds between games, and good players use all of it ⏱️ Sit and slow your breathing. Drink 200 ml, or 400 when it's hot. Dry your hands and grip. Then decide one thing: where your first ball goes.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #換邊",
  "threads": "換邊只有九十秒，跟賽車進站一樣。\n\n坐下喘氣、喝兩百毫升的水、擦乾握把、想好下一分第一球打哪裡。\n只想這一件。\n\n你換邊的時候，腦袋裡都在想什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -265,5 +277,10 @@
    "Ranchordas et al. 2013, J Sports Sci Med 12(2):211-24, PMID 24149799"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "febfe95fe7db0a3c367b9b8ae93ecedbb647202a",
+ "en": {
+  "title": "What do pros do in a 90-second break?",
+  "ig": "90 seconds between games, and good players use all of it ⏱️ Sit and slow your breathing. Drink 200 ml, or 400 when it's hot. Dry your hands and grip. Then decide one thing: where your first ball goes."
+ }
 }
