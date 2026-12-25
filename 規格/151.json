@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "30 seconds to transform. To save what?"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1353,
     1494
-   ]
+   ],
+   "en": "The drain is clogged."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1358,
     1489
-   ]
+   ],
+   "en": "Somebody save us!"
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1282,
     1565
-   ]
+   ],
+   "en": "Wherever it's clogged, he'll be there!"
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1358,
     1489
-   ]
+   ],
+   "en": "Transforming takes thirty seconds."
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1356,
     1491
-   ]
+   ],
+   "en": "Three explosions behind him."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1356,
     1491
-   ]
+   ],
+   "en": "Then he unclogs the drain."
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1357,
     1490
-   ]
+   ],
+   "en": "Thank you, Plunger Man."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1369,
     1478
-   ]
+   ],
+   "en": "(Please wash your hands.)"
   }
  ],
  "labels": [
@@ -305,8 +314,13 @@
    45.75
   ]
  ],
- "ig": "地下草地場，排水孔堵住了。\n\n變身，三十秒。\n背後爆炸，三次。\n最後他救的，是排水孔。\n\n沒有人比他更需要一首主題曲，所以我們幫他寫了一首。\n\n你家現在哪裡最需要他？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #通通超人 #特攝",
+ "ig": "地下草地場，排水孔堵住了。\n\n變身，三十秒。\n背後爆炸，三次。\n最後他救的，是排水孔。\n\n沒有人比他更需要一首主題曲，所以我們幫他寫了一首。\n\n你家現在哪裡最需要他？\n\nThirty seconds of transformation. Three explosions. One clogged drain 🪠 Nobody deserves a theme song more, so we wrote him one.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #通通超人 #特攝",
  "threads": "排水孔堵住了，水淹到腰。\n\n他先變身三十秒，再爆炸三次，然後才去通。\n\n你家現在哪裡最需要他？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "c2402df499fe959263e22b32bd1c94d33e9f1367",
+ "en": {
+  "title": "30 seconds to transform. To save what?",
+  "ig": "Thirty seconds of transformation. Three explosions. One clogged drain 🪠 Nobody deserves a theme song more, so we wrote him one."
+ }
 }
