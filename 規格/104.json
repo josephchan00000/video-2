@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Taiwan's most desperate sprint"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1399,
     1473
-   ]
+   ],
+   "en": "7:03 p.m. The alley is quiet."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1385,
     1491
-   ]
+   ],
+   "en": "...Do you hear that?"
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "All four runners heard it."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1385,
     1491
-   ]
+   ],
+   "en": "And they're off!"
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "The garbage truck won't wait!"
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1385,
     1491
-   ]
+   ],
+   "en": "The trash can takes the lead!"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1393,
     1479
-   ]
+   ],
+   "en": "He usually waits to be emptied!"
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "Drumstick's bag just ripped!"
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "The truck's moving! It's moving!"
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "He's not here to take out the trash."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1389,
     1483
-   ]
+   ],
+   "en": "His girlfriend rides the recycling truck."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "...No recycling today."
   }
  ],
  "labels": [
@@ -561,8 +574,12 @@
    43.33
   ]
  ],
- "ig": "晚上七點零三分，巷子很安靜。\n\n然後那個音樂來了。\n\n第一道小黃瓜，第二道酷垃圾桶，第三道凱特，第四道酷雞腿。全台灣最拚命的衝刺，每天晚上準時開跑。\n\n只是有一位，根本不是來倒垃圾的。\n\n你追垃圾車，最遠追到哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #垃圾車 #台灣日常",
+ "ig": "晚上七點零三分，巷子很安靜。\n\n然後那個音樂來了。\n\n第一道小黃瓜，第二道酷垃圾桶，第三道凱特，第四道酷雞腿。全台灣最拚命的衝刺，每天晚上準時開跑。\n\n只是有一位，根本不是來倒垃圾的。\n\n你追垃圾車，最遠追到哪裡？\n\nIn Taiwan the garbage truck plays music, stops for a minute, and waits for no one. Tonight, one runner isn't here for the trash 🚛\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #垃圾車 #台灣日常",
  "threads": "垃圾桶追垃圾車，跑了第一名。\n\n大家才發現，他不是來倒垃圾的，他女朋友在回收車上。\n\n……今天沒有回收。\n\n你有沒有追垃圾車追到隔壁巷過？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Taiwan's most desperate sprint",
+  "ig": "In Taiwan the garbage truck plays music, stops for a minute, and waits for no one. Tonight, one runner isn't here for the trash 🚛"
+ }
 }

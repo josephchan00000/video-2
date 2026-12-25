@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Does grunting make you hit harder?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     257,
     1481
-   ]
+   ],
+   "en": "An opera: The Forehand."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1374,
     1481
-   ]
+   ],
+   "en": "Act One. He holds his breath."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1374,
     1481
-   ]
+   ],
+   "en": "The ball floats."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1383,
     1472
-   ]
+   ],
+   "en": "Act Two. He breathes out at contact."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1374,
     1481
-   ]
+   ],
+   "en": "The ball goes 3.8% faster."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     849,
     956
-   ]
+   ],
+   "en": "Turn and breathe in."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     375,
     1188
-   ]
+   ],
+   "en": "Breathe out at contact."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1374,
     1481
-   ]
+   ],
+   "en": "And it's no more tiring."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1383,
     1472
-   ]
+   ],
+   "en": "Too shy? A quiet breath works too."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1390,
     1465
-   ]
+   ],
+   "en": "Today: breathe out on every shot."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1374,
     1481
-   ]
+   ],
+   "en": "Encore."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1390,
     1465
-   ]
+   ],
+   "en": "(Quietly, please.)"
   }
  ],
  "labels": [
@@ -317,7 +330,7 @@
    57.25
   ]
  ],
- "ig": "歌劇《正手拍》🎭\n\n第一幕，他閉著氣打。球，軟軟的。\n第二幕，碰到球那一刻把氣吐出來。球速快了 3.8%。\n\n而且研究量過：身體用掉的氧氣沒有變多，選手也不覺得比較累。\n\n重點不是叫，是「吐氣的時間」：\n轉肩的時候吸，碰到球的時候吐。\n\n不想叫？安靜地用力呼一口氣也可以。\n今天就練：每一拍，呼一聲。\n\n安可。（請小聲一點）\n\n你打球會叫嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #歌劇",
+ "ig": "歌劇《正手拍》🎭\n\n第一幕，他閉著氣打。球，軟軟的。\n第二幕，碰到球那一刻把氣吐出來。球速快了 3.8%。\n\n而且研究量過：身體用掉的氧氣沒有變多，選手也不覺得比較累。\n\n重點不是叫，是「吐氣的時間」：\n轉肩的時候吸，碰到球的時候吐。\n\n不想叫？安靜地用力呼一口氣也可以。\n今天就練：每一拍，呼一聲。\n\n安可。（請小聲一點）\n\n你打球會叫嗎？\n\nGrunting isn't the secret, breathing out at contact is. The ball goes 3.8% faster, and it's no more tiring 🎭\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #歌劇",
  "threads": "打球叫出來，球真的比較快：研究量到快 3.8%，而且不會比較累。\n\n但重點不是叫，是碰到球那一刻把氣吐掉。\n安靜地呼一口氣，也可以。\n\n你是會叫的那種嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -337,5 +350,9 @@
    "教學上常見的配合方式，不是研究數字：把用力吐氣放在擊球那一刻，轉肩時先吸好"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "en": {
+  "title": "Does grunting make you hit harder?",
+  "ig": "Grunting isn't the secret, breathing out at contact is. The ball goes 3.8% faster, and it's no more tiring 🎭"
+ }
 }
