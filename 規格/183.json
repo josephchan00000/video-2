@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 53,
  "color": "#00F0FF",
- "name": "四拍內就結束_人肉長條圖",
- "file": "影片/183_四拍內就結束_人肉長條圖.mp4",
- "cover": "首圖/183_四拍內就結束_人肉長條圖.jpg",
- "music": "音軌/183_四拍內就結束_人肉長條圖_音樂.m4a",
- "sfx": "音軌/183_四拍內就結束_人肉長條圖_音效.m4a",
- "key": "幾拍",
+ "name": "一百分裡有七十分_四拍就打完了",
+ "file": "影片/183_一百分裡有七十分_四拍就打完了.mp4",
+ "cover": "首圖/183_一百分裡有七十分_四拍就打完了.jpg",
+ "music": "音軌/183_一百分裡有七十分_四拍就打完了_音樂.m4a",
+ "sfx": "音軌/183_一百分裡有七十分_四拍就打完了_音效.m4a",
+ "key": "四拍就打完",
  "size": [
   1080,
   1920
@@ -57,11 +57,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "比賽的一百分／幾拍就打完了？",
+   "text": "一百分裡有七十分／四拍就打完了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "70 of 100 points are over in 4 shots"
   },
   {
    "t": [
@@ -75,7 +76,8 @@
    "y": [
     1414,
     1493
-   ]
+   ],
+   "en": "In practice, it's all long rallies."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     289,
     371
-   ]
+   ],
+   "en": "Here's what 100 match points look like."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "y": [
     279,
     384
-   ]
+   ],
+   "en": "Four shots or fewer: 70."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     279,
     384
-   ]
+   ],
+   "en": "Five to eight shots: 20."
   },
   {
    "t": [
@@ -131,7 +136,8 @@
    "y": [
     278,
     382
-   ]
+   ],
+   "en": "Nine or more: 10."
   },
   {
    "t": [
@@ -145,7 +151,8 @@
    "y": [
     446,
     1484
-   ]
+   ],
+   "en": "Serve, return, shot three, shot four."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "y": [
     289,
     375
-   ]
+   ],
+   "en": "That's where 70% of the points are."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     1414,
     1489
-   ]
+   ],
+   "en": "Try this today: stop after four shots."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "And that group in the back?"
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "y": [
     1374,
     1530
-   ]
+   ],
+   "en": "Nothing to do."
   }
  ],
  "labels": [
@@ -343,7 +354,7 @@
    46.5
   ]
  ],
- "ig": "把一百分排成一百個人，會長這樣：\n\n四拍以內，七十分。五到八拍，二十分。九拍以上，十分。\n\n（二〇一五年澳洲公開賽男單的統計。後來幾年的大滿貫，大約落在六到七成。）\n\n發球、接球、第三拍、第四拍，大部分的分數就在這裡。今天練球，試試看打完四拍就停，重新開始。\n\n後面那幾位，很閒。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #練球",
+ "ig": "把一百分排成一百個人，會長這樣：\n\n四拍以內，七十分。五到八拍，二十分。九拍以上，十分。\n\n（二〇一五年澳洲公開賽男單的統計。後來幾年的大滿貫，大約落在六到七成。）\n\n發球、接球、第三拍、第四拍，大部分的分數就在這裡。今天練球，試試看打完四拍就停，重新開始。\n\n後面那幾位，很閒。\n\nLine up 100 points as 100 people: 70 end within four shots, 20 in five to eight, and 10 in nine or more 🎾 (Men's singles, Australian Open 2015.) Serve, return, shot three, shot four. Try stopping after four shots in practice today. How long are your rallies?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #練球",
  "threads": "我們都在練長球。\n\n可是比賽的一百分裡，有七十分在四拍以內就結束了。\n\n九拍以上的那十位，很閒。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -363,5 +374,10 @@
    "說明"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "e0e8403a63cd827784de8b452ffcebb710e3fcc3",
+ "en": {
+  "title": "70 of 100 points are over in 4 shots",
+  "ig": "Line up 100 points as 100 people: 70 end within four shots, 20 in five to eight, and 10 in nine or more 🎾 (Men's singles, Australian Open 2015.) Serve, return, shot three, shot four. Try stopping after four shots in practice today. How long are your rallies?"
+ }
 }
