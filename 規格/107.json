@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Zoom in from space. Is this ball out?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1393,
     1469
-   ]
+   ],
+   "en": "On this planet, a ball has landed."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1376,
     1488
-   ]
+   ],
+   "en": "In this city."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1376,
     1488
-   ]
+   ],
+   "en": "On this court."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1387,
     1477
-   ]
+   ],
+   "en": "Both players say it's their point."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "Did it touch the line?"
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     300,
     1487
-   ]
+   ],
+   "en": "No. It missed by a centimeter."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1376,
     1485
-   ]
+   ],
+   "en": "…Hold on."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1376,
     1487
-   ]
+   ],
+   "en": "One hair is touching it."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Look closer. Still hair."
   }
  ],
  "labels": [
@@ -282,8 +292,13 @@
    48.58
   ]
  ],
- "ig": "從星球外面開始，一直靠近，一直靠近。\n\n城市，球場，底線，球。\n兩個人都說，是自己的分。\n\n球離線還有一公分，沒碰到。\n……等一下。有一根毛，碰到了。\n\n這球你判界內，還是界外？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #微觀世界 #宇宙",
+ "ig": "從星球外面開始，一直靠近，一直靠近。\n\n城市，球場，底線，球。\n兩個人都說，是自己的分。\n\n球離線還有一公分，沒碰到。\n……等一下。有一根毛，碰到了。\n\n這球你判界內，還是界外？\n\nFrom outer space down to one ball. It missed the line by a centimeter… except for one hair. 🎾 Your call: in or out?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #微觀世界 #宇宙",
  "threads": "球沒碰到線，但是有一根毛碰到了。\n\n這球算誰的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "4250b84c62d9d86ea390204f39a8fda3debbbdc3",
+ "en": {
+  "title": "Zoom in from space. Is this ball out?",
+  "ig": "From outer space down to one ball. It missed the line by a centimeter… except for one hair. 🎾 Your call: in or out?"
+ }
 }
