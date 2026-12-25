@@ -1,20 +1,21 @@
 {
  "id": "159",
  "series": "霓虹網球教室",
- "ep": 92,
+ "ep": 0,
+ "cap": 2,
  "color": "#00F0FF",
- "name": "左手也要打球_平衡桿",
- "file": "影片/159_左手也要打球_平衡桿.mp4",
- "cover": "首圖/159_左手也要打球_平衡桿.jpg",
- "music": "音軌/159_左手也要打球_平衡桿_音樂.m4a",
- "sfx": "音軌/159_左手也要打球_平衡桿_音效.m4a",
+ "name": "右手每天加班_左手在滑手機",
+ "file": "影片/159_右手每天加班_左手在滑手機.mp4",
+ "cover": "首圖/159_右手每天加班_左手在滑手機.jpg",
+ "music": "音軌/159_右手每天加班_左手在滑手機_音樂.m4a",
+ "sfx": "音軌/159_右手每天加班_左手在滑手機_音效.m4a",
  "key": "左手",
  "size": [
   1080,
   1920
  ],
  "fps": 24,
- "seconds": 49.0,
+ "seconds": 52.75,
  "opening": [
   0,
   3.75
@@ -26,31 +27,55 @@
   ],
   [
    3.75,
-   8.33
+   7.75
   ],
   [
-   8.33,
-   14.96
+   7.75,
+   12.25
   ],
   [
-   14.96,
-   21.17
+   12.25,
+   16.25
   ],
   [
-   21.17,
-   27.79
+   16.25,
+   19.75
   ],
   [
-   27.79,
-   33.38
+   19.75,
+   22.75
   ],
   [
-   33.38,
-   40.58
+   22.75,
+   27.25
   ],
   [
-   40.58,
-   49.0
+   27.25,
+   31.25
+  ],
+  [
+   31.25,
+   34.75
+  ],
+  [
+   34.75,
+   39.25
+  ],
+  [
+   39.25,
+   42.25
+  ],
+  [
+   42.25,
+   46.75
+  ],
+  [
+   46.75,
+   49.25
+  ],
+  [
+   49.25,
+   52.75
   ]
  ],
  "lines": [
@@ -70,243 +95,317 @@
   },
   {
    "t": [
-    4.54,
-    7.54
+    4.21,
+    6.71
    ],
-   "stays": 7.54,
-   "need": 3.0,
-   "words": 10,
-   "text": "正拍的左手，就是平衡桿。",
+   "stays": 6.71,
+   "need": 2.5,
+   "words": 8,
+   "text": "右手，每天都在加班。",
    "y": [
-    1332,
-    1423
+    311,
+    401
    ],
-   "en": "On a forehand, your left hand is a balance pole."
+   "en": "Right works overtime every day."
   },
   {
    "t": [
-    8.75,
-    11.5
+    8.92,
+    11.42
    ],
-   "stays": 11.5,
+   "stays": 11.42,
+   "need": 2.5,
+   "words": 8,
+   "text": "左手，在旁邊滑手機。",
+   "y": [
+    311,
+    401
+   ],
+   "en": "Left is on his phone."
+  },
+  {
+   "t": [
+    12.54,
+    15.29
+   ],
+   "stays": 15.29,
    "need": 2.75,
    "words": 9,
-   "text": "左手垂著，人就歪一邊。",
-   "y": [
-    1329,
-    1427
-   ],
-   "en": "Let it hang, and you tip over."
+   "text": "左手不動，人就歪一邊。",
+   "y": null,
+   "en": "If Left does nothing, you tip over."
   },
   {
    "t": [
-    15.33,
-    18.33
+    17.04,
+    18.84
    ],
-   "stays": 18.33,
-   "need": 3.0,
-   "words": 10,
-   "text": "左手伸出去，肩膀自己轉。",
-   "y": [
-    1332,
-    1423
-   ],
-   "en": "Reach out with it and the shoulders turn."
+   "stays": 18.84,
+   "need": 1.8,
+   "words": 5,
+   "text": "「左手，來一下。」",
+   "y": null,
+   "en": "\"Left. A word.\""
   },
   {
    "t": [
-    21.46,
-    23.46
+    20.04,
+    22.04
    ],
-   "stays": 23.46,
+   "stays": 22.04,
    "need": 2.0,
    "words": 6,
-   "text": "今天就學這個",
-   "y": [
-    1323,
-    1432
-   ],
-   "en": "Learn this today"
+   "text": "「你有三件工作。」",
+   "y": null,
+   "en": "\"You have three jobs.\""
   },
   {
    "t": [
-    23.58,
-    26.33
+    23.04,
+    25.79
    ],
-   "stays": 26.33,
+   "stays": 25.79,
    "need": 2.75,
    "words": 9,
-   "text": "球一彈，左手就指過去。",
-   "y": [
-    1328,
-    1427
-   ],
-   "en": "When the ball bounces, point with your left."
+   "text": "一，扶著拍子，一起轉身。",
+   "y": null,
+   "en": "One: hold the racket, turn together."
   },
   {
    "t": [
-    28.21,
-    30.71
+    27.5,
+    30.75
    ],
-   "stays": 30.71,
-   "need": 2.5,
-   "words": 8,
-   "text": "手一收，拍子就出去。",
-   "y": [
-    1323,
-    1432
-   ],
-   "en": "Pull it in, and the racket flies out."
+   "stays": 30.75,
+   "need": 3.25,
+   "words": 11,
+   "text": "二，伸出去，指邊線，不是指球。",
+   "y": null,
+   "en": "Two: reach for the sideline, not the ball."
   },
   {
    "t": [
-    33.79,
-    36.04
+    31.58,
+    34.33
    ],
-   "stays": 36.04,
+   "stays": 34.33,
+   "need": 2.75,
+   "words": 9,
+   "text": "球一落地，手剛好伸直。",
+   "y": [
+    203,
+    1273
+   ],
+   "en": "Ball lands, arm straight. Same moment."
+  },
+  {
+   "t": [
+    35.04,
+    37.79
+   ],
+   "stays": 37.79,
+   "need": 2.75,
+   "words": 9,
+   "text": "三，收到胸口，身體就轉。",
+   "y": null,
+   "en": "Three: tuck it in and you spin."
+  },
+  {
+   "t": [
+    39.54,
+    41.79
+   ],
+   "stays": 41.79,
    "need": 2.25,
    "words": 7,
-   "text": "邊打邊喊：彈，指，打。",
-   "y": [
-    1328,
-    1427
-   ],
-   "en": "Say it: bounce, point, hit."
+   "text": "最後，把拍子接住。",
+   "y": null,
+   "en": "Last, catch the racket."
   },
   {
    "t": [
-    45.5,
-    48.0
+    42.58,
+    45.33
    ],
-   "stays": 48.0,
-   "need": 2.5,
-   "words": 8,
-   "text": "那隻手，也有領薪水。",
-   "y": [
-    1324,
-    1432
+   "stays": 45.33,
+   "need": 2.75,
+   "words": 9,
+   "text": "今天練：揮十次，接十次。",
+   "y": null,
+   "en": "Today: ten swings, ten catches."
+  },
+  {
+   "t": [
+    47.17,
+    48.97
    ],
-   "en": "That hand is on the payroll too."
+   "stays": 48.97,
+   "need": 1.8,
+   "words": 5,
+   "text": "「你是左撇子？」",
+   "y": null,
+   "en": "\"You're left-handed?\""
+  },
+  {
+   "t": [
+    49.58,
+    51.58
+   ],
+   "stays": 51.58,
+   "need": 2.0,
+   "words": 6,
+   "text": "「那，右手來一下。」",
+   "y": null,
+   "en": "\"Then... Right. A word.\""
   }
  ],
  "labels": [
   {
    "t": [
-    10.5,
+    6.12,
+    7.75
+   ],
+   "text": "正拍部",
+   "y": [
+    333,
+    386
+   ]
+  },
+  {
+   "t": [
+    9.25,
     11.12
    ],
-   "text": "歪了！",
+   "text": "工作內容：不詳",
    "y": [
-    427,
-    612
+    333,
+    386
    ]
   },
   {
    "t": [
-    11.12,
-    11.74
+    14.88,
+    16.25
    ],
-   "text": "再見",
+   "text": "歪！",
    "y": [
-    338,
-    501
+    179,
+    347
    ]
   },
   {
    "t": [
-    12.88,
-    13.37
+    24.88,
+    25.75
    ],
-   "text": "你好",
+   "text": "一整塊轉",
    "y": [
-    346,
-    493
+    221,
+    338
    ]
   },
   {
    "t": [
-    17.62,
-    18.25
+    28.62,
+    29.12
    ],
-   "text": "肩膀轉過去",
+   "text": "跟底線平行",
    "y": [
-    354,
-    485
+    244,
+    317
    ]
   },
   {
    "t": [
-    30.62,
-    33.37
+    29.62,
+    30.25
    ],
-   "text": "垂著",
+   "text": "指球：轉不滿",
    "y": [
-    403,
-    536
+    1065,
+    1137
    ]
   },
   {
    "t": [
-    31.12,
-    33.37
+    40.5,
+    42.24
    ],
-   "text": "指出去",
+   "text": "啪！",
    "y": [
-    1337,
-    1462
+    177,
+    330
    ]
   }
  ],
  "free": [
   [
-   7.54,
-   8.75
+   6.71,
+   8.92
   ],
   [
-   11.5,
-   15.33
+   11.42,
+   12.54
   ],
   [
-   18.33,
-   21.46
+   15.29,
+   17.04
   ],
   [
-   26.33,
-   28.21
+   18.84,
+   20.04
   ],
   [
-   30.71,
-   33.79
+   22.04,
+   23.04
   ],
   [
-   36.04,
-   45.5
+   25.79,
+   27.5
   ],
   [
-   48.0,
-   49.0
+   30.75,
+   31.58
+  ],
+  [
+   37.79,
+   39.54
+  ],
+  [
+   45.33,
+   47.17
+  ],
+  [
+   51.58,
+   52.75
   ]
  ],
- "ig": "打正拍的時候，你的左手在幹嘛？🎪\n\n左手垂著，整個人就歪一邊。\n走鋼索的人都知道，那隻手是平衡桿。\n\n今天就學這個（右手拍的人）：\n1️⃣ 球一彈，左手就往旁邊指過去\n2️⃣ 手一伸，肩膀自己就轉過去了\n3️⃣ 手一收，拍子就出去\n\n找個人丟球給你，邊打邊喊：「彈，指，打。」打十顆。\n（左手拍的人，整個反過來。）\n\n那隻手，也有領薪水。💰\n\nWhat does your left hand do on a forehand? It's your balance pole 🎪 When the ball bounces, point to the side with it. Your shoulders turn by themselves. Bounce, point, hit! (Lefties: just flip it.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
- "threads": "打正拍的時候，沒拿拍的那隻手不是裝飾。\n\n球一彈，左手就往旁邊指過去，肩膀自己就轉了。\n手一收，拍子就出去。\n\n邊打邊喊：彈，指，打。\n\n那隻手，也有領薪水。\n\n#獨立遊戲開發 #霓虹破發",
+ "ig": "打正拍的時候，你的左手在幹嘛？🧤\n\n右手，每天都在加班。\n左手，掛著「外出中」，在旁邊滑手機。\n\n左手不動，人就歪一邊。\n所以人事部找他談話：「你有三件工作。」\n\n1️⃣ 扶著拍子的拍喉，跟身體一起轉\n2️⃣ 伸出去，指邊線（不是指球）。球一落地，手剛好伸直\n3️⃣ 收到胸口，身體就轉過去\n\n打完，用左手把拍子接住。\n\n今天練：揮十次，接十次。\n（左撇子的人，左右相反。那，右手來一下。）\n\n你的左手，今天有上班嗎？\n\nYour right hand works overtime every day. Your left hand is OUT, on his phone, next to a bubble tea. 🧋 On the forehand he has three jobs: hold the racket and turn with you, reach across for the sideline (not the ball), then tuck in so you spin. Last, catch the racket. Is your left hand at work today?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
+ "threads": "你的左手，正拍的時候有在上班嗎？\n\n一，扶著拍子一起轉身。\n二，伸出去，指邊線，不是指球。球一落地，手剛好伸直。\n三，收到胸口，身體就轉過去。\n最後，把拍子接住。\n\n今天練：揮十次，接十次。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
-   "正拍準備時左手橫過身體伸直、指向邊線，把肩膀轉到超過 90 度；左手伸出去的時間對準球落地彈起",
-   "John Yandell 高速攝影分析（tennisplayer.net「Your Strokes: Chris Thurstone Forehand」）"
+   "左手先留在拍子上跟著身體轉，再放開、橫過身體伸出去；比起指著球，橫過身體能轉得更滿",
+   "Scott Murphy〈The Opposite Arm: Groundstrokes〉（Tennisplayer.net）：左手指著球「不是好手真正的做法」，會讓轉身變少"
   ],
   [
-   "左手幫忙帶動肩膀和髖部轉動，揮拍時再收回來",
-   "Dan McCain「Off-Hand: Forehand」（TennisOne）"
+   "左手伸直的時間，對準球落地彈起",
+   "John Yandell 高速攝影分析（Tennisplayer.net，Chris Thurstone Forehand）：準備時左手橫過身體、指向邊線，肩膀轉超過 90 度"
   ],
   [
-   "左撇子是右手做一樣的事",
+   "打完用左手接住拍子，是練隨揮的老方法",
+   "Scott Murphy（Tennisplayer.net）；Dan McCain（TennisOne）也這樣教初學者，並提醒進階的人之後不必每球都接"
+  ],
+  [
+   "手收進來，身體轉得快",
+   "角動量守恆：花式滑冰收手會轉快，是一樣的道理"
+  ],
+  [
+   "左撇子左右相反",
    "左右對調"
   ]
  ],
- "cap": 2,
- "zh": "082b82923f93a0bded787316699f268d6ab39d57",
  "en": {
   "title": "What's your left hand doing?",
-  "ig": "What does your left hand do on a forehand? It's your balance pole 🎪 When the ball bounces, point to the side with it. Your shoulders turn by themselves. Bounce, point, hit! (Lefties: just flip it.)"
+  "ig": "Your right hand works overtime every day. Your left hand is OUT, on his phone, next to a bubble tea. 🧋 On the forehand he has three jobs: hold the racket and turn with you, reach across for the sideline (not the ball), then tuck in so you spin. Last, catch the racket. Is your left hand at work today?"
  }
 }
