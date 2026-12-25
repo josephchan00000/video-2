@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you play tennis if you can't see?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "First, turn off the lights."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "There's a bell inside the ball."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1349,
     1440
-   ]
+   ],
+   "en": "There's string under the lines. Use your feet."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "\"Ready?\""
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "\"Yes.\""
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "\"Play.\""
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "Fully blind players"
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1344,
     1445
-   ]
+   ],
+   "en": "get three bounces before they hit."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "When you can't see,"
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1343,
     1447
-   ]
+   ],
+   "en": "you listen to the world."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     922,
     1078
-   ]
+   ],
+   "en": "Shh."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     922,
     1078
-   ]
+   ],
+   "en": "Here it comes."
   }
  ],
  "labels": [],
@@ -267,7 +280,7 @@
    48.08
   ]
  ],
- "ig": "這支請戴耳機聽🔔\n\n視障網球，真的有這個運動。\n球是軟的泡棉球，裡面有鈴鐺。\n線的下面有繩子，用腳就摸得到。\n發球前要先問「準備好了嗎？」，對方說「好」，才能開始。\n\n全盲的選手，球可以彈三下再打。\n\n把聲音畫成光，你也聽一次。\n\n閉上眼睛再聽一遍，你分得出球在哪邊嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #視障網球 #戴耳機聽",
+ "ig": "這支請戴耳機聽🔔\n\n視障網球，真的有這個運動。\n球是軟的泡棉球，裡面有鈴鐺。\n線的下面有繩子，用腳就摸得到。\n發球前要先問「準備好了嗎？」，對方說「好」，才能開始。\n\n全盲的選手，球可以彈三下再打。\n\n把聲音畫成光，你也聽一次。\n\n閉上眼睛再聽一遍，你分得出球在哪邊嗎？\n\nBlind tennis is a real sport. The ball has a bell inside, the lines have string under them, and fully blind players get three bounces 🔔 Put on headphones, close your eyes, and listen for where the ball is.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #視障網球 #戴耳機聽",
  "threads": "看不見，也能打網球。\n\n球裡面有鈴鐺，線下面有繩子。發球前先問：「準備好了嗎？」「好。」「開始。」\n\n全盲的選手，球可以彈三下再打。\n\n閉上眼睛聽一遍，你分得出球在哪邊嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -286,5 +299,10 @@
    "發球前要問「準備好了嗎」，對方答「好」，再說「開始」",
    "Tennis Ireland〈A guide to visually impaired tennis〉：所有選手都用 Ready／Yes／Play 的順序"
   ]
- ]
+ ],
+ "zh": "cdb7b3722c79c04534ed4f20afec57316062998c",
+ "en": {
+  "title": "Can you play tennis if you can't see?",
+  "ig": "Blind tennis is a real sport. The ball has a bell inside, the lines have string under them, and fully blind players get three bounces 🔔 Put on headphones, close your eyes, and listen for where the ball is."
+ }
 }

@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How hard should you hit against a wall?"
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Nobody to play with?"
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     1379,
     1485
-   ]
+   ],
+   "en": "The wall is always there."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1383,
     1477
-   ]
+   ],
+   "en": "The wall hits back in 1.4 seconds."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1379,
     1480
-   ]
+   ],
+   "en": "A person takes 2.8 seconds."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Twice as many balls every minute."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1379,
     1482
-   ]
+   ],
+   "en": "Stand 6 meters back."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1379,
     1485
-   ]
+   ],
+   "en": "That's six big steps."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1387,
     1475
-   ]
+   ],
+   "en": "Draw a line as high as the net."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Aim half a meter above it."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     919,
     1004
-   ]
+   ],
+   "en": "80 km/h: it's back in 0.7 seconds."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     922,
     1000
-   ]
+   ],
+   "en": "50 km/h: one bounce, right at your waist."
   },
   {
    "t": [
@@ -233,7 +245,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "Today: 30 in a row."
   },
   {
    "t": [
@@ -247,7 +260,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Hit, then turn your shoulders."
   },
   {
    "t": [
@@ -261,7 +275,8 @@
    "y": [
     1379,
     1485
-   ]
+   ],
+   "en": "It'll be there tomorrow, too."
   }
  ],
  "labels": [
@@ -362,7 +377,7 @@
    59.0
   ]
  ],
- "ig": "找不到人打球？牆上那個，永遠有空🧱\n\n跟人對打，大約 2.8 秒才輪到你一次。\n打牆壁，1.4 秒就回來。同一分鐘，多打一倍。\n\n怎麼站：離牆 6 公尺（六大步），在牆上畫一條線，跟球網一樣高（91.4 公分），瞄線上面半公尺。\n\n用幾分力：\n✗ 全力（時速 80）：0.7 秒就撞回來，還沒彈地、還沒轉肩。\n✓ 六成力（時速 50）：1.4 秒，彈一下，剛好到腰。\n\n今天就練：連續三十下，打完馬上轉肩。掉了就從一開始。\n\n（畫線請用膠帶或粉筆，別人家的牆先問一聲。數字是用空氣阻力、牆面反彈算的，牆不一樣會差一點。）\n\n你最多連續打過幾下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打牆壁 #自主練習",
+ "ig": "找不到人打球？牆上那個，永遠有空🧱\n\n跟人對打，大約 2.8 秒才輪到你一次。\n打牆壁，1.4 秒就回來。同一分鐘，多打一倍。\n\n怎麼站：離牆 6 公尺（六大步），在牆上畫一條線，跟球網一樣高（91.4 公分），瞄線上面半公尺。\n\n用幾分力：\n✗ 全力（時速 80）：0.7 秒就撞回來，還沒彈地、還沒轉肩。\n✓ 六成力（時速 50）：1.4 秒，彈一下，剛好到腰。\n\n今天就練：連續三十下，打完馬上轉肩。掉了就從一開始。\n\n（畫線請用膠帶或粉筆，別人家的牆先問一聲。數字是用空氣阻力、牆面反彈算的，牆不一樣會差一點。）\n\n你最多連續打過幾下？\n\nNo partner? The wall is always free 🧱 It gives you twice as many balls a minute. Stand 6 meters back, aim half a meter above the net line, and use only 60% power: one bounce, right at your waist.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #打牆壁 #自主練習",
  "threads": "打牆壁最常見的錯：太用力。\n\n離牆 6 公尺，時速 80 打過去，0.7 秒就撞回來，你還沒轉肩。\n時速 50，1.4 秒，彈一下，剛好到腰。\n\n連續三十下，你做得到嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -390,5 +405,10 @@
    "這支片子訂的練習量，不是規定"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "cdb7b3722c79c04534ed4f20afec57316062998c",
+ "en": {
+  "title": "How hard should you hit against a wall?",
+  "ig": "No partner? The wall is always free 🧱 It gives you twice as many balls a minute. Stand 6 meters back, aim half a meter above the net line, and use only 60% power: one bounce, right at your waist."
+ }
 }
