@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "That lost ball: who really took it?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1395,
     1478
-   ]
+   ],
+   "en": "A planet fell into the forest."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "It's fuzzy."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "Three hundred of them lift together."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1385,
     1490
-   ]
+   ],
+   "en": "Up above, they're still looking."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1386,
     1489
-   ]
+   ],
+   "en": "In an earthquake, stand still first."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1385,
     1489
-   ]
+   ],
+   "en": "The door was dug long ago."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1385,
     1487
-   ]
+   ],
+   "en": "This is number eight."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     277,
     381
-   ]
+   ],
+   "en": "\"Did you find it?\""
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     276,
     381
-   ]
+   ],
+   "en": "\"Nope.\""
   }
  ],
  "labels": [],
@@ -234,7 +244,12 @@
    48.96
   ]
  ],
- "ig": "每個球場，都有幾顆永遠找不到的球。\n\n我們以為是滾進草叢、掉進水溝。\n\n其實是三百隻螞蟻，一起把它抬回家了。\n\n這是第八顆。你看最後那個房間，就知道他們在蓋什麼。\n\n你弄丟過最多的東西是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #螞蟻 #撿球",
+ "ig": "每個球場，都有幾顆永遠找不到的球。\n\n我們以為是滾進草叢、掉進水溝。\n\n其實是三百隻螞蟻，一起把它抬回家了。\n\n這是第八顆。你看最後那個房間，就知道他們在蓋什麼。\n\n你弄丟過最多的東西是什麼？\n\nEvery court has a few balls nobody ever finds. Three hundred ants carried them home 🐜 This is number eight.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #螞蟻 #撿球",
  "threads": "找不到的球，都去哪了？\n\n被螞蟻搬走了。三百隻，抬一顆。\n\n牠們已經有七顆，剛好在蓋一個太陽系。\n\n你家有沒有什麼東西，一直不見、一直不見？\n\n#獨立遊戲開發 #霓虹破發",
- "facts": []
+ "facts": [],
+ "zh": "d1ac4f4fc01aca89cca492b793e8ee836b8f2fd2",
+ "en": {
+  "title": "That lost ball: who really took it?",
+  "ig": "Every court has a few balls nobody ever finds. Three hundred ants carried them home 🐜 This is number eight."
+ }
 }
