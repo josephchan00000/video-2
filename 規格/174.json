@@ -69,7 +69,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One fan in the whole stadium?"
   },
   {
    "t": [
@@ -83,7 +84,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "Day 1. Only one person came."
   },
   {
    "t": [
@@ -97,7 +99,8 @@
    "y": [
     1393,
     1469
-   ]
+   ],
+   "en": "He came to watch a player nobody knew."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Day 2. Him again."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Day 30. Still him."
   },
   {
    "t": [
@@ -139,7 +144,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Day 67. Rain."
   },
   {
    "t": [
@@ -153,7 +159,8 @@
    "y": [
     1379,
     1485
-   ]
+   ],
+   "en": "He came anyway."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "y": [
     1391,
     1469
-   ]
+   ],
+   "en": "Day 100. Someone sat down next to him."
   },
   {
    "t": [
@@ -181,7 +189,8 @@
    "y": [
     1391,
     1472
-   ]
+   ],
+   "en": "Every full house starts with one person."
   },
   {
    "t": [
@@ -195,7 +204,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "\"Is this seat taken?\""
   }
  ],
  "labels": [],
@@ -229,8 +239,13 @@
    50.0
   ]
  ],
- "ig": "第一天，看台上只有他一個人。\n\n第三十天，也是。第六十七天下雨，他還是來了。\n\n第一百天，旁邊坐了一個人。\n\n每個滿場，都是從一個人開始的。\n\n你的第一個觀眾，是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #第一個觀眾 #看台",
+ "ig": "第一天，看台上只有他一個人。\n\n第三十天，也是。第六十七天下雨，他還是來了。\n\n第一百天，旁邊坐了一個人。\n\n每個滿場，都是從一個人開始的。\n\n你的第一個觀眾，是誰？\n\nDay 1, one fan. Day 67, rain, and he still came. Every full house starts with one person. Who was your first fan? 🏟️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #第一個觀眾 #看台",
  "threads": "沒有人認識的時候，有一個人每天都來。\n\n坐同一個位置，鼓同一雙掌。\n\n滿場那天，他旁邊只剩一個空位。\n\n你當過誰的第一個觀眾？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "2b5091c1c37daa1a33c8b624ef302870431359aa",
+ "en": {
+  "title": "One fan in the whole stadium?",
+  "ig": "Day 1, one fan. Day 67, rain, and he still came. Every full house starts with one person. Who was your first fan? 🏟️"
+ }
 }
