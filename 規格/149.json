@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "His string broke mid-match. Can we save him?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "Move! He broke a string!"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "Look at me. Stay with me."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "48 pounds and dropping!"
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "Scissors."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "String."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "Tie it off. Quick."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "The family is one tennis ball."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "Clear!"
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1274,
     1386
-   ]
+   ],
+   "en": "He'll be back on the court."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1267,
     1393
-   ]
+   ],
+   "en": "Restringing. That'll be 400."
   }
  ],
  "labels": [],
@@ -240,12 +251,17 @@
    47.83
   ]
  ],
- "ig": "「讓開！他斷線了！」\n\n四十八磅，還在掉。\n剪刀。線。打結，快。\n\n手術室外，家屬是一顆網球。\n\n「他會回到場上的。」\n「換線，四百塊。」\n\n（家屬已離開）\n\n你上一次斷線，是贏球那天，還是輸球那天？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #換線",
+ "ig": "「讓開！他斷線了！」\n\n四十八磅，還在掉。\n剪刀。線。打結，快。\n\n手術室外，家屬是一顆網球。\n\n「他會回到場上的。」\n「換線，四百塊。」\n\n（家屬已離開）\n\n你上一次斷線，是贏球那天，還是輸球那天？\n\n\"Move! He broke a string!\" 48 pounds and dropping. Scissors. String. Outside, the family waits. The family is one tennis ball 🏥 \"He'll be back on the court. That'll be 400.\"\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #換線",
  "threads": "急診室推進來一支斷線的球拍。\n家屬是一顆網球，在外面等了一個小時。\n\n醫生：「他會回到場上的。換線四百塊。」\n\n家屬默默滾走了。\n\n你上一次斷線，是贏球那天，還是輸球那天？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
    "48 磅是常見的穿線磅數；換線四百塊是台灣常見價位（含基本線），劇情用，不是報價",
    "劇情或示範用，不是量測值"
   ]
- ]
+ ],
+ "zh": "c8fb077b62a5b0e962592fa8ee16acba0f38cb02",
+ "en": {
+  "title": "His string broke mid-match. Can we save him?",
+  "ig": "\"Move! He broke a string!\" 48 pounds and dropping. Scissors. String. Outside, the family waits. The family is one tennis ball 🏥 \"He'll be back on the court. That'll be 400.\""
+ }
 }
