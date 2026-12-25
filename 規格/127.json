@@ -81,7 +81,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Twelve orders, and she wrote nothing down?"
   },
   {
    "t": [
@@ -95,7 +96,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "7:50 a.m. Breakfast rush."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "y": [
     1376,
     1486
-   ]
+   ],
+   "en": "\"Egg crepe, extra topspin.\""
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "\"Milk tea, no slice.\""
   },
   {
    "t": [
@@ -137,7 +141,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "\"Noodles. Keep them in.\""
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "Twelve orders. She wrote none of them down."
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "\"Handsome, your topspin's ready.\""
   },
   {
    "t": [
@@ -179,7 +186,8 @@
    "y": [
     1376,
     1484
-   ]
+   ],
+   "en": "\"Egg crepe, extra egg.\""
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "\"…Are you serious?\""
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "\"Ma'am, you're melting.\""
   },
   {
    "t": [
@@ -221,7 +231,8 @@
    "y": [
     1376,
     1483
-   ]
+   ],
+   "en": "\"I'm used to it.\""
   },
   {
    "t": [
@@ -235,7 +246,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "\"Extra egg for you, gorgeous?\""
   }
  ],
  "labels": [
@@ -436,8 +448,13 @@
    46.04
   ]
  ],
- "ig": "早上七點五十，尖峰。\n\n「蛋餅，加上旋。」「奶茶，去切球。」「鐵板麵，不要出界。」\n十二張單，老闆娘沒有寫下來。\n\n然後有一位客人，自己是蛋，點了蛋餅加蛋。\n\n你去早餐店都點什麼，老闆娘記得你嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #早餐店 #蛋餅",
+ "ig": "早上七點五十，尖峰。\n\n「蛋餅，加上旋。」「奶茶，去切球。」「鐵板麵，不要出界。」\n十二張單，老闆娘沒有寫下來。\n\n然後有一位客人，自己是蛋，點了蛋餅加蛋。\n\n你去早餐店都點什麼，老闆娘記得你嗎？\n\n7:50 a.m., breakfast rush. Twelve orders, none written down 🍳 Then a customer who is an egg asks for extra egg. Does your breakfast place remember your order?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #早餐店 #蛋餅",
  "threads": "「美女，要不要加蛋？」\n\n旁邊那位蛋不敢講話。\n你家樓下的早餐店，老闆娘都叫你什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [],
- "cap": 2
+ "cap": 2,
+ "zh": "80261bc8144701a687177fa11b625cd1037c70c8",
+ "en": {
+  "title": "Twelve orders, and she wrote nothing down?",
+  "ig": "7:50 a.m., breakfast rush. Twelve orders, none written down 🍳 Then a customer who is an egg asks for extra egg. Does your breakfast place remember your order?"
+ }
 }
