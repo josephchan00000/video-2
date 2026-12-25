@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Returning serve? Don't stand in the middle."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "Returning is goalkeeping."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     614,
     1462
-   ]
+   ],
+   "en": "His serve can cover 6.2 m."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "That's almost a soccer goal."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1366,
     1481
-   ]
+   ],
+   "en": "Stand mid-court?"
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "Out wide is empty."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     443,
     1473
-   ]
+   ],
+   "en": "Find his widest left and right."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1366,
     1483
-   ]
+   ],
+   "en": "Stand halfway between."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1247,
     1462
-   ]
+   ],
+   "en": "About a step in from the singles line."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     477,
     1478
-   ]
+   ],
+   "en": "He moves out 1 meter,"
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1366,
     1651
-   ]
+   ],
+   "en": "you move 40 centimeters."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "First serve: a step behind the line."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Second serve: step in."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1366,
     1480
-   ]
+   ],
+   "en": "And the goal shrinks."
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1382,
     1462
-   ]
+   ],
+   "en": "Have a friend serve 5 to each side."
   },
   {
    "t": [
@@ -283,7 +298,8 @@
    "y": [
     1374,
     1470
-   ]
+   ],
+   "en": "Equal reach both ways? Perfect spot."
   },
   {
    "t": [
@@ -297,7 +313,8 @@
    "y": [
     1366,
     1478
-   ]
+   ],
+   "en": "Good guesses start with a good spot."
   }
  ],
  "labels": [
@@ -401,7 +418,7 @@
    55.42
   ]
  ],
- "ig": "接發球，其實就是守門🥅\n\n他站在中線旁一公尺發球，球到你面前的時候，可以散開到 6.2 公尺寬，快跟足球門一樣寬。\n\n站在球場中間？外角整個空掉。\n要站的是「他能發的最左、最右」的正中間，大概在單打邊線往內一步。\n\n他往外站一公尺，你就跟著移 40 公分。\n第二發慢，往前踩進來，要守的門會自己變小，6.2 變 5.6。\n\n今天就練：叫朋友發最左、最右各五球，你兩邊跨出去一樣遠，就是站對了。\n\n你接發球的時候，腳會先看哪一條線？\n\n（寬度是用球場尺寸算的，你的朋友發不到那麼外面，就再往中間站一點）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "接發球，其實就是守門🥅\n\n他站在中線旁一公尺發球，球到你面前的時候，可以散開到 6.2 公尺寬，快跟足球門一樣寬。\n\n站在球場中間？外角整個空掉。\n要站的是「他能發的最左、最右」的正中間，大概在單打邊線往內一步。\n\n他往外站一公尺，你就跟著移 40 公分。\n第二發慢，往前踩進來，要守的門會自己變小，6.2 變 5.6。\n\n今天就練：叫朋友發最左、最右各五球，你兩邊跨出去一樣遠，就是站對了。\n\n你接發球的時候，腳會先看哪一條線？\n\n（寬度是用球場尺寸算的，你的朋友發不到那麼外面，就再往中間站一點）\n\nReturning serve is goalkeeping 🥅 The serve can cover 6.2 m, almost a soccer goal. Stand halfway between his widest left and his widest right, about a step in from the singles line. If he moves out 1 m, you move 40 cm.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "接發球站哪裡？把自己當守門員就好🥅\n\n他能發到的寬度有 6.2 公尺，快跟足球門一樣。\n站在最左和最右的正中間，大概是單打邊線往內一步。\n\n第二發往前踩，門會自己變小。\n\n你是先看邊線，還是憑感覺站？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -433,5 +450,10 @@
    "用算的：接球位置從底線後 1 公尺移到底線前 1.5 公尺，兩條線相距 5.56 公尺"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "fd338d535cbc6a22adb832b2d93626285de28e4c",
+ "en": {
+  "title": "Returning serve? Don't stand in the middle.",
+  "ig": "Returning serve is goalkeeping 🥅 The serve can cover 6.2 m, almost a soccer goal. Stand halfway between his widest left and his widest right, about a step in from the singles line. If he moves out 1 m, you move 40 cm."
+ }
 }
